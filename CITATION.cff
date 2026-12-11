@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Australian SMB AI Automation Benchmark and Playbook (2026)"
+message: "If you use these open Australian SMB AI automation datasets or playbook, please cite this repository or its CERN Zenodo DOI."
+type: dataset
+authors:
+  - name: "The AI Consultancy Australia"
+    website: "https://theaiconsultancy.com.au/"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://theaiconsultancy.com.au/"
+keywords:
+  - australia smb ai automation
+  - privacy act 1988
+  - pola act 2024 app 1.7
+  - australian privacy principles
+  - ai consultancy australia
+  - abs counts of australian businesses 2026
+  - ai readiness checklist
+  - vendor evaluation rubric

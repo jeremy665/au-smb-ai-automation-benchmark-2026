@@ -1,0 +1,76 @@
+# Australian SMB AI Automation Benchmark and Playbook (2026)
+
+Open **CC-BY-4.0** machine-readable CSV reference tables, codebook, and operational playbook for Australian small and medium businesses (5 to 199 staff) evaluating AI workflow automation, readiness, Privacy Act 1988 / APP 1.7 to 1.9 compliance, and vendor selection as of December 2026.
+
+Zero personal data, zero client-identifiable records, and zero invented survey statistics. Every figure is either cited directly from an official Australian public source (ABS, Federal Register of Legislation, OAIC, Department of Industry, Science and Resources, ATO) or explicitly labelled as a `modelled_planning_assumption`.
+
+Companion open-source CLI and library: [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator) ([GitHub](https://github.com/jeremy665/au-ai-roi-estimator)).
+Interactive Australian calculators and guides: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/) ([AI ROI Calculator](https://theaiconsultancy.com.au/#calculator)).
+
+---
+
+## Contents and Codebook
+
+### 1. `datasets/01-au-smb-candidate-workflows-by-sector.csv`
+12 representative SMB workflows across Australian sectors (Wholesale & Distribution, Finance/AP, Construction & Trades, E-Commerce & Retail, Accounting & Bookkeeping, Commercial Legal, Allied Health & NDIS, HR, B2B Software, Property & Strata).
+
+- **Columns:** `workflow_id`, `au_sector`, `workflow_name`, `typical_input_format`, `typical_au_stack`, `recommended_architecture`, `modelled_weekly_hours_low`, `modelled_weekly_hours_high`, `modelled_exception_rate_pct_low`, `modelled_exception_rate_pct_high`, `human_approval_gate`, `figure_basis`, `reference_guide`.
+- **Important label:** All weekly hour bands and exception rate ranges carry `figure_basis = modelled_planning_assumption`. Replace with a real 5-day time log before funding a build.
+
+### 2. `datasets/02-au-smb-readiness-checklist-and-scoring.csv`
+6 operational and governance readiness dimensions scored `0` (Gap), `1` (Partial), or `2` (Ready) for a 12-point total (aligned with `scoreAutomationReadiness()` in [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator) and [AI Strategy & Readiness](https://theaiconsultancy.com.au/ai-strategy-and-readiness/)).
+
+- **Columns:** `dimension_id`, `dimension_name`, `max_points`, `score_0_gap`, `score_1_partial`, `score_2_ready`, `required_evidence`, `failure_mode_if_skipped`, `remediation_action_weeks_1_to_2`, `cli_flag_in_npm_package`, `reference_guide`.
+
+### 3. `datasets/03-au-privacy-act-1988-app-and-pola-2024-control-map.csv`
+10 statutory and policy governance controls current as of December 2026, covering:
+- **Privacy and Other Legislation Amendment Act 2024 (Cth)** (Act No. 128, 2024, `C2024A00128`):
+  - **Schedule 1, Part 15 (APP 1.7, 1.8, 1.9 and s 13K(1)(b)(iia))**, commencing **10 December 2026**, establishing mandatory privacy policy disclosures for automated or substantially assisted decisions using personal information that could reasonably be expected to significantly affect an individual's rights or interests.
+  - **Schedule 1, Part 5 (APP 11.3)**, commenced **11 December 2024**, clarifying that reasonable security steps include technical and organisational measures.
+- **Privacy Act 1988 (Cth)** APP 1, APP 3, APP 5, APP 6, APP 8, APP 11, and OAIC guidance on commercially available AI products (21 October 2024).
+- **National AI Centre (DISR)** *Guidance for AI Adoption* (October 2025, six voluntary essential practices AI6) and the Australian Government *National AI Plan* (2 December 2025, relying on existing laws and voluntary guidance rather than economy-wide mandatory guardrails).
+- **Columns:** `control_id`, `legal_or_policy_source`, `provision_or_practice`, `commencement_or_status`, `applies_to_au_smb`, `plain_english_obligation`, `engineering_and_operational_control`, `official_source_url`, `reference_guide`.
+
+### 4. `datasets/04-au-business-size-context-abs-2026.csv`
+Official Australian business population counts by employment size band at **30 June 2026** from the Australian Bureau of Statistics (ABS):
+- **Source:** ABS *Counts of Australian Businesses, including Entries and Exits, July 2022 - June 2026* (released 18 August 2026), [abs.gov.au](https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026).
+- **Key verified counts:** 2,814,778 actively trading businesses total (996,203 employing; 1,818,575 non-employing; 689,600 with 1 to 4 employees; 232,912 with 5 to 19 employees; 68,325 with 20 to 199 employees; 5,366 with 200+ employees).
+- **Columns:** `employment_size_band`, `abs_businesses_30_jun_2026`, `share_of_all_businesses_pct`, `share_of_employing_businesses_pct`, `yoy_change_2025_26_pct`, `yoy_net_change_count`, `abs_size_classification`, `abs_source_release`, `abs_source_url`, `modelled_automation_buy_vs_build_note`, `planning_note_basis`.
+- **Important label:** Numeric business counts and year-on-year changes are verified official ABS figures; the right-hand `modelled_automation_buy_vs_build_note` column is explicitly flagged as `modelled_planning_assumption`.
+
+### 5. `datasets/05-au-ai-agency-evaluation-rubric.csv`
+Vendor-neutral 8-criterion procurement rubric (weighted to 100%) for Australian SMBs assessing AI automation agencies and engineering consultancies before signing a statement of work.
+
+- **Columns:** `criterion_id`, `criterion_name`, `weight_pct`, `score_0_red_flag`, `score_1_partial`, `score_2_verified`, `contract_clause_to_verify`, `due_diligence_question`, `reference_guide`.
+
+### 6. `PLAYBOOK.md`
+Plain-English Australian SMB AI Automation Playbook (2026) tying together the ABS business-size data, build-vs-buy rules, deterministic-first architecture matrix, 6-point readiness check, December 2026 APP 1.7 to 1.9 compliance rules, and 6-week pilot sequence.
+
+---
+
+## Related Resources and Archives
+
+- **Interactive Australian AI Consultancy Tools:**
+  - [Australian AI Consultancy Overview & ROI Calculator](https://theaiconsultancy.com.au/)
+  - [AI Automation Agency vs Engineering Guide](https://theaiconsultancy.com.au/ai-automation-agency-australia/)
+  - [AI Consulting for Small Business Australia](https://theaiconsultancy.com.au/ai-consulting-small-business-australia/)
+  - [AI Governance Australia (Privacy Act 1988 & APP Controls)](https://theaiconsultancy.com.au/ai-governance-australia/)
+  - [Choosing an AI Consulting Firm in Australia](https://theaiconsultancy.com.au/ai-consulting-firm/)
+  - [AI Consulting Cost & Scope Planner](https://theaiconsultancy.com.au/ai-consulting-cost-australia/)
+  - [Xero & ERP AI Integration Readiness Guide](https://theaiconsultancy.com.au/xero-erp-ai-integration-australia/)
+  - [AI Strategy & 6-Point Readiness Checklist](https://theaiconsultancy.com.au/ai-strategy-and-readiness/)
+- **Companion Open-Source CLI & Library (MIT):** [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator) ([GitHub](https://github.com/jeremy665/au-ai-roi-estimator))
+- **Prior Companion Mid-Market Dataset (CC-BY-4.0):** [DOI 10.5281/zenodo.24810246](https://doi.org/10.5281/zenodo.24810246)
+
+## Official Australian Sources Cited
+
+- Australian Bureau of Statistics (ABS), *Counts of Australian Businesses, including Entries and Exits, July 2022 - June 2026* (released 18 August 2026): https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/jul2022-jun2026
+- *Privacy and Other Legislation Amendment Act 2024* (Cth), Act No. 128 of 2024 (Schedule 1, Part 5 APP 11.3; Schedule 1, Part 15 APP 1.7 to 1.9 commencing 10 December 2026): https://www.legislation.gov.au/C2024A00128/asmade/text
+- *Privacy Act 1988* (Cth): https://www.legislation.gov.au/C2004A03712/latest/text
+- National AI Centre (DISR), *Guidance for AI Adoption* (October 2025): https://www.industry.gov.au/publications/guidance-for-ai-adoption
+- Australian Government, *National AI Plan* (2 December 2025): https://www.industry.gov.au/publications/national-ai-plan
+- Australian Taxation Office (ATO), *Super guarantee* (12% rate for 2025-26 and 2026-27): https://www.ato.gov.au/tax-rates-and-codes/key-superannuation-rates-and-thresholds/super-guarantee
+
+## License
+
+Creative Commons Attribution 4.0 International (**CC-BY-4.0**). Operational reference datasets and playbook only; not formal legal, accounting, or financial advice.
