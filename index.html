@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Australian SMB AI Automation Benchmark and Playbook (2026)</title>
+<meta name="description" content="Open CC-BY-4.0 dataset and operational playbook for Australian SMB AI automation: candidate workflows, 6-point readiness scoring, Privacy Act 1988 and POLA Act 2024 APP 1.7 to 1.9 controls, ABS 2026 business counts, and vendor rubric.">
+<style>
+  :root{--bg:#F7F5F0;--card:#FFF;--ink:#131615;--muted:#4B524F;--accent:#0F4C3A;--line:#DDD7CA}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+  .wrap{max-width:960px;margin:0 auto;padding:40px 22px 68px}
+  .kicker{font:600 12px/1 ui-monospace,monospace;letter-spacing:.08em;color:var(--accent);text-transform:uppercase;margin:0 0 10px}
+  h1{margin:0 0 14px;font-size:32px;line-height:1.15;letter-spacing:-0.02em}
+  .lead{margin:0 0 26px;color:var(--muted);font-size:17px;max-width:72ch}
+  .card{background:var(--card);border:1.5px solid var(--ink);border-radius:6px;padding:22px 24px;margin-bottom:20px}
+  h2{margin:0 0 12px;font-size:20px}
+  ul{margin:0;padding-left:20px;display:grid;gap:9px}
+  a{color:var(--accent);font-weight:600}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+  .tile{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:var(--bg)}
+  .mono{font-family:ui-monospace,monospace;font-size:13px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="kicker">CC-BY-4.0 OPEN DATASET &amp; PLAYBOOK · DOI 10.5281/zenodo.25075441</p>
+  <h1>Australian SMB AI Automation Benchmark and Playbook (2026)</h1>
+  <p class="lead">Machine-readable CSV tables and plain-English operational guidance for Australian small and medium businesses (5 to 199 staff). Zero personal data and zero invented survey numbers: official ABS and Federal Register of Legislation figures are cited directly, while planning assumptions are explicitly labelled.</p>
+
+  <section class="card">
+    <h2>Downloadable CC-BY-4.0 CSV Datasets and Playbook</h2>
+    <ul>
+      <li><a href="./datasets/01-au-smb-candidate-workflows-by-sector.csv">01-au-smb-candidate-workflows-by-sector.csv</a>: Twelve candidate SMB workflows across Australian sectors with labelled modelled weekly hours and exception-rate bands. Guide: <a href="https://theaiconsultancy.com.au/ai-automation-agency-australia/">AI Automation Agency Australia</a>.</li>
+      <li><a href="./datasets/02-au-smb-readiness-checklist-and-scoring.csv">02-au-smb-readiness-checklist-and-scoring.csv</a>: Six-dimension, 12-point operational readiness checklist aligned with <a href="https://theaiconsultancy.com.au/ai-strategy-and-readiness/">AI Strategy and Readiness Australia</a>.</li>
+      <li><a href="./datasets/03-au-privacy-act-1988-app-and-pola-2024-control-map.csv">03-au-privacy-act-1988-app-and-pola-2024-control-map.csv</a>: Privacy Act 1988 and APP control map incorporating the Privacy and Other Legislation Amendment Act 2024 (Cth) APP 1.7 to 1.9 automated decision transparency obligation commencing 10 December 2026. Guide: <a href="https://theaiconsultancy.com.au/ai-governance-australia/">AI Governance Australia</a>.</li>
+      <li><a href="./datasets/04-au-business-size-context-abs-2026.csv">04-au-business-size-context-abs-2026.csv</a>: Official ABS Counts of Australian Businesses at 30 June 2026 (2,814,778 actively trading; 996,203 employing) paired with modelled buy-vs-build notes. Guide: <a href="https://theaiconsultancy.com.au/ai-consulting-small-business-australia/">AI Consulting for Small Business Australia</a>.</li>
+      <li><a href="./datasets/05-au-ai-agency-evaluation-rubric.csv">05-au-ai-agency-evaluation-rubric.csv</a>: Vendor-neutral 8-criterion procurement rubric for comparing AI consultancies and automation agencies. Scorecard: <a href="https://theaiconsultancy.com.au/ai-consulting-firm/">Choosing an AI Consulting Firm in Australia</a>.</li>
+      <li><a href="./PLAYBOOK.md">PLAYBOOK.md</a> and <a href="./README.md">README.md</a>: Complete SMB automation playbook and column codebook.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Interactive Australian Calculators and Companion CLI</h2>
+    <div class="grid">
+      <div class="tile"><a href="https://theaiconsultancy.com.au/">The AI Consultancy Australia</a><br><small>Overview and Australian sector guides</small></div>
+      <div class="tile"><a href="https://theaiconsultancy.com.au/#calculator">AI ROI Calculator (AUD)</a><br><small>Conservative 46-week capacity model</small></div>
+      <div class="tile"><a href="https://theaiconsultancy.com.au/ai-consulting-cost-australia/">AI Consulting Cost Planner</a><br><small>Scope and effort driver estimator</small></div>
+      <div class="tile"><a href="https://theaiconsultancy.com.au/xero-erp-ai-integration-australia/">Xero and ERP Integration Check</a><br><small>API readiness and GST rules</small></div>
+    </div>
+    <p style="margin-top:14px">Run the same deterministic ROI and 6-point readiness engine from your terminal via MIT npm package <a href="https://www.npmjs.com/package/au-ai-roi-estimator">au-ai-roi-estimator</a> (<a href="https://github.com/jeremy665/au-ai-roi-estimator">GitHub source</a>).</p>
+  </section>
+
+  <section class="card">
+    <h2>Permanent Academic Archive and Mirrors</h2>
+    <p class="mono">Dataset DOI: <a href="https://doi.org/10.5281/zenodo.25075441">https://doi.org/10.5281/zenodo.25075441</a> (<a href="https://zenodo.org/records/25075441">CERN Zenodo Record 25075441</a>)<br>
+    Prior Companion Dataset: <a href="https://doi.org/10.5281/zenodo.24810246">https://doi.org/10.5281/zenodo.24810246</a><br>
+    GitHub Source: <a href="https://github.com/jeremy665/au-smb-ai-automation-benchmark-2026">github.com/jeremy665/au-smb-ai-automation-benchmark-2026</a><br>
+    GitLab Mirror: <a href="https://gitlab.com/jeremy411/au-smb-ai-automation-benchmark-2026">gitlab.com/jeremy411/au-smb-ai-automation-benchmark-2026</a></p>
+  </section>
+</main>
+</body>
+</html>
