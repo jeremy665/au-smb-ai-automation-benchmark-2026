@@ -74,3 +74,11 @@ Plain-English Australian SMB AI Automation Playbook (2026) tying together the AB
 ## License
 
 Creative Commons Attribution 4.0 International (**CC-BY-4.0**). Operational reference datasets and playbook only; not formal legal, accounting, or financial advice.
+
+## v1.1.0 Empirical Benchmarks (13 December 2026)
+
+Three additional CC-BY-4.0 open benchmark files published on 13 December 2026:
+
+- `datasets/06-au-app-1-7-adm-44-policy-study-2026-12-13.csv`: Observational scan of 44 publicly readable Australian privacy policies three days after Privacy Act APP 1.7 to 1.9 commencement (61% overall; Finance 100% vs Retail 38%). Companion interactive checker: https://theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/
+- `datasets/07-au-xero-myob-cin7-24-case-gst-benchmark-2026-12-13.json`: Reproducible 24-fixture synthetic Australian Xero, MYOB, and Cin7 invoice & PO test suite (8% naive Total / 11 vs 42% standard OCR vs 100% deterministic AU gate). Companion browser validator: https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/
+- `datasets/08-au-accounting-erp-39-site-guardrail-scan-2026-12-13.csv`: Observational scan of 39 readable Australian accounting, ERP/Cin7 partner, and AP automation public homepages (74% promote AI/automation vs 18% citing approval or variance gates).

@@ -1,0 +1,7 @@
+sector,readable_policies,adm_clause_observed,adm_share_pct,ai_without_adm_count,observed_date,notes
+Finance & Banking,9,9,100,0,2026-12-13,"All 9 readable banking, super, and fintech policies included ADM wording; 4 visibly dated 8 to 10 Dec 2026"
+Telco & Utilities,6,4,67,0,2026-12-13,"Major energy and telecom policies updated between 2 and 10 Dec 2026"
+Health & Insurance,7,4,57,0,2026-12-13,"Higher uptake in large health funds; several general insurers showed no static-HTML ADM clause"
+Tech HR & Marketplaces,13,7,54,3,2026-12-13,"HR platforms led dated updates (30 Nov 2026); 3 software policies named AI without ADM wording"
+Retail & Transport,8,3,38,1,2026-12-13,"Major grocery, office retail, and airline policies updated 2 to 10 Dec; broader retail lagged"
+Resources & Industrial,1,0,0,0,2026-12-13,"Small readable static-HTML sample; lower consumer ADM exposure"
