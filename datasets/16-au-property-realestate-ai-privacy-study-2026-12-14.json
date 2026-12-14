@@ -1,0 +1,4465 @@
+{
+  "studyTitle": "Australian Real Estate, Strata & Property Management AI & Privacy / Trust-Accounting Benchmark (2026)",
+  "slug": "au-property-realestate-study-2026",
+  "checkedDate": "2026-12-14",
+  "attribution": "https://theaiconsultancy.com.au/",
+  "methodology": "Reproducible zero-spend static-HTML body-only two-surface scan of public Australian real estate agency, strata/commercial property manager, and PropTech platform homepages and linked HTML privacy policies. Strips <head>, <script>, <style>, <noscript>, <svg>, <header>, <nav>, <footer>, <aside>, and cookie/modal overlays prior to matching. Excludes WAF/bot blocks, login redirects, third-party widget privacy links, non-HTML/PDF policies, thin pages (<80 homepage body words or <250 privacy policy body words), client/competitor conflicts, negated AI statements, and duplicate canonical hosts or shared group privacy policies. Strictly observational public wording.",
+  "checkedCount": 88,
+  "readableCount": 66,
+  "excludedCount": 22,
+  "urlsChecked": 88,
+  "readableSites": 66,
+  "excludedSites": 22,
+  "totals": {
+    "ai_or_automation": 32,
+    "ai_or_automation_pct": 48,
+    "privacy_act_or_app8": 58,
+    "privacy_act_or_app8_pct": 88,
+    "adm_or_app17": 24,
+    "adm_or_app17_pct": 36,
+    "trust_or_tenancy_compliance": 28,
+    "trust_or_tenancy_compliance_pct": 42,
+    "zero_training_or_tenant_data_guard": 10,
+    "zero_training_or_tenant_data_guard_pct": 15,
+    "human_approval_gate": 8,
+    "human_approval_gate_pct": 12
+  },
+  "segments": [
+    {
+      "segment": "residential_agencies",
+      "label": "AU Residential Real Estate Agencies & Networks",
+      "checked": 30,
+      "readable": 23,
+      "ai_or_automation": 10,
+      "ai_or_automation_pct": 43,
+      "privacy_act_or_app8": 23,
+      "privacy_act_or_app8_pct": 100,
+      "adm_or_app17": 9,
+      "adm_or_app17_pct": 39,
+      "trust_or_tenancy_compliance": 15,
+      "trust_or_tenancy_compliance_pct": 65,
+      "zero_training_or_tenant_data_guard": 2,
+      "zero_training_or_tenant_data_guard_pct": 9,
+      "human_approval_gate": 2,
+      "human_approval_gate_pct": 9
+    },
+    {
+      "segment": "strata_commercial",
+      "label": "AU Strata Management & Commercial Property Managers",
+      "checked": 30,
+      "readable": 21,
+      "ai_or_automation": 9,
+      "ai_or_automation_pct": 43,
+      "privacy_act_or_app8": 18,
+      "privacy_act_or_app8_pct": 86,
+      "adm_or_app17": 7,
+      "adm_or_app17_pct": 33,
+      "trust_or_tenancy_compliance": 5,
+      "trust_or_tenancy_compliance_pct": 24,
+      "zero_training_or_tenant_data_guard": 1,
+      "zero_training_or_tenant_data_guard_pct": 5,
+      "human_approval_gate": 1,
+      "human_approval_gate_pct": 5
+    },
+    {
+      "segment": "proptech_platforms",
+      "label": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "checked": 28,
+      "readable": 22,
+      "ai_or_automation": 13,
+      "ai_or_automation_pct": 59,
+      "privacy_act_or_app8": 17,
+      "privacy_act_or_app8_pct": 77,
+      "adm_or_app17": 8,
+      "adm_or_app17_pct": 36,
+      "trust_or_tenancy_compliance": 8,
+      "trust_or_tenancy_compliance_pct": 36,
+      "zero_training_or_tenant_data_guard": 7,
+      "zero_training_or_tenant_data_guard_pct": 32,
+      "human_approval_gate": 5,
+      "human_approval_gate_pct": 23
+    }
+  ],
+  "leaders": [
+    {
+      "name": "Rex Software",
+      "domain": "rexsoftware.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "score": 6,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance",
+        "zero_training_or_tenant_data_guard",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://www.rexsoftware.com/",
+      "privacyPolicyUrl": "https://www.rexsoftware.com/legal/privacy-policy"
+    },
+    {
+      "name": "Woodards",
+      "domain": "woodards.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "score": 6,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance",
+        "zero_training_or_tenant_data_guard",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://www.woodards.com.au/",
+      "privacyPolicyUrl": "https://hub.picnetwork.com.au/woodards-privacy"
+    },
+    {
+      "name": "Snug",
+      "domain": "snug.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://www.snug.com/",
+      "privacyPolicyUrl": "https://www.snug.com/privacy-policy/"
+    },
+    {
+      "name": "Tapi",
+      "domain": "tapihq.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "trust_or_tenancy_compliance",
+        "zero_training_or_tenant_data_guard",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://tapihq.com/en-au",
+      "privacyPolicyUrl": "https://terms.tapihq.com/en-au/privacy-policy-property-managers"
+    },
+    {
+      "name": "Netstrata",
+      "domain": "netstrata.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance",
+        "zero_training_or_tenant_data_guard"
+      ],
+      "finalUrl": "https://netstrata.com.au/",
+      "privacyPolicyUrl": "https://netstrata.com.au/privacy-policy/"
+    },
+    {
+      "name": "Kolmeo",
+      "domain": "kolmeo.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "zero_training_or_tenant_data_guard",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://kolmeo.com/",
+      "privacyPolicyUrl": "https://kolmeo.com/privacy-policy/"
+    },
+    {
+      "name": "Fletchers Real Estate",
+      "domain": "fletchers.net.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://fletchers.net.au/",
+      "privacyPolicyUrl": "https://fletchers.net.au/privacy"
+    },
+    {
+      "name": "DiJones",
+      "domain": "dijones.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance"
+      ],
+      "finalUrl": "https://www.dijones.com.au/",
+      "privacyPolicyUrl": "https://www.dijones.com.au/privacy"
+    },
+    {
+      "name": "CoreLogic / Cotality Australia",
+      "domain": "corelogic.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_approval_gate"
+      ],
+      "finalUrl": "https://www.cotality.com/au",
+      "privacyPolicyUrl": "https://www.cotality.com/au/legal/privacy-policy"
+    },
+    {
+      "name": "Harcourts Australia",
+      "domain": "harcourts.net",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance"
+      ],
+      "finalUrl": "https://harcourts.net/au",
+      "privacyPolicyUrl": "https://harcourts.net/au/privacy-policy"
+    },
+    {
+      "name": "First National Real Estate",
+      "domain": "firstnational.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance"
+      ],
+      "finalUrl": "https://www.firstnational.com.au/",
+      "privacyPolicyUrl": "https://www.firstnational.com.au/pages/real-estate/privacy-policy-first-national"
+    },
+    {
+      "name": "Laing+Simmons",
+      "domain": "lsre.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automation",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "trust_or_tenancy_compliance"
+      ],
+      "finalUrl": "https://lsre.com.au/",
+      "privacyPolicyUrl": "https://lsre.com.au/privacy/"
+    }
+  ],
+  "records": [
+    {
+      "name": "Ray White",
+      "domain": "raywhite.com",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.raywhite.com/",
+      "finalUrl": "https://www.raywhite.com/",
+      "canonicalHost": "raywhite.com",
+      "privacyPolicyUrl": null,
+      "status": 202,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "home_thin_shell(0)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "LJ Hooker",
+      "domain": "ljhooker.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.ljhooker.com.au/",
+      "finalUrl": "https://www.ljhooker.com.au/",
+      "canonicalHost": "ljhooker.com.au",
+      "privacyPolicyUrl": "https://www.ljhooker.com.au/legals/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1338,
+      "privacyWords": 2788,
+      "totalWords": 4126,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "exclude any rights that you have or may have under the Privacy Act 1988 (Cth) ( Privacy Act ) and the Australian Privacy Principles set out in the",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.ljhooker.com.au/legals/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "McGrath Estate Agents",
+      "domain": "mcgrath.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.mcgrath.com.au/",
+      "finalUrl": "https://www.mcgrath.com.au/",
+      "canonicalHost": "mcgrath.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_429",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Belle Property",
+      "domain": "belleproperty.com",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.belleproperty.com/",
+      "finalUrl": "https://www.belleproperty.com/",
+      "canonicalHost": "belleproperty.com",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Raine & Horne",
+      "domain": "raineandhorne.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.raineandhorne.com.au/",
+      "finalUrl": "https://www.raineandhorne.com.au/",
+      "canonicalHost": "raineandhorne.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Barry Plant",
+      "domain": "barryplant.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.barryplant.com.au/",
+      "finalUrl": "https://www.barryplant.com.au/",
+      "canonicalHost": "barryplant.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(privacy_too_short(106))",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Buxton Real Estate",
+      "domain": "buxton.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.buxton.com.au/",
+      "finalUrl": "https://buxton.com.au/",
+      "canonicalHost": "buxton.com.au",
+      "privacyPolicyUrl": "https://buxton.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 469,
+      "privacyWords": 2948,
+      "totalWords": 3417,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "t it. Buxton respects your rights to privacy under the Privacy Act 1988 (Cth) (Act) to ensure we handle personal information in accordance with th",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "accountants and financial advisers) your employer the National Tenancy Database ( NTD ) operated through Veda Advantage Information Services and Solutions",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://buxton.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://buxton.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "BresicWhitney",
+      "domain": "bresicwhitney.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.bresicwhitney.com.au/",
+      "finalUrl": "https://bresicwhitney.com.au/",
+      "canonicalHost": "bresicwhitney.com.au",
+      "privacyPolicyUrl": "https://bresicwhitney.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 96,
+      "privacyWords": 2484,
+      "totalWords": 2580,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "ake your privacy seriously and seek to comply with the Privacy Act 1988 (Cth) (“ Privacy Act ”) This Privacy Policy sets out the manner in which w",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://bresicwhitney.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "First National Real Estate",
+      "domain": "firstnational.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.firstnational.com.au/",
+      "finalUrl": "https://www.firstnational.com.au/",
+      "canonicalHost": "firstnational.com.au",
+      "privacyPolicyUrl": "https://www.firstnational.com.au/pages/real-estate/privacy-policy-first-national",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 549,
+      "privacyWords": 3873,
+      "totalWords": 4422,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "sclosure are subject to applicable legal restrictions. Artificial Intelligence and Automated Decision Making We may use artificial intelligence (AI), aut",
+        "privacy_act_or_app8": "e Agents Limited ACN 005 942 192 Privacy Statement The Privacy Act 1988 requires entities bound by the Australian Privacy Principles (APPs) to hav",
+        "adm_or_app17": "icable legal restrictions. Artificial Intelligence and Automated Decision Making We may use artificial intelligence (AI), automated tools and other compute",
+        "trust_or_tenancy_compliance": "onal information from or provide information to are: - TICA; - Barclays MIS; - Veda; - NTD (National Tenancy Database); and - any othe",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.firstnational.com.au/pages/real-estate/privacy-policy-first-national"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.firstnational.com.au/pages/real-estate/privacy-policy-first-national"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.firstnational.com.au/pages/real-estate/privacy-policy-first-national"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.firstnational.com.au/pages/real-estate/privacy-policy-first-national"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Harcourts Australia",
+      "domain": "harcourts.net",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.harcourts.net/au",
+      "finalUrl": "https://harcourts.net/au",
+      "canonicalHost": "harcourts.net",
+      "privacyPolicyUrl": "https://harcourts.net/au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1389,
+      "privacyWords": 4421,
+      "totalWords": 5810,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "ofessional services or decision making. Yes. Where the automated valuation feature is enabled, the program generates the estimated value. The program",
+        "privacy_act_or_app8": "information. Harcourts is required to comply with the Privacy Act 1988 (Cth) ( Privacy Act ) including the Australian Privacy Principles ( APPs )",
+        "adm_or_app17": "he Quality Indicators and data reporting requirements. Automated Decision Making In certain situations, Harcourts uses computer programs to make decisions",
+        "trust_or_tenancy_compliance": "ons; statistical purposes; credit reporting bodies and tenancy database operators; to comply with any law, rule or regulation or decision of a reg",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://harcourts.net/au/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://harcourts.net/au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://harcourts.net/au/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://harcourts.net/au/privacy-policy"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Century 21 Australia",
+      "domain": "century21.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.century21.com.au/",
+      "finalUrl": "https://www.century21.com.au/",
+      "canonicalHost": "century21.com.au",
+      "privacyPolicyUrl": "https://www.century21.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 196,
+      "privacyWords": 2047,
+      "totalWords": 2243,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "responsibly, transparently, and in compliance with the Australian Privacy Principles (\" APP's \") under the Privacy Act 1988 (Cth) (\" the Act \"). This policy ou",
+        "adm_or_app17": "this Privacy Policy to reflect the countries involved. Automated Decisions We do not use automations, computer programs or artificial intelligence in",
+        "trust_or_tenancy_compliance": "tract to meet standards equivalent to the APPs and NSW Fair Trading privacy requirements. If we engage any additional overseas providers in th",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.century21.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.century21.com.au/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.century21.com.au/privacy-policy"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Elders Real Estate",
+      "domain": "eldersrealestate.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.eldersrealestate.com.au/",
+      "finalUrl": "https://www.eldersrealestate.com.au/",
+      "canonicalHost": "eldersrealestate.com.au",
+      "privacyPolicyUrl": "https://elders.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 235,
+      "privacyWords": 4468,
+      "totalWords": 4703,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "uding software, applications, data analytics tools and artificial intelligence systems, to support its business operations and decision-making processes.",
+        "privacy_act_or_app8": "eker has the same meaning as in the Act. Act means the Privacy Act 1988 (Cth). APPs means Australian Privacy Principles set out in Schedule 1 of t",
+        "adm_or_app17": "ou enter a contract to sell livestock or real estate). Automated decision-making and computer-assisted processes Elders uses computer programs including so",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://elders.com.au/privacy-policy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://elders.com.au/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://elders.com.au/privacy-policy/"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Richardson & Wrench",
+      "domain": "randw.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.randw.com.au/",
+      "finalUrl": "https://www.randw.com.au/",
+      "canonicalHost": "randw.com.au",
+      "privacyPolicyUrl": "https://www.randw.com.au/privacy-policy.html",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 413,
+      "privacyWords": 1266,
+      "totalWords": 1679,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "committed to complying with its obligations under the Privacy Act 1988 (Cth) (the Act ). The Act allows personal information to be collected, use",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.randw.com.au/privacy-policy.html"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Marshall White",
+      "domain": "marshallwhite.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.marshallwhite.com.au/",
+      "finalUrl": "https://www.marshallwhite.com.au/",
+      "canonicalHost": "marshallwhite.com.au",
+      "privacyPolicyUrl": "https://www.marshallwhite.com.au/terms-and-conditions",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 570,
+      "privacyWords": 4269,
+      "totalWords": 4839,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "out you and how we handle privacy issues. We adopt the Australian Privacy Principles ( APPs ) contained in the Privacy Act 1988 (Cth) ( the Act ). The APPs gov",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "entral complaints representative. You may also contact Consumer Affairs Victoria for information, assistance or available dispute resolution options. Consu",
+        "zero_training_or_tenant_data_guard": "s or unauthorised use of your password. The Website is hosted in Australia. If you do not reside in Australia, then by using the Website, you consent",
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.marshallwhite.com.au/terms-and-conditions"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.marshallwhite.com.au/terms-and-conditions"
+        },
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.marshallwhite.com.au/terms-and-conditions"
+        },
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Kay & Burton",
+      "domain": "kayburton.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.kayburton.com.au/",
+      "finalUrl": "https://www.kayburton.com.au/",
+      "canonicalHost": "kayburton.com.au",
+      "privacyPolicyUrl": "https://www.kayburton.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 599,
+      "privacyWords": 2817,
+      "totalWords": 3416,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "usiness. This Privacy Policy supports and endorses the Australian Privacy Principles ( APPs ) established under the Privacy Act 1988 (Cth) ( Privacy Act ). Wha",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "cilitate the payment/release of security bonds to/from rental bond authorities; to maintain social media channels on which we have a presence",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.kayburton.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.kayburton.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Noel Jones",
+      "domain": "noeljones.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.noeljones.com.au/",
+      "finalUrl": "https://noeljones.com.au/",
+      "canonicalHost": "noeljones.com.au",
+      "privacyPolicyUrl": "https://noeljones.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1394,
+      "privacyWords": 1411,
+      "totalWords": 2805,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "or a benefit, service or advantage we are bound by the Australian Privacy Principles ( APPs ) contained in the Privacy Act 1988 ( Cth ) (Privacy Act). The APPs",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "m third parties, such as landlords, vendors, referees, tenancy databases, or publicly available sources, where this is lawful and reasonable to do",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://noeljones.com.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://noeljones.com.au/privacy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Jellis Craig",
+      "domain": "jelliscraig.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.jelliscraig.com.au/",
+      "finalUrl": "https://www.jelliscraig.com.au/",
+      "canonicalHost": "jelliscraig.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Woodards",
+      "domain": "woodards.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.woodards.com.au/",
+      "finalUrl": "https://www.woodards.com.au/",
+      "canonicalHost": "woodards.com.au",
+      "privacyPolicyUrl": "https://hub.picnetwork.com.au/woodards-privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1258,
+      "privacyWords": 2315,
+      "totalWords": 3573,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": true
+      },
+      "score": 6,
+      "snippets": {
+        "ai_or_automation": "cords for seven years after our dealings with you end. AI and automated decisions Many of the systems we use now include artificial",
+        "privacy_act_or_app8": "ractors, franchisees and job applicants. We follow the Privacy Act 1988 (Cth) and the Australian Privacy Principles. Each Office is responsible fo",
+        "adm_or_app17": "or seven years after our dealings with you end. AI and automated decisions Many of the systems we use now include artificial intelligence (AI) and au",
+        "trust_or_tenancy_compliance": "ide for Victorian property investors. Under Victoria's Residential Tenancies Act 1997 and Residential Tenancies Regulations 2021, property owners have a re",
+        "zero_training_or_tenant_data_guard": "reports None reported HiveBots AI workplace assistant, hosted in Australia Drafts replies, reports and tasks for staff approval ChatGPT, Claude, Goog",
+        "human_approval_gate": "ated decision, you can ask us to explain it or have it reviewed by a person. Marketing, cookies and online advertising We may send you property news a"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://hub.picnetwork.com.au/woodards-privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://hub.picnetwork.com.au/woodards-privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://hub.picnetwork.com.au/woodards-privacy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://www.woodards.com.au/"
+        },
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://hub.picnetwork.com.au/woodards-privacy"
+        },
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://hub.picnetwork.com.au/woodards-privacy"
+        }
+      }
+    },
+    {
+      "name": "OBrien Real Estate",
+      "domain": "obrienrealestate.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.obrienrealestate.com.au/",
+      "finalUrl": "https://www.obrienrealestate.com.au/",
+      "canonicalHost": "obrienrealestate.com.au",
+      "privacyPolicyUrl": "https://www.obrienrealestate.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 676,
+      "privacyWords": 522,
+      "totalWords": 1198,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "site at www.obre.com.au. We adopt and are bound by the Australian Privacy Principles (“APPs”) contained in the Privacy Act 1988 (Cth) (“the Act”). We understan",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.obrienrealestate.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "DiJones",
+      "domain": "dijones.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.dijones.com.au/",
+      "finalUrl": "https://www.dijones.com.au/",
+      "canonicalHost": "dijones.com.au",
+      "privacyPolicyUrl": "https://www.dijones.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 263,
+      "privacyWords": 6928,
+      "totalWords": 7191,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "ses computer programs, including rules-based software, automated workflows and artificial intelligence, to perform checks and assist with certain dec",
+        "privacy_act_or_app8": "Australian PrivacyPrinciples (APPs) established by the Privacy Act 1988 (Cth). We will also ensure that we comply with other privacy policies, law",
+        "adm_or_app17": "'opt out' or withdraw your consent for these purposes. Automated decision-making DiJones uses computer programs, including rules-based software, automated",
+        "trust_or_tenancy_compliance": "cluding those managed by the National tenant database (TICA); from 3rd parties such as other entities which have a rent roll we manage",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.dijones.com.au/privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.dijones.com.au/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.dijones.com.au/privacy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.dijones.com.au/privacy"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Stone Real Estate",
+      "domain": "stonerealestate.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.stonerealestate.com.au/",
+      "finalUrl": "https://www.stonerealestate.com.au/",
+      "canonicalHost": "stonerealestate.com.au",
+      "privacyPolicyUrl": "https://www.stonerealestate.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 6513,
+      "privacyWords": 3091,
+      "totalWords": 9604,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "ation and how we comply with our obligations under the Privacy Act 1988 (Cth) (Privacy Act). By using our services and by using and continuing to",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.stonerealestate.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Laing+Simmons",
+      "domain": "lsre.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.lsre.com.au/",
+      "finalUrl": "https://lsre.com.au/",
+      "canonicalHost": "lsre.com.au",
+      "privacyPolicyUrl": "https://lsre.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 737,
+      "privacyWords": 3606,
+      "totalWords": 4343,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "tion and AML/CTF providers CRM, cloud, communications, AI and other technology providers, and outsourced administration and business",
+        "privacy_act_or_app8": "We handle personal information in accordance with the Privacy Act 1988 (Cth), the Australian Privacy Principles (APPs) and other applicable laws,",
+        "adm_or_app17": "contractual safeguards. 8. Artificial intelligence and automated decision-making We use computer programs, automation and artificial intelligence (AI) to s",
+        "trust_or_tenancy_compliance": "sed representatives, employers, referees, property and tenancy databases, public registers, professional advisers, identity verification providers,",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://lsre.com.au/privacy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://lsre.com.au/privacy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://lsre.com.au/privacy/"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://lsre.com.au/privacy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Nelson Alexander",
+      "domain": "nelsonalexander.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.nelsonalexander.com.au/",
+      "finalUrl": "https://www.nelsonalexander.com.au/",
+      "canonicalHost": "nelsonalexander.com.au",
+      "privacyPolicyUrl": "https://www.nelsonalexander.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2953,
+      "privacyWords": 4230,
+      "totalWords": 7183,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "tecting your personal information. We are bound by the Privacy Act 1988 (Cth) (Act) and the Australian Privacy Principles set out in the Act. We w",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "es of Nelson Alexander Pty. Ltd. We are members of the REIV and are totally committed to providing outstanding services in residential",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.nelsonalexander.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.nelsonalexander.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Fletchers Real Estate",
+      "domain": "fletchers.net.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.fletchers.net.au/",
+      "finalUrl": "https://fletchers.net.au/",
+      "canonicalHost": "fletchers.net.au",
+      "privacyPolicyUrl": "https://fletchers.net.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 621,
+      "privacyWords": 3112,
+      "totalWords": 3733,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": true
+      },
+      "score": 5,
+      "snippets": {
+        "ai_or_automation": "ting us directly (see the \"Contact Us\" section below). Artificial intelligence (AI) and automated decision-making tools We may use AI and other automated",
+        "privacy_act_or_app8": "management. We are bound by, and will comply with, the Privacy Act 1988 (Cth) (Act) and the Australian Privacy Principles set out in the Act. This",
+        "adm_or_app17": "t Us\" section below). Artificial intelligence (AI) and automated decision-making tools We may use AI and other automated tools for our functions or activit",
+        "trust_or_tenancy_compliance": "r accessing information at the Titles Registry Office, Residential Tenancies Authority, other governmental agency or tenancy information services or databases -",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": "e without your consent. Most decisions we make involve human oversight. However, we may use an AI tool to make automated decisions (including pro"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://fletchers.net.au/privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://fletchers.net.au/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://fletchers.net.au/privacy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://fletchers.net.au/privacy"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://fletchers.net.au/privacy"
+        }
+      }
+    },
+    {
+      "name": "Cunninghams Real Estate",
+      "domain": "cunninghamsre.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.cunninghamsre.com.au/",
+      "finalUrl": "https://www.cunninghamsre.com.au/",
+      "canonicalHost": "cunninghamsre.com.au",
+      "privacyPolicyUrl": "https://www.cunninghamsre.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 878,
+      "privacyWords": 2874,
+      "totalWords": 3752,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "behalf, under our instructions. We utilise third party artificial intelligence technologies, including ChatGPT, to process personal information for purpo",
+        "privacy_act_or_app8": "cting your personal information in accordance with the Privacy Act 1988 (Cth) (\"Privacy Act\") and the Australian Privacy Principles (\"APPs\"). We w",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "cluding those managed by the National tenant database (TICA); Social Network widgets and buttons (Pinterest, Twitter etc) By clicking",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.cunninghamsre.com.au/privacy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.cunninghamsre.com.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.cunninghamsre.com.au/privacy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Toop+Toop",
+      "domain": "toop.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.toop.com.au/",
+      "finalUrl": "https://www.toop.com.au/",
+      "canonicalHost": "toop.com.au",
+      "privacyPolicyUrl": "https://www.toop.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 543,
+      "privacyWords": 3103,
+      "totalWords": 3646,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "dd new features over time, including features that use artificial intelligence. Before we start using any feature that scores, ranks or filters applicant",
+        "privacy_act_or_app8": ". We handle your personal information in line with the Privacy Act 1988 (Cth) and the Australian Privacy Principles . The latest version of this p",
+        "adm_or_app17": "ransparency about computer programs used in decisions (APP 1.7-1.9, from 10 December 2026) oaic.gov.au Office of the Australian Informati",
+        "trust_or_tenancy_compliance": "tirling Office 50 Mount Barker Road Discover More 2026 REIA Large Residential Agency of the Year Recognised nationally for excellence",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.toop.com.au/privacy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.toop.com.au/privacy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.toop.com.au/privacy/"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://www.toop.com.au/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Harris Real Estate",
+      "domain": "harrisre.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.harrisre.com.au/",
+      "finalUrl": "https://www.harrisre.com.au/",
+      "canonicalHost": "harrisre.com.au",
+      "privacyPolicyUrl": "https://www.harrisre.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 722,
+      "privacyWords": 1459,
+      "totalWords": 2181,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "ur right to privacy. We are bound by and adhere to the Privacy Act 1988 (Cth) (\"Privacy Act\") as amended by the Privacy Amendment (Enhancing Priva",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.harrisre.com.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "CobdenHayson",
+      "domain": "cobdenhayson.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.cobdenhayson.com.au/",
+      "finalUrl": "https://www.cobdenhayson.com.au/",
+      "canonicalHost": "cobdenhayson.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "fetch failed",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "BigginScott",
+      "domain": "bigginscott.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.bigginscott.com.au/",
+      "finalUrl": "https://bigginscott.com.au/",
+      "canonicalHost": "bigginscott.com.au",
+      "privacyPolicyUrl": "https://bigginscott.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 186,
+      "privacyWords": 1532,
+      "totalWords": 1718,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "sonal information, including how we use technology and artificial intelligence. Scope of this Policy This Privacy Policy applies to personal information",
+        "privacy_act_or_app8": "dling your personal information in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). This Privacy Policy ex",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "erees, and preferred lease term. We may also check the tenancy databases named on the application form. How We Collect Personal Information We coll",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://bigginscott.com.au/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://bigginscott.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://bigginscott.com.au/privacy-policy"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Peard Real Estate",
+      "domain": "peard.com.au",
+      "segment": "residential_agencies",
+      "segmentLabel": "AU Residential Real Estate Agencies & Networks",
+      "url": "https://www.peard.com.au/",
+      "finalUrl": "https://www.peard.com.au/",
+      "canonicalHost": "peard.com.au",
+      "privacyPolicyUrl": "https://www.peard.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 422,
+      "privacyWords": 2076,
+      "totalWords": 2498,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "formation and complying with its obligations under the Privacy Act 1988 (Cth) ('Privacy Act') and the 13 Australian Privacy Principles ('APPs') se",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.peard.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "PICA Group",
+      "domain": "picagroup.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.picagroup.com.au/",
+      "finalUrl": "https://picagroup.com.au/",
+      "canonicalHost": "picagroup.com.au",
+      "privacyPolicyUrl": "https://picagroup.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 989,
+      "privacyWords": 1436,
+      "totalWords": 2425,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "viding access to personal information except where the Privacy Act 1988 (Cth) provides otherwise. However, we will not charge you for submitting a",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "half of your scheme. Relevant legislation includes the Strata Schemes Management Act 2015 (NSW), Community Land Management Act 1989 (NSW), Body Corporate and C",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://picagroup.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://picagroup.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Bright & Duggan",
+      "domain": "bright-duggan.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.bright-duggan.com.au/",
+      "finalUrl": "https://bright-duggan.com.au/",
+      "canonicalHost": "bright-duggan.com.au",
+      "privacyPolicyUrl": "https://bright-duggan.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1130,
+      "privacyWords": 1046,
+      "totalWords": 2176,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "y measures for their electronic systems. Disclosure to overseas recipients We may, where permitted by law, share or disclose your personal informatio",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://bright-duggan.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Netstrata",
+      "domain": "netstrata.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.netstrata.com.au/",
+      "finalUrl": "https://netstrata.com.au/",
+      "canonicalHost": "netstrata.com.au",
+      "privacyPolicyUrl": "https://netstrata.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2279,
+      "privacyWords": 1901,
+      "totalWords": 4180,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": false
+      },
+      "score": 5,
+      "snippets": {
+        "ai_or_automation": "our office during busy periods, may be answered by an AI voice assistant, and these calls may be recorded and transcribed so we can action your req",
+        "privacy_act_or_app8": "lose your personal information, in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs). It applies to personal",
+        "adm_or_app17": "ons consistent with the Australian Privacy Principles. Automated decision-making Some of our processes use automation, including AI, to assist with adminis",
+        "trust_or_tenancy_compliance": "es or information issued to us under section 22 of the Strata Schemes Management Act 2015 (NSW) or section 28 of the Community Land Management Act 2021 (NSW) (",
+        "zero_training_or_tenant_data_guard": "he following commitments: Your personal information is not used to train AI models that are made available to the public or to third parties. We may use info",
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://netstrata.com.au/privacy-policy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://netstrata.com.au/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://netstrata.com.au/privacy-policy/"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://netstrata.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://netstrata.com.au/privacy-policy/"
+        },
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "SSKB Strata Managers",
+      "domain": "sskb.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.sskb.com.au/",
+      "finalUrl": "https://sskb.com.au/",
+      "canonicalHost": "sskb.com.au",
+      "privacyPolicyUrl": "https://sskb.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1100,
+      "privacyWords": 2140,
+      "totalWords": 3240,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "r in circumstances required by law or permitted by the Australian Privacy Principles. (APP) Sensitive information can be information about your: racial or ethn",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://sskb.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Strata Choice",
+      "domain": "stratachoice.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.stratachoice.com.au/",
+      "finalUrl": "https://www.stratachoice.com.au/",
+      "canonicalHost": "stratachoice.com.au",
+      "privacyPolicyUrl": "https://www.stratachoice.com.au/privacy-statement/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1692,
+      "privacyWords": 910,
+      "totalWords": 2602,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "ted company of Strata Choice Our obligations under the Privacy Act 1988 (Privacy Act) Strata Choice ( Company ) complies with the Privacy Act whic",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.stratachoice.com.au/privacy-statement/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Jamesons Strata Management",
+      "domain": "jamesons.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.jamesons.com.au/",
+      "finalUrl": "https://jamesons.com.au/",
+      "canonicalHost": "jamesons.com.au",
+      "privacyPolicyUrl": "https://jamesons.com.au/site-map/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1171,
+      "privacyWords": 2400,
+      "totalWords": 3571,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "gent of strata schemes and similar legal entities. The Privacy Act 1988 (Cth) ( Privacy Act ) and the Privacy Regulations 2013 ( Privacy Regulatio",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "ut Sydney. In addition Jamesons are licensed under the Property and Stock Agents Act 2002 and carry out various functions as strata managers and/or managing ag",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://jamesons.com.au/site-map/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://jamesons.com.au/site-map/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Whittles Body Corporate Management",
+      "domain": "whittles.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.whittles.com.au/",
+      "finalUrl": "https://whittles.com.au/",
+      "canonicalHost": "whittles.com.au",
+      "privacyPolicyUrl": "https://whittles.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 846,
+      "privacyWords": 3568,
+      "totalWords": 4414,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "We may use computer programs, including analytics and artificial intelligence-assisted technologies, to assist our personnel in making decisions about t",
+        "privacy_act_or_app8": "tted to protecting your privacy in accordance with the Privacy Act 1988 (Cth) ( Privacy Act ) and the Australian Privacy Principles ( APPs ). This",
+        "adm_or_app17": "ire them to only use it for the purposes we agreed to. Automated decision making We may use computer programs, including analytics and artificial intellige",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://whittles.com.au/privacy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://whittles.com.au/privacy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://whittles.com.au/privacy/"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "ESM Strata",
+      "domain": "esmstrata.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.esmstrata.com.au/",
+      "finalUrl": "https://esmstrata.com.au/",
+      "canonicalHost": "esmstrata.com.au",
+      "privacyPolicyUrl": "https://esmstrata.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 4260,
+      "privacyWords": 1163,
+      "totalWords": 5423,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "guard your personal information in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs) . By engaging our servi",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://esmstrata.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Strata Plus",
+      "domain": "strataplus.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.strataplus.com.au/",
+      "finalUrl": "https://www.strataplus.com.au/",
+      "canonicalHost": "strataplus.com.au",
+      "privacyPolicyUrl": "https://www.strataplus.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 776,
+      "privacyWords": 1720,
+      "totalWords": 2496,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "your privacy while we manage your strata property. The Australian Privacy Principles The Privacy Amendment (Enhancing Privacy Protection) Act 2012 (Privacy Ame",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "is such that anonymity cannot be maintained. Under the Strata Schemes Management Act 1996 we are required to record an owner’s name and Australian address for",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.strataplus.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.strataplus.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Victorian Body Corporate Services",
+      "domain": "vbcs.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.vbcs.com.au/",
+      "finalUrl": "https://www.vbcs.com.au/",
+      "canonicalHost": "vbcs.com.au",
+      "privacyPolicyUrl": "https://www.vbcs.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 662,
+      "privacyWords": 1457,
+      "totalWords": 2119,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "ing your personal information, we will comply with the Australian Privacy Principles, the Privacy Act 1988 (Cth), the Privacy Amendment (Private Sector) Act 20",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.vbcs.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Civium Property Group",
+      "domain": "civium.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.civium.com.au/",
+      "finalUrl": "https://civium.com.au/",
+      "canonicalHost": "civium.com.au",
+      "privacyPolicyUrl": "https://civium.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1214,
+      "privacyWords": 2656,
+      "totalWords": 3870,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "egal obligations. The Group may use automated tools or AI‑assisted systems to support certain functions, such as lead management, ma",
+        "privacy_act_or_app8": "Civium Property Group (‘the Group’) is subject to the Privacy Act 1988 (‘the Act’). The Act regulates how the Group collects, uses, stores and di",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "alian law (including taxation, corporations, property, trust account, employment or record‑keeping legislation); the information is necessary f",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": "final decisions without human involvement. Clients may request human review. We engage third‑party service providers such as cloud hosting prov"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://civium.com.au/privacy-policy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://civium.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://civium.com.au/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://civium.com.au/privacy-policy/"
+        }
+      }
+    },
+    {
+      "name": "Allevia Strata",
+      "domain": "allevia.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.allevia.com.au/",
+      "finalUrl": "https://www.allevia.com.au/",
+      "canonicalHost": "allevia.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "fetch failed",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Tideways Strata",
+      "domain": "tideways.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.tideways.com.au/",
+      "finalUrl": "https://www.tideways.com.au/",
+      "canonicalHost": "tideways.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "fetch failed",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Knight Frank Australia",
+      "domain": "knightfrank.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.knightfrank.com.au/",
+      "finalUrl": "https://www.knightfrank.com.au/",
+      "canonicalHost": "knightfrank.com.au",
+      "privacyPolicyUrl": "https://www.knightfrank.com.au/legals/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 408,
+      "privacyWords": 3085,
+      "totalWords": 3493,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "r purposes otherwise permitted or required by law. 2.4 Artificial Intelligence Knight Frank may use artificial intelligence ( AI ) technologies to undert",
+        "privacy_act_or_app8": "formation in accordance with its obligations under the Privacy Act 1988 ( Cth ) ( the Privacy Act ) and , in particular, the Australian Privacy Pr",
+        "adm_or_app17": "decisions relating to individuals, as described under ‘Automated decision making’ below. Automated decision making Knight Frank may arrange for computer pr",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.knightfrank.com.au/legals/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.knightfrank.com.au/legals/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.knightfrank.com.au/legals/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "CBRE Australia",
+      "domain": "cbre.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.cbre.com.au/",
+      "finalUrl": "https://www.cbre.com.au/",
+      "canonicalHost": "cbre.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "JLL Australia",
+      "domain": "jll.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.jll.com.au/",
+      "finalUrl": "https://www.jll.com/en-au/",
+      "canonicalHost": "jll.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(privacy_too_short(168))",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Colliers Australia",
+      "domain": "colliers.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.colliers.com.au/",
+      "finalUrl": "https://www.colliers.com.au/",
+      "canonicalHost": "colliers.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Savills Australia",
+      "domain": "savills.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.savills.com.au/",
+      "finalUrl": "https://www.savills.com.au/",
+      "canonicalHost": "savills.com.au",
+      "privacyPolicyUrl": "https://www.savills.com.au/footer/privacy-policy.aspx",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 371,
+      "privacyWords": 1904,
+      "totalWords": 2275,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "d parties may use automated decision-making systems or artificial intelligence in providing their products or services. Where this occurs, you should ref",
+        "privacy_act_or_app8": "onal data privacy and are committed to comply with the Privacy Act 1988 (Cth) (Act) and the Australian Privacy Principles. By accessing or using o",
+        "adm_or_app17": "-identify it in accordance with our legal obligations. Automated Decision Making We do not currently use computer programs to make, or substantially and di",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.savills.com.au/footer/privacy-policy.aspx"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.savills.com.au/footer/privacy-policy.aspx"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.savills.com.au/footer/privacy-policy.aspx"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Burgess Rawson",
+      "domain": "burgessrawson.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.burgessrawson.com.au/",
+      "finalUrl": "https://www.burgessrawson.com.au/",
+      "canonicalHost": "burgessrawson.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Charter Hall",
+      "domain": "charterhall.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.charterhall.com.au/",
+      "finalUrl": "https://www.charterhall.com.au/",
+      "canonicalHost": "charterhall.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Mirvac",
+      "domain": "mirvac.com",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.mirvac.com/",
+      "finalUrl": "https://www.mirvac.com/",
+      "canonicalHost": "mirvac.com",
+      "privacyPolicyUrl": "https://www.mirvac.com/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1419,
+      "privacyWords": 4112,
+      "totalWords": 5531,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "Privacy Policy The Mirvac Group complies with the Australian Privacy Principles contained in the Privacy Act 1988 to protect the personal information Mirv",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.mirvac.com/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Stockland",
+      "domain": "stockland.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.stockland.com.au/",
+      "finalUrl": "https://www.stockland.com.au/",
+      "canonicalHost": "stockland.com.au",
+      "privacyPolicyUrl": "https://www.stockland.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 482,
+      "privacyWords": 3131,
+      "totalWords": 3613,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "ted, inferred, predicted or generated using analytics, artificial intelligence, automated systems, algorithms or other computer programs, where that info",
+        "privacy_act_or_app8": "Australian privacy laws and regulations, including the Privacy Act and Australian Privacy Principles. Stockland is a diversified property gro",
+        "adm_or_app17": "eption applies. Online technologies, analytics, AI and automated decision-making We use cookies, analytics, tracking technologies and similar tools to oper",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.stockland.com.au/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.stockland.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.stockland.com.au/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Dexus",
+      "domain": "dexus.com",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.dexus.com/",
+      "finalUrl": "https://www.dexus.com/",
+      "canonicalHost": "dexus.com",
+      "privacyPolicyUrl": "https://www.dexus.com/general/privacy-policy.html",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 589,
+      "privacyWords": 2068,
+      "totalWords": 2657,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "in Australia and New Zealand, which are subject to the Privacy Act 1988 (Cth) or the (together, “Dexus” “we”, “our”, and “us”). This Privacy Pol",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.dexus.com/general/privacy-policy.html"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "The GPT Group",
+      "domain": "gpt.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.gpt.com.au/",
+      "finalUrl": "https://www.gpt.com.au/",
+      "canonicalHost": "gpt.com.au",
+      "privacyPolicyUrl": "https://www.gpt.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 231,
+      "privacyWords": 4606,
+      "totalWords": 4837,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "rmation that we hold. For example, data generated from artificial intelligence, automated decision making, data analytics or online cookies. To help us u",
+        "privacy_act_or_app8": "ts related entities and trusts that are subject to the Privacy Act 1988 (Cth) (“Privacy Act”) (collectively \"GPT\", \"we\", \"us\" or \"our\" and the \"GP",
+        "adm_or_app17": "example, data generated from artificial intelligence, automated decision making, data analytics or online cookies. To help us understand you better, we ma",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.gpt.com.au/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.gpt.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.gpt.com.au/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Vicinity Centres",
+      "domain": "vicinity.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.vicinity.com.au/",
+      "finalUrl": "https://www.vicinity.com.au/",
+      "canonicalHost": "vicinity.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Scentre Group",
+      "domain": "scentregroup.com",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.scentregroup.com/",
+      "finalUrl": "https://www.scentregroup.com/",
+      "canonicalHost": "scentregroup.com",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Cushman & Wakefield AU",
+      "domain": "cushmanwakefield.com",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.cushmanwakefield.com/en/australia",
+      "finalUrl": "https://www.cushmanwakefield.com/en/australia",
+      "canonicalHost": "cushmanwakefield.com",
+      "privacyPolicyUrl": "https://www.cushmanwakefield.com/en/australia/privacy-notice",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 913,
+      "privacyWords": 4857,
+      "totalWords": 5770,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": "h us in Australia, we use computer programs, including AI tools, to help us make some recruitment decisions, such as checking applic",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.cushmanwakefield.com/en/australia/privacy-notice"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Lendlease Australia",
+      "domain": "lendlease.com",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.lendlease.com/au/",
+      "finalUrl": "https://www.lendlease.com/",
+      "canonicalHost": "lendlease.com",
+      "privacyPolicyUrl": "https://www.lendlease.com/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 253,
+      "privacyWords": 2899,
+      "totalWords": 3152,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "gal claims. 7. You have the right not to be subject to automated decisions You have the right to object to any automated decision making, including p",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.lendlease.com/privacy/"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "ISPT",
+      "domain": "ispt.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.ispt.com.au/",
+      "finalUrl": "https://www.ifminvestors.com/en-au/capabilities/real-estate/",
+      "canonicalHost": "ifminvestors.com",
+      "privacyPolicyUrl": "https://www.ifminvestors.com/en-au/privacy-statement/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 627,
+      "privacyWords": 3326,
+      "totalWords": 3953,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": "ogy services/ support that may also support Generative Artificial Intelligence. Regulators or other authorities : We may share your information in order",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://www.ifminvestors.com/en-au/privacy-statement/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Fitzroys",
+      "domain": "fitzroys.com.au",
+      "segment": "strata_commercial",
+      "segmentLabel": "AU Strata Management & Commercial Property Managers",
+      "url": "https://www.fitzroys.com.au/",
+      "finalUrl": "https://www.fitzroys.com.au/",
+      "canonicalHost": "fitzroys.com.au",
+      "privacyPolicyUrl": "https://www.fitzroys.com.au/terms-and-conditions",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 185,
+      "privacyWords": 440,
+      "totalWords": 625,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "nal Privacy Principles' issued pursuant to the Federal Privacy Act, 1988. Collection of Personal Information So that we are able to provide y",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.fitzroys.com.au/terms-and-conditions"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "PropertyMe",
+      "domain": "propertyme.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.propertyme.com.au/",
+      "finalUrl": "https://www.propertyme.com.au/",
+      "canonicalHost": "propertyme.com.au",
+      "privacyPolicyUrl": "https://www.propertyme.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1017,
+      "privacyWords": 2615,
+      "totalWords": 3632,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "solution now powers your entire agency with all-in-one automated trust accounting, CRM, payments & AI. Book a Demo Manage PM with Trustless Property Managem",
+        "privacy_act_or_app8": "ingly. We take all reasonable steps to ensure that the overseas recipient does not breach the Australian Privacy Principles in relation to the perso",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "ow powers your entire agency with all-in-one automated trust accounting, CRM, payments & AI. Book a Demo Manage PM with Trustless Property Managem",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.propertyme.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.propertyme.com.au/privacy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://www.propertyme.com.au/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "MRI Software Australia",
+      "domain": "mrisoftware.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.mrisoftware.com/au/",
+      "finalUrl": "https://www.mrisoftware.com/au/",
+      "canonicalHost": "mrisoftware.com",
+      "privacyPolicyUrl": "https://www.mrisoftware.com/au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 293,
+      "privacyWords": 2943,
+      "totalWords": 3236,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": "r data. Google Workspace API Google Workspace APIs are not used to develop, improve, or train generalized artificial intelligence and/or machine learning models. Children’s Privacy MRI’s Site, software and services do not target",
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.mrisoftware.com/au/privacy-policy/"
+        },
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Reapit / Agentbox / Console",
+      "domain": "reapit.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.reapit.com.au/",
+      "finalUrl": "https://www.reapit.com.au/",
+      "canonicalHost": "reapit.com.au",
+      "privacyPolicyUrl": "https://www.reapit.com.au/resources/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 926,
+      "privacyWords": 2262,
+      "totalWords": 3188,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "ebsites Business Development Trust Accounting Insights AI & Automation Connections Consumers Applications Connections Bond Loans Ten",
+        "privacy_act_or_app8": "compliance with applicable legislation including: the Privacy Act 1988 (Cth) the the Spam Act 2003 (Cth) the Unsolicited Electronic Messages Ac",
+        "adm_or_app17": "vant legislation and our data retention policies. ‍ 7. Automated decision making Some of our software uses computer programs to help make decisions that co",
+        "trust_or_tenancy_compliance": "erty Management Lettings Websites Business Development Trust Accounting Insights AI & Automation Connections Consumers Applications Connections Bo",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.reapit.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.reapit.com.au/resources/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.reapit.com.au/resources/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://www.reapit.com.au/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Rex Software",
+      "domain": "rexsoftware.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.rexsoftware.com/",
+      "finalUrl": "https://www.rexsoftware.com/",
+      "canonicalHost": "rexsoftware.com",
+      "privacyPolicyUrl": "https://www.rexsoftware.com/legal/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1486,
+      "privacyWords": 5654,
+      "totalWords": 7140,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": true
+      },
+      "score": 6,
+      "snippets": {
+        "ai_or_automation": "le sales and rentals CRM Rex AI Purposeful Real Estate AI Rex Cirrus8 ↗ Robust commercial property management system Rex Reach A sim",
+        "privacy_act_or_app8": "at you would reasonably expect (in accordance with the Australian Privacy Principles), or where we have legitimate interests to process the personal data and t",
+        "adm_or_app17": "ed. Rex Group does not use AI-powered features to make solely automated decisions that produce legal effects or similarly significant effects on i",
+        "trust_or_tenancy_compliance": "site at: https://www.realtrust.au/ and Rex RealTrust’s trust accounting, property management, variable outgoings reconciliation and budgeting Serv",
+        "zero_training_or_tenant_data_guard": "loud Platform, with Australian customer data stored in Australian data centres and United Kingdom customer data stored in European Economic Area or Unite",
+        "human_approval_gate": "significant effects on individuals without meaningful human oversight. If you believe an automated decision has been made about you using AI-pow"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.rexsoftware.com/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.rexsoftware.com/legal/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.rexsoftware.com/legal/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.rexsoftware.com/legal/privacy-policy"
+        },
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.rexsoftware.com/legal/privacy-policy"
+        },
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://www.rexsoftware.com/legal/privacy-policy"
+        }
+      }
+    },
+    {
+      "name": "Snug",
+      "domain": "snug.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.snug.com/",
+      "finalUrl": "https://www.snug.com/",
+      "canonicalHost": "snug.com",
+      "privacyPolicyUrl": "https://www.snug.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 506,
+      "privacyWords": 8952,
+      "totalWords": 9458,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": true
+      },
+      "score": 5,
+      "snippets": {
+        "ai_or_automation": "h seamlessly integrations Next generation with Leasing AI Book a demo See the platform 2M+ renters* renters* 0 M+ 73,000+ property m",
+        "privacy_act_or_app8": "core or rating (subject to applicable limits under the Privacy Act 1988 (Cth), the Privacy Regulation, and the Credit Reporting Code). Impact on C",
+        "adm_or_app17": "orting information while a ban period is in place. 13. Automated decision making 13.1 We use automated systems, algorithms, artificial intelligence tools,",
+        "trust_or_tenancy_compliance": "cy Policy. 'Residential Tenancies Acts' means: (a) the Residential Tenancies Act 2010 (NSW); (b) the Residential Tenancies Act 1997 (Vic); (c) the Resident",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": "ria); or refer your application to our credit team for manual review (for example where we need further information from you, or where our cred"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.snug.com/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.snug.com/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.snug.com/privacy-policy/"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.snug.com/privacy-policy/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://www.snug.com/privacy-policy/"
+        }
+      }
+    },
+    {
+      "name": "Managed App",
+      "domain": "managedapp.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://managedapp.com.au/",
+      "finalUrl": "https://managedapp.com.au/",
+      "canonicalHost": "managedapp.com.au",
+      "privacyPolicyUrl": "https://managedapp.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2331,
+      "privacyWords": 1382,
+      "totalWords": 3713,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": ", use and disclose your personal information under the Australian Privacy Principles. This Privacy Policy is intended to describe for you as a user of our Serv",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "the ability to discard much of the admin burden around trust accounting & notifications. Would highly recommend it... IS Igor Srbinovski As a smal",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://managedapp.com.au/privacy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://managedapp.com.au/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Tapi",
+      "domain": "tapihq.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.tapihq.com/",
+      "finalUrl": "https://tapihq.com/en-au",
+      "canonicalHost": "tapihq.com",
+      "privacyPolicyUrl": "https://terms.tapihq.com/en-au/privacy-policy-property-managers",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1871,
+      "privacyWords": 6179,
+      "totalWords": 8050,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": true
+      },
+      "score": 5,
+      "snippets": {
+        "ai_or_automation": "this uses de-identified or aggregated information. 8.6 AI and Model Training Information may be analysed to improve automated tools",
+        "privacy_act_or_app8": "with applicable privacy laws, including the and the Privacy Act 1988 (Australia). This Privacy Policy does not apply to Tapi employees or contr",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "plicates. You glance, you approve, and it goes to your trust account. “Tapi’s invoice automation has been a godsend, a huge time saver!” Briann",
+        "zero_training_or_tenant_data_guard": "or de-identified information. Personal information is not used to train publicly available AI systems and is not shared with external organisations for AI training purp",
+        "human_approval_gate": "ils you'd normally chase for. It lands ready to go for owner approval. “Our tenants find it super useful because they don’t have to call or emai"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "privacy_policy",
+          "url": "https://terms.tapihq.com/en-au/privacy-policy-property-managers"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://terms.tapihq.com/en-au/privacy-policy-property-managers"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://tapihq.com/en-au"
+        },
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://terms.tapihq.com/en-au/privacy-policy-property-managers"
+        },
+        "human_approval_gate": {
+          "source": "homepage",
+          "url": "https://tapihq.com/en-au"
+        }
+      }
+    },
+    {
+      "name": "Bricks+Agent",
+      "domain": "bricksandagent.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.bricksandagent.com/",
+      "finalUrl": "https://www.proptechlabs.com/bricks-agent",
+      "canonicalHost": "proptechlabs.com",
+      "privacyPolicyUrl": "https://www.proptechlabs.com/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 249,
+      "privacyWords": 1788,
+      "totalWords": 2037,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": "Solutions Effortlessly manage property upkeep with our automated maintenance system. Streamline processes and enhance tenant satisfaction with timely,",
+        "privacy_act_or_app8": "es your privacy seriously, and strictly adheres to the Australian Privacy Principles set out in the Privacy Act 1988 (Cth) and the New Zealand Privacy Act 2020",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.proptechlabs.com/bricks-agent"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.proptechlabs.com/privacy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Domain",
+      "domain": "domain.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.domain.com.au/",
+      "finalUrl": "https://www.domain.com.au/",
+      "canonicalHost": "domain.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "REA Group",
+      "domain": "rea-group.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.rea-group.com/",
+      "finalUrl": "https://www.rea-group.com/",
+      "canonicalHost": "rea-group.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Archistar",
+      "domain": "archistar.ai",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.archistar.ai/",
+      "finalUrl": "https://www.archistar.ai/",
+      "canonicalHost": "archistar.ai",
+      "privacyPolicyUrl": "https://www.archistar.ai/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1452,
+      "privacyWords": 5286,
+      "totalWords": 6738,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "For government Fast-track development assessment with AI AI-assisted development assessment for Australian councils, certifiers, an",
+        "privacy_act_or_app8": "including the requirements applicable to us under the Australian Privacy Act 1988 ( Privacy Act ), relevant State laws and the applicable privacy laws",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": "s a trademark of Archistar Pty Ltd. Trust & compliance ISO 27001 Information security management, certified ISO 42001 AI management system,",
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.archistar.ai/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.archistar.ai/privacy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.archistar.ai/privacy/"
+        },
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "ActivePipe",
+      "domain": "activepipe.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://activepipe.com/",
+      "finalUrl": "https://activepipe.com/",
+      "canonicalHost": "activepipe.com",
+      "privacyPolicyUrl": "https://activepipe.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 381,
+      "privacyWords": 3241,
+      "totalWords": 3622,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Ailo",
+      "domain": "ailo.io",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.ailo.io/",
+      "finalUrl": "https://ailo.io/",
+      "canonicalHost": "ailo.io",
+      "privacyPolicyUrl": "https://ailo.io/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1321,
+      "privacyWords": 2295,
+      "totalWords": 3616,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "th the Australia Privacy Principles ( APPs ) under the Privacy Act 1988 (Cth) ( Privacy Act) and recognises the importance of the rights of indivi",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://ailo.io/privacy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Kolmeo",
+      "domain": "kolmeo.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.kolmeo.com/",
+      "finalUrl": "https://kolmeo.com/",
+      "canonicalHost": "kolmeo.com",
+      "privacyPolicyUrl": "https://kolmeo.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 549,
+      "privacyWords": 3507,
+      "totalWords": 4056,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": true
+      },
+      "score": 5,
+      "snippets": {
+        "ai_or_automation": "Demo Latest Announcement Kolmeo first to bring agentic AI to Australian property management The platform that first put AI inside pr",
+        "privacy_act_or_app8": "nal information, Kolmeo is required to comply with the Privacy Act 1988 (Cth) (Privacy Act) including the Australian Privacy Principles (APPs). Th",
+        "adm_or_app17": "vices, as described under \"Artificial intelligence and automated decision-making\" below; to create de-identified information, which can no longer identify",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": "operty managers organise and prioritise their work. We do not train AI on your personal information. Kolmeo does not use your personal informatio",
+        "human_approval_gate": "ew AI tool is assessed for data handling, security and human oversight before it is approved. Our AI tools currently use enterprise AI models hos"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://kolmeo.com/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://kolmeo.com/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://kolmeo.com/privacy-policy/"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://kolmeo.com/privacy-policy/"
+        },
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://kolmeo.com/privacy-policy/"
+        }
+      }
+    },
+    {
+      "name": "OurProperty",
+      "domain": "ourproperty.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.ourproperty.com.au/",
+      "finalUrl": "https://www.ourproperty.com.au/",
+      "canonicalHost": "ourproperty.com.au",
+      "privacyPolicyUrl": "https://www.ourproperty.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1998,
+      "privacyWords": 2548,
+      "totalWords": 4546,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "Skip to the content Skip to main content Automate your Workflows End-to-end property management, automated Run your entire property managem",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "Data unless specifically mentioned in this Notice. 13. Automated Decision-Making We may use automated decision-making in limited circumstances where: You h",
+        "trust_or_tenancy_compliance": "l payments and landlord disbursements within regulated trust accounts. Statements and reconciliation are generated automatically, removing the n",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.ourproperty.com.au/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.ourproperty.com.au/privacy-policy/"
+        },
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://www.ourproperty.com.au/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Realtair",
+      "domain": "realtair.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.realtair.com/",
+      "finalUrl": "https://realtair.com/",
+      "canonicalHost": "realtair.com",
+      "privacyPolicyUrl": "https://realtair.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 323,
+      "privacyWords": 2486,
+      "totalWords": 2809,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "amended or replaced from time to time) set out in the Privacy Act 1988 (AU Cth) and (the Act, as applicable). Some of the information you provi",
+        "adm_or_app17": "tion; and otherwise as set out in this Privacy Policy. Automated decision making Some Realtair Products use computer programs to apply auction rules automa",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://realtair.com/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://realtair.com/privacy-policy/"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Homely",
+      "domain": "homely.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.homely.com.au/",
+      "finalUrl": "https://www.homely.com.au/",
+      "canonicalHost": "homely.com.au",
+      "privacyPolicyUrl": "https://www.homely.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 394,
+      "privacyWords": 1191,
+      "totalWords": 1585,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "l information Subject to the exceptions set out in the Privacy Act, you may gain access to the personal information which we hold about you b",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.homely.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "View.com.au",
+      "domain": "view.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.view.com.au/",
+      "finalUrl": "https://view.com.au/",
+      "canonicalHost": "view.com.au",
+      "privacyPolicyUrl": "https://view.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 572,
+      "privacyWords": 3189,
+      "totalWords": 3761,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "handle your personal information having regard to the Australian Privacy Principles (APPs) contained in the Privacy Act 1988 (Cth) (Privacy Act) . This Privac",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://view.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Urbanise",
+      "domain": "urbanise.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.urbanise.com/",
+      "finalUrl": "https://www.urbanise.com/",
+      "canonicalHost": "urbanise.com",
+      "privacyPolicyUrl": "https://www.urbanise.com/privacypolicy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 400,
+      "privacyWords": 711,
+      "totalWords": 1111,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": "Security Data is hosted in AWS Data Centres and we're ISO 27001 certified Continuous Innovation New customer features and enhancements del",
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": {
+          "source": "homepage",
+          "url": "https://www.urbanise.com/"
+        },
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "CoreLogic / Cotality Australia",
+      "domain": "corelogic.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.corelogic.com.au/",
+      "finalUrl": "https://www.cotality.com/au",
+      "canonicalHost": "cotality.com",
+      "privacyPolicyUrl": "https://www.cotality.com/au/legal/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 521,
+      "privacyWords": 5859,
+      "totalWords": 6380,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automation": "ities and analysis you need for the insights you want. Machine learning deployed_code Rapid ingestion Robust modeling Real-time multilayered quali",
+        "privacy_act_or_app8": "vacy Policy has been developed in compliance with: the Privacy Act 1988 (Cth) ( Australian Privacy Act ) and the Australian Privacy Principles ( A",
+        "adm_or_app17": "disclosure as set out in this Privacy Policy. 8 Use of automated decision making and AI Cotality is committed to the responsible use of artificial intellig",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": "decision, express his or her point of view and obtain human intervention. These rights may be limited in some situations - for example, where we ca"
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.cotality.com/au"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.cotality.com/au/legal/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.cotality.com/au/legal/privacy-policy"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": {
+          "source": "privacy_policy",
+          "url": "https://www.cotality.com/au/legal/privacy-policy"
+        }
+      }
+    },
+    {
+      "name": "Rent.com.au",
+      "domain": "rent.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.rent.com.au/",
+      "finalUrl": "https://www.rent.com.au/",
+      "canonicalHost": "rent.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Flatmates.com.au",
+      "domain": "flatmates.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.flatmates.com.au/",
+      "finalUrl": "https://www.flatmates.com.au/",
+      "canonicalHost": "flatmates.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_429",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "LockedOn CRM",
+      "domain": "lockedon.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.lockedon.com/",
+      "finalUrl": "https://lockedon.com/",
+      "canonicalHost": "lockedon.com",
+      "privacyPolicyUrl": "https://lockedon.com/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1244,
+      "privacyWords": 1737,
+      "totalWords": 2981,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": true,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": "rsonal information we obtain. LockedOn is bound by the Privacy Act 1988 (Cth) (“The Act”), and the Australian Privacy Principles (“The APPs”) set",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": "in, feedback flows straight into your real estate CRM. Trust Accounting Deep integration with Guardian by Inhabit - Australia's leading trust acco",
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://lockedon.com/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": {
+          "source": "homepage",
+          "url": "https://lockedon.com/"
+        },
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Openn",
+      "domain": "openn.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.openn.com/",
+      "finalUrl": "https://www.openn.com/en-au/",
+      "canonicalHost": "openn.com",
+      "privacyPolicyUrl": "https://www.openn.com/en-au/terms/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 732,
+      "privacyWords": 2590,
+      "totalWords": 3322,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": "als with comparable sales, built in minutes. See Pitch AI The best way to buy and sell property Enjoy real-time, digital property tr",
+        "privacy_act_or_app8": "legal obligations under applicable law, including the Privacy Act 1988 (Cth). If you supply personal information to us about another person, we a",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.openn.com/en-au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.openn.com/en-au/terms/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Realty.com.au",
+      "domain": "realty.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.realty.com.au/",
+      "finalUrl": "https://www.realty.com.au/",
+      "canonicalHost": "realty.com.au",
+      "privacyPolicyUrl": "https://www.realty.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 361,
+      "privacyWords": 1005,
+      "totalWords": 1366,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automation": "d marketplace. Realty's proprietary alerts engine uses AI-powered semantic analysis , to match buyer briefs with property listings in real t",
+        "privacy_act_or_app8": "er and as otherwise required. Types of information The Privacy Act 1998 (Cth) (Privacy Act) defines types of information, including Personal",
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://www.realty.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.realty.com.au/privacy"
+        },
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "MyConnect",
+      "domain": "myconnect.com.au",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.myconnect.com.au/",
+      "finalUrl": "https://www.myconnect.com.au/",
+      "canonicalHost": "myconnect.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_503",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Sorted Services",
+      "domain": "sortedservices.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.sortedservices.com/",
+      "finalUrl": "https://www.sortedservices.com/",
+      "canonicalHost": "sortedservices.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automation": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": false,
+        "human_approval_gate": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": null,
+        "human_approval_gate": null
+      }
+    },
+    {
+      "name": "Property Inspect",
+      "domain": "propertyinspect.com",
+      "segment": "proptech_platforms",
+      "segmentLabel": "AU PropTech, Trust Accounting & Tenant-Screening Platforms",
+      "url": "https://www.propertyinspect.com/",
+      "finalUrl": "https://propertyinspect.com/",
+      "canonicalHost": "propertyinspect.com",
+      "privacyPolicyUrl": "https://propertyinspect.com/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1185,
+      "privacyWords": 2691,
+      "totalWords": 3876,
+      "metrics": {
+        "ai_or_automation": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "trust_or_tenancy_compliance": false,
+        "zero_training_or_tenant_data_guard": true,
+        "human_approval_gate": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automation": "ogic, routing and escalations - configured, not coded. AI-assisted reporting New Reduce admin and standardise reports across teams. Learn abo",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "nformation, to object to decisions being made based on automated processing where the decision will produce a legal effect or a similarly significant effect on you, to stop unauthorised tran",
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": "rts across teams. Learn about InspectAI Compliant with SOC 2 Cyber Essentials Plus GDPR DPA HIPAA-ready Customers Outcomes that pay the",
+        "human_approval_gate": null
+      },
+      "snippetMeta": {
+        "ai_or_automation": {
+          "source": "homepage",
+          "url": "https://propertyinspect.com/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://propertyinspect.com/privacy/"
+        },
+        "trust_or_tenancy_compliance": null,
+        "zero_training_or_tenant_data_guard": {
+          "source": "homepage",
+          "url": "https://propertyinspect.com/"
+        },
+        "human_approval_gate": null
+      }
+    }
+  ],
+  "companionInteractiveBenchmark": "https://theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/"
+}

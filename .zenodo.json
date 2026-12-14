@@ -19,6 +19,7 @@
     "ai readiness checklist",
     "vendor evaluation rubric",
     "australian state ai adoption benchmark 2026",
+    "australian real estate strata ai privacy benchmark 2026",
     "open dataset 2026"
   ],
   "related_identifiers": [
@@ -34,6 +35,7 @@
     { "identifier": "https://theaiconsultancy.com.au/supply-chain-mining-ai-erp-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "https://theaiconsultancy.com.au/wholesale-ecommerce-ai-order-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "https://theaiconsultancy.com.au/ai-automation-agency-tco-lockin-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "10.5281/zenodo.24810246", "relation": "references", "scheme": "doi" },
     { "identifier": "https://www.npmjs.com/package/au-ai-roi-estimator", "relation": "isSupplementedBy", "scheme": "url" },
