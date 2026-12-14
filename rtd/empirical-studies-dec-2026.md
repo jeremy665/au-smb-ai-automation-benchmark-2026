@@ -1,4 +1,4 @@
-# December 2026 Australian Empirical Benchmarks (Datasets 06 to 13)
+# December 2026 Australian Empirical Benchmarks (Datasets 06 to 14)
 
 ## Dataset 06: Australian APP 1.7-1.9 ADM 44-Policy Study
 Three days after Privacy Act APP 1.7 to 1.9 commenced on 10 December 2026, 61% (27/44) of readable Australian privacy policies contained ADM wording, led by Finance & Banking (100%) vs Retail & Transport (38%), while only 2% (1/44) cited APP 1.7 to 1.9 by clause number.
@@ -27,3 +27,7 @@ Interactive tool: [AU Construction & Trades AI Quoting Benchmark](https://theaic
 ## Dataset 13: Australian Supply Chain, Freight & Mining AI ERP, Docket & CoR Study (54 Sites)
 Across 54 readable Australian freight/3PL/transport (17), mining & METS contractor (19), and ERP/WMS/mine-tech software (18) public homepages (73 checked on 14 December 2026, 19 excluded), 26% (14/54) overall and 72% (13/18) of software platforms marketed AI or automation vs only 3% (1/36: Toll Group) of readable freight and mining operators (0/19 mining/METS), 15% (8/54; 44% of software vs 0/36 operators) cited EDI/API/ERP integration, 15% (8/54) cited Chain of Responsibility, traceability, or safety exception controls, 31% (17/54) highlighted remote operations, tracking, or POD, and only 6% (3/54: CartonCloud, WiseTech Global, CargoWise) published cybersecurity or ISO 27001 / SOC 2 posture.
 Interactive tool: [AU Supply Chain & Mining AI ERP Benchmark](https://theaiconsultancy.com.au/supply-chain-mining-ai-erp-benchmark-australia/).
+
+## Dataset 14: Australian Wholesale, Foodservice & E-Commerce AI Order Entry Study (51 Sites)
+Across 51 readable Australian B2B trade/industrial wholesaler (25), foodservice/hospitality distributor (12), and retail/e-commerce/order-tech (14) public homepages (75 checked on 14 December 2026, 24 excluded), 12% (6/51) mentioned AI or automated ordering (0% across all 25 B2B trade wholesalers vs 25% of foodservice and 21% of retail/order-tech), 6% (3/51: FoodByUs, Aligent, Shippit) cited B2B EDI/ERP sync, 20% (10/51) cited live pricing, stock, or credit, 4% (2/51: Reward Hospitality, Campbells Wholesale) cited GST/ABN/tax-invoice or approval workflows, 31% (16/51) highlighted AU branch or warehouse fulfilment, and only 4% (2/51: Aligent, Shippit) published cybersecurity or Privacy Act posture.
+Interactive tool: [AU Wholesale & E-Commerce AI Order Entry Benchmark](https://theaiconsultancy.com.au/wholesale-ecommerce-ai-order-benchmark-australia/).

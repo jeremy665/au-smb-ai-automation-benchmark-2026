@@ -31,6 +31,7 @@
     { "identifier": "https://theaiconsultancy.com.au/legal-accounting-ai-confidentiality-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "https://theaiconsultancy.com.au/supply-chain-mining-ai-erp-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://theaiconsultancy.com.au/wholesale-ecommerce-ai-order-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "https://theaiconsultancy.com.au/ai-automation-agency-tco-lockin-benchmark-australia/", "relation": "isSupplementTo", "scheme": "url" },
     { "identifier": "10.5281/zenodo.24810246", "relation": "references", "scheme": "doi" },
     { "identifier": "https://www.npmjs.com/package/au-ai-roi-estimator", "relation": "isSupplementedBy", "scheme": "url" },
