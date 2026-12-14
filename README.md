@@ -1,11 +1,15 @@
 # Australian SMB AI Automation Benchmark and Playbook (2026)
 
-Open **CC-BY-4.0** machine-readable CSV reference tables, codebook, and operational playbook for Australian small and medium businesses (5 to 199 staff) evaluating AI workflow automation, readiness, Privacy Act 1988 / APP 1.7 to 1.9 compliance, and vendor selection as of December 2026.
+> **National Research Hub & Journalist Press Kit (December 2026):** Explore all **12 live Australian AI benchmarks**, **611 readable Australian organisation audits** (from 824 checked URLs), **24 ATO GST/ABN invoice fixtures**, and **official ABS 8165.0 demography across 2,814,778 active Australian businesses** in one reproducible portal at **[theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)**. Permanent CERN Zenodo Concept DOI (always latest): [10.5281/zenodo.25075440](https://doi.org/10.5281/zenodo.25075440) (latest v2.3.0: [zenodo.org/records/25176250](https://zenodo.org/records/25176250)).
+
+Open **CC-BY-4.0** machine-readable CSV/JSON reference tables (Datasets 01 to 18), codebook, and operational playbook for Australian small and medium businesses (5 to 199 staff) and sector leaders evaluating AI workflow automation, readiness, Privacy Act 1988 / APP 1.7 to 1.9 compliance, and vendor selection as of December 2026.
 
 Zero personal data, zero client-identifiable records, and zero invented survey statistics. Every figure is either cited directly from an official Australian public source (ABS, Federal Register of Legislation, OAIC, Department of Industry, Science and Resources, ATO) or explicitly labelled as a `modelled_planning_assumption`.
 
-Companion open-source CLI and library: [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator) ([GitHub](https://github.com/jeremy665/au-ai-roi-estimator)).
-Interactive Australian calculators and guides: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/) ([AI ROI Calculator](https://theaiconsultancy.com.au/#calculator)).
+- **Crown-Jewel National Research Hub (12 Live Benchmarks, 611 AU Orgs, Press Kit):** [theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)
+- **Interactive Australian Calculators & Overview:** [theaiconsultancy.com.au](https://theaiconsultancy.com.au/) ([AI ROI Calculator](https://theaiconsultancy.com.au/#calculator))
+- **Official MCP Registry Server (Zero-Dependency MIT):** [`au-compliance-mcp`](https://www.npmjs.com/package/au-compliance-mcp) (`io.github.jeremy665/au-compliance-mcp` on [registry.modelcontextprotocol.io](https://registry.modelcontextprotocol.io/v0/servers?search=au-compliance-mcp) | [GitHub](https://github.com/jeremy665/au-compliance-mcp) | [DOI 10.5281/zenodo.25175629](https://doi.org/10.5281/zenodo.25175629))
+- **11 Companion Open-Source MIT CLI & MCP Packages (npm):** [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator), [`au-gst-invoice-validator`](https://www.npmjs.com/package/au-gst-invoice-validator), [`au-app-adm-checker`](https://www.npmjs.com/package/au-app-adm-checker), [`au-ai-agency-tco`](https://www.npmjs.com/package/au-ai-agency-tco), [`au-health-ndis-ai-privacy`](https://www.npmjs.com/package/au-health-ndis-ai-privacy), [`au-legal-accounting-ai-audit`](https://www.npmjs.com/package/au-legal-accounting-ai-audit), [`au-construction-ai-estimator`](https://www.npmjs.com/package/au-construction-ai-estimator), [`au-compliance-mcp`](https://www.npmjs.com/package/au-compliance-mcp), [`au-supply-chain-ai-validator`](https://www.npmjs.com/package/au-supply-chain-ai-validator), [`au-wholesale-order-validator`](https://www.npmjs.com/package/au-wholesale-order-validator), and [`au-state-ai-benchmark`](https://www.npmjs.com/package/au-state-ai-benchmark).
 
 ---
 
@@ -51,6 +55,7 @@ Plain-English Australian SMB AI Automation Playbook (2026) tying together the AB
 ## Related Resources and Archives
 
 - **Interactive Australian AI Consultancy Tools:**
+  - **[Australian National AI Research Hub & Journalist Press Kit (12 Benchmarks, 611 AU Orgs, ABS 8165.0)](https://theaiconsultancy.com.au/research/)**
   - [Australian AI Consultancy Overview & ROI Calculator](https://theaiconsultancy.com.au/)
   - [AI Automation Agency vs Engineering Guide](https://theaiconsultancy.com.au/ai-automation-agency-australia/)
   - [AI Consulting for Small Business Australia](https://theaiconsultancy.com.au/ai-consulting-small-business-australia/)
@@ -59,7 +64,19 @@ Plain-English Australian SMB AI Automation Playbook (2026) tying together the AB
   - [AI Consulting Cost & Scope Planner](https://theaiconsultancy.com.au/ai-consulting-cost-australia/)
   - [Xero & ERP AI Integration Readiness Guide](https://theaiconsultancy.com.au/xero-erp-ai-integration-australia/)
   - [AI Strategy & 6-Point Readiness Checklist](https://theaiconsultancy.com.au/ai-strategy-and-readiness/)
-- **Companion Open-Source CLI & Library (MIT):** [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator) ([GitHub](https://github.com/jeremy665/au-ai-roi-estimator))
+- **Companion Open-Source MIT CLI & MCP Packages (11 Live Packages on npm):**
+  1. [`au-ai-roi-estimator`](https://www.npmjs.com/package/au-ai-roi-estimator) ([GitHub](https://github.com/jeremy665/au-ai-roi-estimator)) - 46-week AUD ROI & 6-point readiness scorer
+  2. [`au-gst-invoice-validator`](https://www.npmjs.com/package/au-gst-invoice-validator) ([GitHub](https://github.com/jeremy665/au-gst-invoice-validator)) - ATO Mod-89 ABN & Xero/MYOB/Cin7 GST gate
+  3. [`au-app-adm-checker`](https://www.npmjs.com/package/au-app-adm-checker) ([GitHub](https://github.com/jeremy665/au-app-adm-checker)) - Privacy Act APP 1.7-1.9 ADM disclosure screener
+  4. [`au-ai-agency-tco`](https://www.npmjs.com/package/au-ai-agency-tco) ([GitHub](https://github.com/jeremy665/au-ai-agency-tco)) - 3-year agency TCO & exit lock-in modeller
+  5. [`au-health-ndis-ai-privacy`](https://www.npmjs.com/package/au-health-ndis-ai-privacy) ([GitHub](https://github.com/jeremy665/au-health-ndis-ai-privacy)) - NDIS & Healthcare Privacy Act APP 3/8/1.7 & TGA SaMD boundary screener
+  6. [`au-legal-accounting-ai-audit`](https://www.npmjs.com/package/au-legal-accounting-ai-audit) ([GitHub](https://github.com/jeremy665/au-legal-accounting-ai-audit)) - AU Legal, Accounting & AFSL APES 110, TPB & Legal Privilege AI audit CLI
+  7. [`au-construction-ai-estimator`](https://www.npmjs.com/package/au-construction-ai-estimator) ([GitHub](https://github.com/jeremy665/au-construction-ai-estimator)) - AU Construction, Civil & Trades quoting, 2% supplier drift & ABN/licence gate CLI
+  8. [`au-compliance-mcp`](https://www.npmjs.com/package/au-compliance-mcp) ([GitHub](https://github.com/jeremy665/au-compliance-mcp) | [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=au-compliance-mcp) | [RTD](https://au-compliance-mcp.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25175629](https://doi.org/10.5281/zenodo.25175629)) - Official zero-dependency Australian Compliance & ATO GST MCP server
+  9. [`au-supply-chain-ai-validator`](https://www.npmjs.com/package/au-supply-chain-ai-validator) ([GitHub](https://github.com/jeremy665/au-supply-chain-ai-validator) | [RTD](https://au-supply-chain-ai-validator.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25175687](https://doi.org/10.5281/zenodo.25175687)) - AU Freight, 3PL & Mining/METS HVNL CoR, FIFO offline & rate variance CLI
+  10. [`au-wholesale-order-validator`](https://www.npmjs.com/package/au-wholesale-order-validator) ([GitHub](https://github.com/jeremy665/au-wholesale-order-validator) | [RTD](https://au-wholesale-order-validator.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25177093](https://doi.org/10.5281/zenodo.25177093)) - AU B2B Wholesale, Foodservice & E-Com order re-keying ROI, mixed-GST & catch-weight PO exception gate CLI
+  11. [`au-state-ai-benchmark`](https://www.npmjs.com/package/au-state-ai-benchmark) ([GitHub](https://github.com/jeremy665/au-state-ai-benchmark) | [RTD](https://au-state-ai-benchmark.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25177108](https://doi.org/10.5281/zenodo.25177108)) - Official ABS 8165.0 8-state AI adoption, 7-study 376-org governance synthesis & 1-click citations CLI
+- **Permanent Dataset Archive (CC-BY-4.0):** Concept DOI [10.5281/zenodo.25075440](https://doi.org/10.5281/zenodo.25075440) (latest v2.3.0: [zenodo.org/records/25176250](https://zenodo.org/records/25176250)) | [Read the Docs](https://au-smb-ai-automation-benchmark-2026.readthedocs.io/en/latest/) | [GitLab Mirror](https://gitlab.com/jeremy411/au-smb-ai-automation-benchmark-2026)
 - **Prior Companion Mid-Market Dataset (CC-BY-4.0):** [DOI 10.5281/zenodo.24810246](https://doi.org/10.5281/zenodo.24810246)
 
 ## Official Australian Sources Cited

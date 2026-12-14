@@ -1,7 +1,10 @@
 # Australian SMB AI Automation Benchmark and Playbook (2026, v2.3.0)
 
+> **National Research Hub & Journalist Press Kit (December 2026):** Access all **12 live Australian AI benchmarks**, **611 readable Australian organisation audits** (824 checked URLs), **24 ATO GST/ABN fixtures**, and **official ABS 8165.0 counts across 2,814,778 active Australian businesses** at **[theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)**. Permanent CERN Zenodo Concept DOI: [10.5281/zenodo.25075440](https://doi.org/10.5281/zenodo.25075440) (v2.3.0: [zenodo.org/records/25176250](https://zenodo.org/records/25176250)).
+
 Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 18), and operational playbook for Australian small and medium businesses (5 to 199 staff).
 
+- **Australian National AI Research Hub (12 Live Benchmarks, 611 AU Orgs, ABS 8165.0):** [theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)
 - Interactive Australian AI ROI Calculator & Hub: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/)
 - Asset #1 (APP 1.7-1.9 ADM Checker & 44-Policy AU Study): [theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/](https://theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/)
 - Asset #2 (Xero/MYOB/Cin7 24-Case GST Benchmark & 39-Site ERP Scan): [theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/)
@@ -16,7 +19,7 @@ Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies 
 - Asset #11 (69-Site AU Retail, Hospitality & Franchise AI Rostering, Award Payroll & Privacy Benchmark): [theaiconsultancy.com.au/retail-hospitality-payroll-ai-benchmark-australia/](https://theaiconsultancy.com.au/retail-hospitality-payroll-ai-benchmark-australia/)
 - Asset #12 (61-Site AU Universities, TAFE, RTO & EdTech AI Governance, TEQSA/ASQA & Student Privacy Benchmark): [theaiconsultancy.com.au/education-tafe-rto-ai-governance-benchmark-australia/](https://theaiconsultancy.com.au/education-tafe-rto-ai-governance-benchmark-australia/)
 
-## Companion Open-Source MIT CLI Packages (npm)
+## Companion Open-Source MIT CLI & MCP Packages (11 Live Packages on npm)
 
 - [au-ai-roi-estimator](https://www.npmjs.com/package/au-ai-roi-estimator) (46-week AUD ROI & 6-point readiness scorer)
 - [au-gst-invoice-validator](https://www.npmjs.com/package/au-gst-invoice-validator) (ATO Mod-89 ABN & Xero/MYOB/Cin7 GST gate)
@@ -25,3 +28,7 @@ Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies 
 - [au-health-ndis-ai-privacy](https://www.npmjs.com/package/au-health-ndis-ai-privacy) (NDIS & Healthcare Privacy Act APP 3/8/1.7 & TGA SaMD boundary screener)
 - [au-legal-accounting-ai-audit](https://www.npmjs.com/package/au-legal-accounting-ai-audit) (AU Legal, Accounting & AFSL APES 110, TPB & Legal Privilege AI audit CLI)
 - [au-construction-ai-estimator](https://www.npmjs.com/package/au-construction-ai-estimator) (AU Construction, Civil & Trades AI quoting, 2% supplier price-drift exposure & subcontractor ABN/licence gate CLI)
+- [au-compliance-mcp](https://www.npmjs.com/package/au-compliance-mcp) (Official MCP Registry `io.github.jeremy665/au-compliance-mcp`, zero-dependency Australian ATO ABN/GST, APP 1.7 ADM, TCO & ABS 8165.0 MCP server | [RTD](https://au-compliance-mcp.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25175629](https://doi.org/10.5281/zenodo.25175629))
+- [au-supply-chain-ai-validator](https://www.npmjs.com/package/au-supply-chain-ai-validator) (AU Freight, 3PL & Mining/METS HVNL CoR, FIFO offline dispatch & rate variance CLI | [RTD](https://au-supply-chain-ai-validator.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25175687](https://doi.org/10.5281/zenodo.25175687))
+- [au-wholesale-order-validator](https://www.npmjs.com/package/au-wholesale-order-validator) (AU B2B Wholesale, Foodservice & E-Com order re-keying ROI, mixed-GST & catch-weight PO exception gate CLI | [RTD](https://au-wholesale-order-validator.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25177093](https://doi.org/10.5281/zenodo.25177093))
+- [au-state-ai-benchmark](https://www.npmjs.com/package/au-state-ai-benchmark) (Official ABS 8165.0 8-state AI adoption, 7-study 376-org governance synthesis & 1-click citations CLI | [RTD](https://au-state-ai-benchmark.readthedocs.io/en/latest/) | [DOI 10.5281/zenodo.25177108](https://doi.org/10.5281/zenodo.25177108))
