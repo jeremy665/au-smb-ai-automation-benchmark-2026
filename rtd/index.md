@@ -1,6 +1,6 @@
-# Australian SMB AI Automation Benchmark and Playbook (2026, v2.2.0)
+# Australian SMB AI Automation Benchmark and Playbook (2026, v2.3.0)
 
-Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 17), and operational playbook for Australian small and medium businesses (5 to 199 staff).
+Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 18), and operational playbook for Australian small and medium businesses (5 to 199 staff).
 
 - Interactive Australian AI ROI Calculator & Hub: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/)
 - Asset #1 (APP 1.7-1.9 ADM Checker & 44-Policy AU Study): [theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/](https://theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/)
@@ -14,6 +14,7 @@ Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies 
 - Asset #9 (Flagship Australian State-by-State AI Adoption Benchmark, ABS 8165.0 & 7-Study 376-Org Synthesis): [theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/](https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/)
 - Asset #10 (66-Site AU Real Estate, Strata & Property Management AI Privacy & Trust-Accounting Benchmark): [theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/](https://theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/)
 - Asset #11 (69-Site AU Retail, Hospitality & Franchise AI Rostering, Award Payroll & Privacy Benchmark): [theaiconsultancy.com.au/retail-hospitality-payroll-ai-benchmark-australia/](https://theaiconsultancy.com.au/retail-hospitality-payroll-ai-benchmark-australia/)
+- Asset #12 (61-Site AU Universities, TAFE, RTO & EdTech AI Governance, TEQSA/ASQA & Student Privacy Benchmark): [theaiconsultancy.com.au/education-tafe-rto-ai-governance-benchmark-australia/](https://theaiconsultancy.com.au/education-tafe-rto-ai-governance-benchmark-australia/)
 
 ## Companion Open-Source MIT CLI Packages (npm)
 

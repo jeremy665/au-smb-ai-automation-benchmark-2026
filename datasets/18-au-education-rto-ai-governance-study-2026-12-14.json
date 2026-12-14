@@ -1,0 +1,4549 @@
+{
+  "studyTitle": "Australian Universities, TAFE & RTO AI Governance, ASQA/TEQSA & Privacy Benchmark (2026)",
+  "slug": "au-education-rto-ai-governance-study-2026",
+  "checkedDate": "2026-12-14",
+  "attribution": "https://theaiconsultancy.com.au/",
+  "methodology": "Reproducible zero-spend static-HTML body-only two-surface scan of public Australian university, TAFE/RTO, and EdTech/RTO SMS/LMS platform homepages and linked HTML privacy policies. Strips <head>, <script>, <style>, <noscript>, <svg>, <header>, <nav>, <footer>, <aside>, and cookie/modal overlays prior to matching. Excludes WAF/bot blocks, login redirects, third-party widget privacy links, non-HTML/PDF policies, thin pages (<80 homepage body words or <250 privacy policy body words), client/competitor conflicts, negated AI/manual-review claims, generic news/course-category teasers, and duplicate canonical hosts or shared group privacy policies. Strictly observational public wording.",
+  "checkedCount": 93,
+  "readableCount": 61,
+  "excludedCount": 32,
+  "urlsChecked": 93,
+  "readableSites": 61,
+  "excludedSites": 32,
+  "totals": {
+    "ai_governance_or_genai_policy": 23,
+    "ai_governance_or_genai_policy_pct": 38,
+    "teqsa_or_asqa_compliance": 18,
+    "teqsa_or_asqa_compliance_pct": 30,
+    "privacy_act_or_app8": 49,
+    "privacy_act_or_app8_pct": 80,
+    "adm_or_app17": 14,
+    "adm_or_app17_pct": 23,
+    "student_data_sovereignty_guard": 12,
+    "student_data_sovereignty_guard_pct": 20,
+    "human_assessment_oversight": 6,
+    "human_assessment_oversight_pct": 10
+  },
+  "segments": [
+    {
+      "segment": "universities",
+      "label": "AU Universities (Go8, ATN & Regional)",
+      "checked": 36,
+      "readable": 18,
+      "ai_governance_or_genai_policy": 4,
+      "ai_governance_or_genai_policy_pct": 22,
+      "teqsa_or_asqa_compliance": 4,
+      "teqsa_or_asqa_compliance_pct": 22,
+      "privacy_act_or_app8": 14,
+      "privacy_act_or_app8_pct": 78,
+      "adm_or_app17": 2,
+      "adm_or_app17_pct": 11,
+      "student_data_sovereignty_guard": 0,
+      "student_data_sovereignty_guard_pct": 0,
+      "human_assessment_oversight": 2,
+      "human_assessment_oversight_pct": 11
+    },
+    {
+      "segment": "tafe_and_rtos",
+      "label": "AU TAFE Institutes & Major RTOs",
+      "checked": 29,
+      "readable": 21,
+      "ai_governance_or_genai_policy": 5,
+      "ai_governance_or_genai_policy_pct": 24,
+      "teqsa_or_asqa_compliance": 11,
+      "teqsa_or_asqa_compliance_pct": 52,
+      "privacy_act_or_app8": 17,
+      "privacy_act_or_app8_pct": 81,
+      "adm_or_app17": 4,
+      "adm_or_app17_pct": 19,
+      "student_data_sovereignty_guard": 0,
+      "student_data_sovereignty_guard_pct": 0,
+      "human_assessment_oversight": 2,
+      "human_assessment_oversight_pct": 10
+    },
+    {
+      "segment": "edtech_lms_platforms",
+      "label": "AU EdTech, RTO SMS & LMS Platforms",
+      "checked": 28,
+      "readable": 22,
+      "ai_governance_or_genai_policy": 14,
+      "ai_governance_or_genai_policy_pct": 64,
+      "teqsa_or_asqa_compliance": 3,
+      "teqsa_or_asqa_compliance_pct": 14,
+      "privacy_act_or_app8": 18,
+      "privacy_act_or_app8_pct": 82,
+      "adm_or_app17": 8,
+      "adm_or_app17_pct": 36,
+      "student_data_sovereignty_guard": 12,
+      "student_data_sovereignty_guard_pct": 55,
+      "human_assessment_oversight": 2,
+      "human_assessment_oversight_pct": 9
+    }
+  ],
+  "leaders": [
+    {
+      "name": "Bendigo Kangan Institute (Kangan TAFE)",
+      "domain": "kangan.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "teqsa_or_asqa_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_assessment_oversight"
+      ],
+      "finalUrl": "https://www.kangan.edu.au/",
+      "privacyPolicyUrl": "https://www.kangan.edu.au/privacy--statement"
+    },
+    {
+      "name": "SkilTrak",
+      "domain": "skiltrak.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "teqsa_or_asqa_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "student_data_sovereignty_guard"
+      ],
+      "finalUrl": "https://www.skiltrak.com.au/",
+      "privacyPolicyUrl": "https://www.skiltrak.com.au/privacy-policy"
+    },
+    {
+      "name": "VETtrak (ReadyTech)",
+      "domain": "vettrak.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "teqsa_or_asqa_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "student_data_sovereignty_guard"
+      ],
+      "finalUrl": "https://readytech.io/what-we-do/education/products/vettrak/overview",
+      "privacyPolicyUrl": "https://readytech.io/security-and-compliance/privacy-policy"
+    },
+    {
+      "name": "3P Learning",
+      "domain": "3plearning.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "student_data_sovereignty_guard"
+      ],
+      "finalUrl": "https://www.3plearning.com/",
+      "privacyPolicyUrl": "https://privacy.3plearning.com/policy"
+    },
+    {
+      "name": "Kaplan Professional",
+      "domain": "kaplanprofessional.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "teqsa_or_asqa_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17"
+      ],
+      "finalUrl": "https://www.kaplanprofessional.edu.au/",
+      "privacyPolicyUrl": "https://www.kaplanprofessional.edu.au/privacy-policy/"
+    },
+    {
+      "name": "RMIT University",
+      "domain": "rmit.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "teqsa_or_asqa_compliance",
+        "adm_or_app17",
+        "human_assessment_oversight"
+      ],
+      "finalUrl": "https://www.rmit.edu.au/",
+      "privacyPolicyUrl": "https://www.rmit.edu.au/utilities/privacy"
+    },
+    {
+      "name": "South Metropolitan TAFE WA",
+      "domain": "southmetrotafe.wa.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "teqsa_or_asqa_compliance",
+        "adm_or_app17",
+        "human_assessment_oversight"
+      ],
+      "finalUrl": "https://www.southmetrotafe.wa.edu.au/",
+      "privacyPolicyUrl": "https://www.southmetrotafe.wa.edu.au/privacy-south-metropolitan-tafe"
+    },
+    {
+      "name": "Curtin University",
+      "domain": "curtin.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_assessment_oversight"
+      ],
+      "finalUrl": "https://www.curtin.edu.au/",
+      "privacyPolicyUrl": "https://www.curtin.edu.au/about/governance/privacy/"
+    },
+    {
+      "name": "Compass Education",
+      "domain": "compass.education",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 3,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "privacy_act_or_app8",
+        "student_data_sovereignty_guard"
+      ],
+      "finalUrl": "https://www.compass.education/",
+      "privacyPolicyUrl": "https://policies.compass.education/privacy"
+    },
+    {
+      "name": "Education Perfect",
+      "domain": "educationperfect.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 3,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "privacy_act_or_app8",
+        "student_data_sovereignty_guard"
+      ],
+      "finalUrl": "https://www.educationperfect.com/",
+      "privacyPolicyUrl": "https://www.educationperfect.com/privacy-policy/"
+    },
+    {
+      "name": "ELMO Learning",
+      "domain": "elmosoftware.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 3,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "privacy_act_or_app8",
+        "adm_or_app17"
+      ],
+      "finalUrl": "https://elmosoftware.com.au/",
+      "privacyPolicyUrl": "https://elmosoftware.com.au/privacy"
+    },
+    {
+      "name": "Studiosity",
+      "domain": "studiosity.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "score": 3,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_governance_or_genai_policy",
+        "privacy_act_or_app8",
+        "student_data_sovereignty_guard"
+      ],
+      "finalUrl": "https://www.studiosity.com/",
+      "privacyPolicyUrl": "https://studiosity.com/connect/policy_agreements/4/privacy"
+    }
+  ],
+  "records": [
+    {
+      "name": "University of Melbourne",
+      "domain": "unimelb.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.unimelb.edu.au/",
+      "finalUrl": "https://www.unimelb.edu.au/",
+      "canonicalHost": "unimelb.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Sydney",
+      "domain": "sydney.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.sydney.edu.au/",
+      "finalUrl": "https://www.sydney.edu.au/",
+      "canonicalHost": "sydney.edu.au",
+      "privacyPolicyUrl": "https://www.sydney.edu.au/about-us/leadership-and-governance/privacy-and-university-information/privacy-at-the-university.html",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 420,
+      "privacyWords": 1080,
+      "totalWords": 1500,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "onal information in accordance with the following: NSW Privacy and Personal Information Protection Act 1998 (NSW) (PPIPA) Health Records and Information Privacy Act 2002 (NSW) (",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.sydney.edu.au/about-us/leadership-and-governance/privacy-and-university-information/privacy-at-the-university.html"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "UNSW Sydney",
+      "domain": "unsw.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.unsw.edu.au/",
+      "finalUrl": "https://www.unsw.edu.au/",
+      "canonicalHost": "unsw.edu.au",
+      "privacyPolicyUrl": "https://www.unsw.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 723,
+      "privacyWords": 1064,
+      "totalWords": 1787,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "nted measures to comply with our obligations under the Privacy and Personal Information Protection Act 1998 (NSW) (\"the Act\") and other privacy laws including the Privacy Act 19",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.unsw.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Queensland",
+      "domain": "uq.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.uq.edu.au/",
+      "finalUrl": "https://www.uq.edu.au/",
+      "canonicalHost": "uq.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "fetch failed",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Monash University",
+      "domain": "monash.edu",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.monash.edu/",
+      "finalUrl": "https://www.monash.edu/",
+      "canonicalHost": "monash.edu",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Australian National University",
+      "domain": "anu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.anu.edu.au/",
+      "finalUrl": "https://www.anu.edu.au/",
+      "canonicalHost": "anu.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Western Australia",
+      "domain": "uwa.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.uwa.edu.au/",
+      "finalUrl": "https://www.uwa.edu.au/home",
+      "canonicalHost": "uwa.edu.au",
+      "privacyPolicyUrl": "https://www.uwa.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 659,
+      "privacyWords": 617,
+      "totalWords": 1276,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "orce on the 1 July 2026. UWA also must comply with the Privacy Act 1988 (Commonwealth), in relation to students’ personal information obtained for",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.uwa.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Adelaide University",
+      "domain": "adelaide.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.adelaide.edu.au/",
+      "finalUrl": "https://adelaide.edu.au/",
+      "canonicalHost": "adelaide.edu.au",
+      "privacyPolicyUrl": "https://adelaide.edu.au/about/privacy-notification/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 950,
+      "privacyWords": 1203,
+      "totalWords": 2153,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "at we hold, how you may complain about a breach of the Australian Privacy Principles, and how we will deal with any such complaint. We may update our Privacy P",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://adelaide.edu.au/about/privacy-notification/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Technology Sydney",
+      "domain": "uts.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.uts.edu.au/",
+      "finalUrl": "https://www.uts.edu.au/",
+      "canonicalHost": "uts.edu.au",
+      "privacyPolicyUrl": "https://www.uts.edu.au/about/leadership-governance/web-statements/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 835,
+      "privacyWords": 561,
+      "totalWords": 1396,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Queensland University of Technology",
+      "domain": "qut.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.qut.edu.au/",
+      "finalUrl": "https://www.qut.edu.au/",
+      "canonicalHost": "qut.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "RMIT University",
+      "domain": "rmit.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.rmit.edu.au/",
+      "finalUrl": "https://www.rmit.edu.au/",
+      "canonicalHost": "rmit.edu.au",
+      "privacyPolicyUrl": "https://www.rmit.edu.au/utilities/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 660,
+      "privacyWords": 3110,
+      "totalWords": 3770,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ion of computer programs, including automated systems, artificial intelligence (AI) and machine learning processes, software, algorithms and generative A",
+        "teqsa_or_asqa_compliance": "| Website feedback | Complaints | ABN 49 781 030 034 | CRICOS provider number: 00122A | TEQSA provider number: PRV12145 | RTO Code: 3046",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "and we will do our very best to resolve your issue. 5. Automated Decision Making Automated Decision Making typically refers to the use of a computer progra",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": "formed by automated systems are subject to appropriate human oversight and review. Please note that where AI is used to make decisions or assist"
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://www.rmit.edu.au/utilities/privacy"
+        },
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.rmit.edu.au/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.rmit.edu.au/utilities/privacy"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": {
+          "source": "privacy_policy",
+          "url": "https://www.rmit.edu.au/utilities/privacy"
+        }
+      }
+    },
+    {
+      "name": "Deakin University",
+      "domain": "deakin.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.deakin.edu.au/",
+      "finalUrl": "https://www.deakin.edu.au/",
+      "canonicalHost": "deakin.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Macquarie University",
+      "domain": "mq.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.mq.edu.au/",
+      "finalUrl": "https://www.mq.edu.au/",
+      "canonicalHost": "mq.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Griffith University",
+      "domain": "griffith.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.griffith.edu.au/",
+      "finalUrl": "https://www.griffith.edu.au/",
+      "canonicalHost": "griffith.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Curtin University",
+      "domain": "curtin.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.curtin.edu.au/",
+      "finalUrl": "https://www.curtin.edu.au/",
+      "canonicalHost": "curtin.edu.au",
+      "privacyPolicyUrl": "https://www.curtin.edu.au/about/governance/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 622,
+      "privacyWords": 1872,
+      "totalWords": 2494,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_governance_or_genai_policy": "Curtin leader earns national recognition for tackling AI assessment challenge As artificial intelligence transforms how university students le",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "(WA (2024). WA Office of the Information Commissioner OAIC privacy management framework Privacy and Responsible Information Sharing A",
+        "adm_or_app17": "onal information. This includes the use of any kind of automated decision making (a system which makes decisions without input from any human). Automated d",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": "university approved tools, systems and processes where human oversight is assured. A Privacy Impact Assessment is used to seek this approval. If"
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.curtin.edu.au/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.curtin.edu.au/about/governance/privacy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.curtin.edu.au/about/governance/privacy/"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": {
+          "source": "privacy_policy",
+          "url": "https://www.curtin.edu.au/about/governance/privacy/"
+        }
+      }
+    },
+    {
+      "name": "University of Wollongong",
+      "domain": "uow.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.uow.edu.au/",
+      "finalUrl": "https://www.uow.edu.au/",
+      "canonicalHost": "uow.edu.au",
+      "privacyPolicyUrl": "https://www.uow.edu.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 385,
+      "privacyWords": 1908,
+      "totalWords": 2293,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": "sions Boards (PDF) Basic Guidance on the Use of Public Generative AI Tools (PDF) Amendments to the Privacy Act 1988 (Cth) Information Sheet (PD",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "sonal and health information as required under the NSW Privacy and Personal Information Protection Act 1998 (PPIPA) and the Health Records and Information Privacy Act 2002 (HRIP",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://www.uow.edu.au/privacy/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.uow.edu.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Newcastle",
+      "domain": "newcastle.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.newcastle.edu.au/",
+      "finalUrl": "https://www.newcastle.edu.au/",
+      "canonicalHost": "newcastle.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Flinders University",
+      "domain": "flinders.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.flinders.edu.au/",
+      "finalUrl": "https://www.flinders.edu.au/",
+      "canonicalHost": "flinders.edu.au",
+      "privacyPolicyUrl": "https://www.flinders.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1169,
+      "privacyWords": 1139,
+      "totalWords": 2308,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "giving our students direct access access to enterprise AI tools, practical learning and skills for an AI-enabled future. Discover the AI A",
+        "teqsa_or_asqa_compliance": "ders Website feedback Disclaimer Accessibility Privacy CRICOS Provider: 00114A TEQSA Provider ID: PRV12097 TEQSA category: Australian Un",
+        "privacy_act_or_app8": "commitment to privacy in accordance with the Australia Privacy Act (cth) including the Australian Privacy Principles (APP’s) defined by the O",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.flinders.edu.au/"
+        },
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.flinders.edu.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.flinders.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Swinburne University of Technology",
+      "domain": "swinburne.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.swinburne.edu.au/",
+      "finalUrl": "https://www.swinburne.edu.au/",
+      "canonicalHost": "swinburne.edu.au",
+      "privacyPolicyUrl": "https://www.swinburne.edu.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 950,
+      "privacyWords": 2003,
+      "totalWords": 2953,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "cable laws and guidelines. Overseas disclosures Before disclosing personal information to an overseas recipient, Swinburne will take reasonable steps to ensure that the recipient does no",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.swinburne.edu.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "La Trobe University",
+      "domain": "latrobe.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.latrobe.edu.au/",
+      "finalUrl": "https://www.latrobe.edu.au/",
+      "canonicalHost": "latrobe.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Western Sydney University",
+      "domain": "westernsydney.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.westernsydney.edu.au/",
+      "finalUrl": "https://www.westernsydney.edu.au/",
+      "canonicalHost": "westernsydney.edu.au",
+      "privacyPolicyUrl": "https://www.westernsydney.edu.au/ougc/cpu/privacy-at-western-sydney-university",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 443,
+      "privacyWords": 276,
+      "totalWords": 719,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Tasmania",
+      "domain": "utas.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.utas.edu.au/",
+      "finalUrl": "https://www.utas.edu.au/",
+      "canonicalHost": "utas.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "James Cook University",
+      "domain": "jcu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.jcu.edu.au/",
+      "finalUrl": "https://www.jcu.edu.au/",
+      "canonicalHost": "jcu.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Edith Cowan University",
+      "domain": "ecu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.ecu.edu.au/",
+      "finalUrl": "https://www.ecu.edu.au/",
+      "canonicalHost": "ecu.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Charles Darwin University",
+      "domain": "cdu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.cdu.edu.au/",
+      "finalUrl": "https://www.cdu.edu.au/",
+      "canonicalHost": "cdu.edu.au",
+      "privacyPolicyUrl": "https://www.cdu.edu.au/about-cdu/leadership-structure/strategic-services-governance/legal/privacy-notice",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1034,
+      "privacyWords": 1112,
+      "totalWords": 2146,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "CDU is not prohibited from disclosing the information. Disclosure of information to overseas recipients For business purposes, to help prevent/detect crime or where required by L",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.cdu.edu.au/about-cdu/leadership-structure/strategic-services-governance/legal/privacy-notice"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "CQUniversity",
+      "domain": "cqu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.cqu.edu.au/",
+      "finalUrl": "https://www.cqu.edu.au/",
+      "canonicalHost": "cqu.edu.au",
+      "privacyPolicyUrl": "https://www.cqu.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 707,
+      "privacyWords": 1485,
+      "totalWords": 2192,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "e of Central Queensland University ABN: 39 181 103 288 RTO Code: 40939 CRICOS: 00219C TEQSA: PRV12073 (Opens in new window) (Opens in new",
+        "privacy_act_or_app8": "n that may be provided. CQUniversity complies with the Information Privacy Act 2009 Qld (IP Act) and takes its obligations under the IP Act seriously. The IP",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.cqu.edu.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.cqu.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Southern Cross University",
+      "domain": "scu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.scu.edu.au/",
+      "finalUrl": "https://www.scu.edu.au/",
+      "canonicalHost": "scu.edu.au",
+      "privacyPolicyUrl": "https://www.scu.edu.au/about/legals--privacy--copyright/privacy-statement/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1529,
+      "privacyWords": 517,
+      "totalWords": 2046,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "University complies with its obligations under the NSW Privacy and Personal Information Protection Act 1998 and the Health Records and Information Privacy Act 2002 or wish to ac",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.scu.edu.au/about/legals--privacy--copyright/privacy-statement/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Australian Catholic University",
+      "domain": "acu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.acu.edu.au/",
+      "finalUrl": "https://www.acu.edu.au/",
+      "canonicalHost": "acu.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Bond University",
+      "domain": "bond.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.bond.edu.au/",
+      "finalUrl": "https://bond.edu.au/",
+      "canonicalHost": "bond.edu.au",
+      "privacyPolicyUrl": "https://bond.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 594,
+      "privacyWords": 1659,
+      "totalWords": 2253,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "otecting your personal information. BU is bound by the Privacy Act 1988 (Cth) (‘Privacy Act’), including the National Privacy Principles (‘NPP’s’)",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://bond.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of the Sunshine Coast",
+      "domain": "usc.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.usc.edu.au/",
+      "finalUrl": "https://www.unisc.edu.au/",
+      "canonicalHost": "unisc.edu.au",
+      "privacyPolicyUrl": "https://www.unisc.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 527,
+      "privacyWords": 7816,
+      "totalWords": 8343,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "and identification (such as images, identifiers like a USI, identity documents like student card, visa, passport and driver’s licence",
+        "privacy_act_or_app8": "s. Last updated 1 December 2025 About In line with the Information Privacy Act 2009 (Qld) (the IP Act) and the Privacy Act 1988 (Cth.) (the Privacy Act) we ar",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.unisc.edu.au/privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.unisc.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Southern Queensland",
+      "domain": "unisq.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.unisq.edu.au/",
+      "finalUrl": "https://www.unisq.edu.au/",
+      "canonicalHost": "unisq.edu.au",
+      "privacyPolicyUrl": "https://www.unisq.edu.au/about-unisq/governance-leadership/corporate-responsibility/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 724,
+      "privacyWords": 316,
+      "totalWords": 1040,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "d other individuals. What is personal information? The Information Privacy Act 2009 defines personal information as 'information or an opinion about an identi",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.unisq.edu.au/about-unisq/governance-leadership/corporate-responsibility/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Canberra",
+      "domain": "canberra.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.canberra.edu.au/",
+      "finalUrl": "https://www.canberra.edu.au/",
+      "canonicalHost": "canberra.edu.au",
+      "privacyPolicyUrl": "https://www.canberra.edu.au/about-uc/policy-and-legislation/library",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 389,
+      "privacyWords": 1873,
+      "totalWords": 2262,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Murdoch University",
+      "domain": "murdoch.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.murdoch.edu.au/",
+      "finalUrl": "https://www.murdoch.edu.au/",
+      "canonicalHost": "murdoch.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of Notre Dame Australia",
+      "domain": "notredame.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.notredame.edu.au/",
+      "finalUrl": "https://www.notredame.edu.au/",
+      "canonicalHost": "notredame.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Charles Sturt University",
+      "domain": "csu.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.csu.edu.au/",
+      "finalUrl": "https://www.csu.edu.au/",
+      "canonicalHost": "csu.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "University of New England",
+      "domain": "une.edu.au",
+      "segment": "universities",
+      "segmentLabel": "AU Universities (Go8, ATN & Regional)",
+      "url": "https://www.une.edu.au/",
+      "finalUrl": "https://www.une.edu.au/",
+      "canonicalHost": "une.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "TAFE NSW",
+      "domain": "tafensw.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.tafensw.edu.au/",
+      "finalUrl": "https://www.tafensw.edu.au/",
+      "canonicalHost": "tafensw.edu.au",
+      "privacyPolicyUrl": "https://www.tafensw.edu.au/about/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 309,
+      "privacyWords": 1095,
+      "totalWords": 1404,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "nder the Mandatory Notification of Data Breach Scheme. USI Privacy Notice Under the Student Identifiers Act 2014 (Cth) , we’re requir",
+        "privacy_act_or_app8": "ws Our primary privacy obligations are governed by the Privacy and Personal Information Protection Act 1998 (NSW) and Health Records and Information Protection Act 2002 (NSW) an",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.tafensw.edu.au/about/privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.tafensw.edu.au/about/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "TAFE Queensland",
+      "domain": "tafeqld.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.tafeqld.edu.au/",
+      "finalUrl": "https://tafeqld.edu.au/",
+      "canonicalHost": "tafeqld.edu.au",
+      "privacyPolicyUrl": "https://tafeqld.edu.au/legal/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 937,
+      "privacyWords": 3391,
+      "totalWords": 4328,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "il address, age, gender, tax file number, citizenship, unique student identifier, occupation, contact information; information about your education history",
+        "privacy_act_or_app8": "on which applies to the Queensland public sector - the Information Privacy Act 2009 (Qld) (IP Act). The IP Act contains privacy principles which set out how a",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://tafeqld.edu.au/legal/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://tafeqld.edu.au/legal/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "TAFE SA",
+      "domain": "tafesa.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.tafesa.edu.au/",
+      "finalUrl": "https://www.tafesa.edu.au/",
+      "canonicalHost": "tafesa.edu.au",
+      "privacyPolicyUrl": "https://www.tafesa.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 253,
+      "privacyWords": 1655,
+      "totalWords": 1908,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "re derived from: the South Australian State Government Information Privacy Principles (IPPs), a copy of which can be obtained on the Department of the Premier a",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.tafesa.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "North Metropolitan TAFE WA",
+      "domain": "northmetrotafe.wa.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.northmetrotafe.wa.edu.au/",
+      "finalUrl": "https://www.northmetrotafe.wa.edu.au/",
+      "canonicalHost": "northmetrotafe.wa.edu.au",
+      "privacyPolicyUrl": "https://www.northmetrotafe.wa.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 527,
+      "privacyWords": 1560,
+      "totalWords": 2087,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "close your personal information in accordance with the Australian Privacy Act 1988 (the Privacy Act) and the European Union General Data Protection Regu",
+        "adm_or_app17": "ht to data portability; and right to not be subject to automated decision making. You can read the relevant laws and guidance from the Office of the Austra",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.northmetrotafe.wa.edu.au/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.northmetrotafe.wa.edu.au/privacy"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "South Metropolitan TAFE WA",
+      "domain": "southmetrotafe.wa.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.southmetrotafe.wa.edu.au/",
+      "finalUrl": "https://www.southmetrotafe.wa.edu.au/",
+      "canonicalHost": "southmetrotafe.wa.edu.au",
+      "privacyPolicyUrl": "https://www.southmetrotafe.wa.edu.au/privacy-south-metropolitan-tafe",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 462,
+      "privacyWords": 2354,
+      "totalWords": 2816,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ocess in which an automated computer system (including Artificial Intelligence) makes a significant decision about an individual, either without human in",
+        "teqsa_or_asqa_compliance": "and beliefs Criminal history An example of this is the AVETMISS Student Statistical Questionnaire, which collects personal information fro",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "nal information Remaining anonymous Unique identifiers Automated decision-making De-identified information Disclosures outside of Australia Privacy concern",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": "SM TAFE will: Let affected individuals know and allow human intervention upon request complete a Privacy Impact Assessment; maintain appropriate hu"
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://www.southmetrotafe.wa.edu.au/privacy-south-metropolitan-tafe"
+        },
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.southmetrotafe.wa.edu.au/privacy-south-metropolitan-tafe"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.southmetrotafe.wa.edu.au/privacy-south-metropolitan-tafe"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": {
+          "source": "privacy_policy",
+          "url": "https://www.southmetrotafe.wa.edu.au/privacy-south-metropolitan-tafe"
+        }
+      }
+    },
+    {
+      "name": "TasTAFE",
+      "domain": "tastafe.tas.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.tastafe.tas.edu.au/",
+      "finalUrl": "https://www.tastafe.tas.edu.au/",
+      "canonicalHost": "tastafe.tas.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Canberra Institute of Technology",
+      "domain": "cit.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.cit.edu.au/",
+      "finalUrl": "https://www.cit.edu.au/",
+      "canonicalHost": "cit.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Holmesglen Institute",
+      "domain": "holmesglen.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.holmesglen.edu.au/",
+      "finalUrl": "https://www.holmesglen.edu.au/",
+      "canonicalHost": "holmesglen.edu.au",
+      "privacyPolicyUrl": "https://www.holmesglen.edu.au/about-us/our-institute/policies/holmesglen-privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 677,
+      "privacyWords": 4975,
+      "totalWords": 5652,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "ck.html\\\">Website Feedback RTO: 0416 | IHE: PRV12129 | CRICOS Provider Code: 00012G | ABN: 40 096 756 729 \"}}\" id=\"text-5b08975b7f\" clas",
+        "privacy_act_or_app8": "lth information in line with our obligations under the Privacy and Data Protection Act 2014 (Vic), the Health Records Act 2001 (Vic) and, to the extent they appl",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.holmesglen.edu.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.holmesglen.edu.au/about-us/our-institute/policies/holmesglen-privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Box Hill Institute",
+      "domain": "boxhill.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.boxhill.edu.au/",
+      "finalUrl": "https://www.boxhill.edu.au/",
+      "canonicalHost": "boxhill.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "home_thin_shell(10)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Chisholm Institute",
+      "domain": "chisholm.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.chisholm.edu.au/",
+      "finalUrl": "https://www.chisholm.edu.au/",
+      "canonicalHost": "chisholm.edu.au",
+      "privacyPolicyUrl": "https://www.chisholm.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 293,
+      "privacyWords": 507,
+      "totalWords": 800,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "information fairly and lawfully in accordance with the Privacy and Data Protection Act , 2014(Vic) and the Health Records Act 2001 (Vic) and to the extent they a",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.chisholm.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Melbourne Polytechnic",
+      "domain": "melbournepolytechnic.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.melbournepolytechnic.edu.au/",
+      "finalUrl": "https://www.melbournepolytechnic.edu.au/",
+      "canonicalHost": "melbournepolytechnic.edu.au",
+      "privacyPolicyUrl": "https://www.melbournepolytechnic.edu.au/about-us/policies-and-procedures/privacy-statement/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 450,
+      "privacyWords": 3112,
+      "totalWords": 3562,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "andle your personal information in accordance with the Privacy and Data Protection Act 2014 (Vic) (PDP Act), Public Records Act 1973 (Vic), Health Records Act 20",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.melbournepolytechnic.edu.au/about-us/policies-and-procedures/privacy-statement/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Victoria University / Victoria Polytechnic",
+      "domain": "vu.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.vu.edu.au/",
+      "finalUrl": "https://www.vu.edu.au/",
+      "canonicalHost": "vu.edu.au",
+      "privacyPolicyUrl": "https://www.vu.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 542,
+      "privacyWords": 1065,
+      "totalWords": 1607,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "personal and health information in accordance with the Privacy and Data Protection Act 2014 (Vic) and the Health Records Act 2001 (Vic) and other applicable legi",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.vu.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Bendigo Kangan Institute (Kangan TAFE)",
+      "domain": "kangan.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.kangan.edu.au/",
+      "finalUrl": "https://www.kangan.edu.au/",
+      "canonicalHost": "kangan.edu.au",
+      "privacyPolicyUrl": "https://www.kangan.edu.au/privacy--statement",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1817,
+      "privacyWords": 5362,
+      "totalWords": 7179,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": true
+      },
+      "score": 5,
+      "snippets": {
+        "ai_governance_or_genai_policy": "nal or trade association AI, Website Usage and Cookies Artificial Intelligence We may use Artificial Intelligence (AI) technologies to support educationa",
+        "teqsa_or_asqa_compliance": "ifications and academic transcripts. Identifiers: Your Unique Student Identifier (USI) and Student Number (if applicable). Sensitive Information: Ethnicity",
+        "privacy_act_or_app8": "information fairly and lawfully in accordance with the Privacy and Data Protection Act 2014 (Vic), the Health Records Act 2001 (Vic) , and to the extent they app",
+        "adm_or_app17": "re used in a way that may affect them, including where automated decision-making is involved. Human oversight is maintained over AI-assisted decisions that",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": "including where automated decision-making is involved. Human oversight is maintained over AI-assisted decisions that may have a significant impac"
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://www.kangan.edu.au/privacy--statement"
+        },
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.kangan.edu.au/privacy--statement"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.kangan.edu.au/privacy--statement"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.kangan.edu.au/privacy--statement"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": {
+          "source": "privacy_policy",
+          "url": "https://www.kangan.edu.au/privacy--statement"
+        }
+      }
+    },
+    {
+      "name": "Federation University & TAFE",
+      "domain": "federation.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.federation.edu.au/",
+      "finalUrl": "https://www.federation.edu.au/",
+      "canonicalHost": "federation.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Torrens University Australia",
+      "domain": "torrens.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.torrens.edu.au/",
+      "finalUrl": "https://www.torrens.edu.au/",
+      "canonicalHost": "torrens.edu.au",
+      "privacyPolicyUrl": "https://www.torrens.edu.au/policies-forms",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 987,
+      "privacyWords": 1396,
+      "totalWords": 2383,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": "earch Output Guidelines Research and Research Training Academic Integrity and Use of Artificial Intelligence (AI) Guidelines Research Authorship Procedure Human Research Ethics Policy Hum",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://www.torrens.edu.au/policies-forms"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Kaplan Business School",
+      "domain": "kbs.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.kbs.edu.au/",
+      "finalUrl": "https://www.kbs.edu.au/",
+      "canonicalHost": "kbs.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(waf_or_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Australian Institute of Management",
+      "domain": "aim.com.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.aim.com.au/",
+      "finalUrl": "https://www.aim.com.au/",
+      "canonicalHost": "aim.com.au",
+      "privacyPolicyUrl": "https://www.aim.com.au/privacy-and-collection-statement",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1136,
+      "privacyWords": 990,
+      "totalWords": 2126,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": "l workplace impact. Read The News Article AIM Launches AI-Enabled Sales Professional Guided Pathway AI is changing how sales professionals r",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "ndles your personal information in accordance with the Privacy and Personal Information Protection Act 1998 (NSW), the Health Records and Information Privacy Act 2002 (NSW) and",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.aim.com.au/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.aim.com.au/privacy-and-collection-statement"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Monarch Institute",
+      "domain": "monarch.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.monarch.edu.au/",
+      "finalUrl": "https://www.monarch.edu.au/",
+      "canonicalHost": "monarch.edu.au",
+      "privacyPolicyUrl": "https://www.monarch.edu.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 972,
+      "privacyWords": 2521,
+      "totalWords": 3493,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "of birth, student numbers, unique student identifiers (USI), State and Territory Student Identifiers and Apprenticeship / Traineeship",
+        "privacy_act_or_app8": "narch deals with personal information in line with the Privacy Act 1988 (Cth) ( Privacy Act ). By providing us with your personal data, registerin",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.monarch.edu.au/privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.monarch.edu.au/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Open Colleges",
+      "domain": "opencolleges.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.opencolleges.edu.au/",
+      "finalUrl": "https://www.opencolleges.edu.au/",
+      "canonicalHost": "opencolleges.edu.au",
+      "privacyPolicyUrl": "https://www.opencolleges.edu.au/pages/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1239,
+      "privacyWords": 2714,
+      "totalWords": 3953,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "ing education and training providers in Australia like Australian Skills Quality Authority (ASQA) or those who oversee funding and/ or financial assistance arrangeme",
+        "privacy_act_or_app8": "dling your personal information in accordance with the Australian Privacy Principles set out in the Privacy Act 1988 (Cth). By using OC’s websites and platform",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.opencolleges.edu.au/pages/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.opencolleges.edu.au/pages/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Upskilled",
+      "domain": "upskilled.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.upskilled.edu.au/",
+      "finalUrl": "https://www.upskilled.edu.au/",
+      "canonicalHost": "upskilled.edu.au",
+      "privacyPolicyUrl": "https://www.upskilled.edu.au/upskilled-policies",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2525,
+      "privacyWords": 265,
+      "totalWords": 2790,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "well. Nationally Recognised Training - Upskilled is a Registered Training Organisation (RTO), meaning that the qualifications we deliver and award are nationally",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.upskilled.edu.au/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Academy of Information Technology",
+      "domain": "ait.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.ait.edu.au/",
+      "finalUrl": "https://ait.edu.au/",
+      "canonicalHost": "ait.edu.au",
+      "privacyPolicyUrl": "https://ait.edu.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 832,
+      "privacyWords": 1576,
+      "totalWords": 2408,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "referred to hereafter as “RedHill”) are subject to the Australian Privacy Act 1998 (“Privacy Act”). This Website Usage Policy outlines how RedHill deals",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://ait.edu.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "SAE University College Australia",
+      "domain": "sae.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.sae.edu.au/",
+      "finalUrl": "https://www.sae.edu.au/",
+      "canonicalHost": "sae.edu.au",
+      "privacyPolicyUrl": "https://sae.edu.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1222,
+      "privacyWords": 3786,
+      "totalWords": 5008,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "ne to ico.org.uk Australia Australia has nominated the Office of the Australian Information Commissioner (OAIC) as the primary Supervisory Authority. You can contact the OAIC by c",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://sae.edu.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "The Gordon TAFE",
+      "domain": "gordontafe.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.gordontafe.edu.au/",
+      "finalUrl": "https://www.thegordon.edu.au/",
+      "canonicalHost": "gordontafe.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "TAFE Gippsland",
+      "domain": "tafegippsland.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.tafegippsland.edu.au/",
+      "finalUrl": "https://www.tafegippsland.edu.au/",
+      "canonicalHost": "tafegippsland.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "GOTAFE",
+      "domain": "gotafe.vic.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.gotafe.vic.edu.au/",
+      "finalUrl": "https://www.gotafe.vic.edu.au/",
+      "canonicalHost": "gotafe.vic.edu.au",
+      "privacyPolicyUrl": "https://www.gotafe.vic.edu.au/about-us/legal-privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 307,
+      "privacyWords": 1817,
+      "totalWords": 2124,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "ionally recognised training course will need to have a Unique Student Identifier (USI) as required by the Australian Government. More information is availa",
+        "privacy_act_or_app8": "FE will handle this information in accordance with the Information Privacy Principles (IPP) and Health Privacy Principles (HPP), contained within the Victorian",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.gotafe.vic.edu.au/about-us/legal-privacy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.gotafe.vic.edu.au/about-us/legal-privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "South West TAFE",
+      "domain": "swtafe.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.swtafe.edu.au/",
+      "finalUrl": "https://www.swtafe.edu.au/",
+      "canonicalHost": "swtafe.edu.au",
+      "privacyPolicyUrl": "https://www.swtafe.edu.au/about-us/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 332,
+      "privacyWords": 975,
+      "totalWords": 1307,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "umstances, we are obliged to comply with the Victorian Privacy and Data Protection Act 2014, Commonwealth Privacy Act 1988 and the Health Records Act 2001, and w",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.swtafe.edu.au/about-us/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Kaplan Professional",
+      "domain": "kaplanprofessional.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.kaplanprofessional.edu.au/",
+      "finalUrl": "https://www.kaplanprofessional.edu.au/",
+      "canonicalHost": "kaplanprofessional.edu.au",
+      "privacyPolicyUrl": "https://www.kaplanprofessional.edu.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 873,
+      "privacyWords": 4331,
+      "totalWords": 5204,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ngs), graduation or achievements at Kaplan. We may use artificial intelligence (AI) technologies to enhance our services and improve your experience with",
+        "teqsa_or_asqa_compliance": "OE) number (or equivalent), student concession number, unique student identifier (USI), and Commonwealth Higher Education Student Services Number (CHESSN)",
+        "privacy_act_or_app8": "o handling personal information in accordance with the Australian Privacy Principles set out in the Privacy Act 1988 (Cth) ( Privacy Act ). This Privacy Policy",
+        "adm_or_app17": "use Artificial Intelligence (AI), automated tools and Automated Decision-Making (ADM) systems in certain parts of the recruitment process, where permitted",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://www.kaplanprofessional.edu.au/privacy-policy/"
+        },
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.kaplanprofessional.edu.au/privacy-policy/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.kaplanprofessional.edu.au/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.kaplanprofessional.edu.au/privacy-policy/"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Australian Institute of Business",
+      "domain": "aib.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.aib.edu.au/",
+      "finalUrl": "https://www.aib.edu.au/",
+      "canonicalHost": "aib.edu.au",
+      "privacyPolicyUrl": "https://www.aib.edu.au/privacy-legals/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2420,
+      "privacyWords": 1247,
+      "totalWords": 3667,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "nised higher education institute accredited within the Australian Qualifications Framework (AQF). Read more about accredited and recognised Read more about accredite",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.aib.edu.au/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Collarts",
+      "domain": "collarts.edu.au",
+      "segment": "tafe_and_rtos",
+      "segmentLabel": "AU TAFE Institutes & Major RTOs",
+      "url": "https://www.collarts.edu.au/",
+      "finalUrl": "https://www.collarts.edu.au/",
+      "canonicalHost": "collarts.edu.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "aXcelerate",
+      "domain": "axcelerate.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.axcelerate.com/",
+      "finalUrl": "https://www.axcelerate.com.au/",
+      "canonicalHost": "axcelerate.com.au",
+      "privacyPolicyUrl": "https://www.axcelerate.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 738,
+      "privacyWords": 3496,
+      "totalWords": 4234,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ons use aXcelerate 80,000 + daily logins 99.9 % uptime AI-powered LMS and SMS Unlock the potential of smarter, faster, and more personalised",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "clients and visitors. We respect the integrity of the Privacy Act 1988 and seek to uphold its principles through the attentive care we give to th",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "f your learners, is in safe hands. Learn more ISO 9001 ISO 27001:2022 TPES-certified Assessed by ST4S Works well with others aXcelerate’s A",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.axcelerate.com.au/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.axcelerate.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "homepage",
+          "url": "https://www.axcelerate.com.au/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "VETtrak (ReadyTech)",
+      "domain": "vettrak.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.vettrak.com.au/",
+      "finalUrl": "https://readytech.io/what-we-do/education/products/vettrak/overview",
+      "canonicalHost": "readytech.io",
+      "privacyPolicyUrl": "https://readytech.io/security-and-compliance/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 207,
+      "privacyWords": 6401,
+      "totalWords": 6608,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "sourcing Data analytics and insights Web-based portals AVETMISS, CRICOS and VET student loans Full compliance in all regions Cloud-based &",
+        "privacy_act_or_app8": "ith all applicable data protection laws, including the Australian Privacy Principles contained in Schedule 1 to the Privacy Act 1988 (Cth). 1.3 Details about h",
+        "adm_or_app17": "ly equivalently to personal data governed by the GDPR. Automated decision making Some of our platforms include functionality that uses automated decision m",
+        "student_data_sovereignty_guard": "n Security framework across our group aligned with the ISO 27001 “Information Security Management System” standard; ensure all staff and co",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://readytech.io/what-we-do/education/products/vettrak/overview"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://readytech.io/security-and-compliance/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://readytech.io/security-and-compliance/privacy-policy"
+        },
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://readytech.io/security-and-compliance/privacy-policy"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Cloud Assess",
+      "domain": "cloudassess.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.cloudassess.com/",
+      "finalUrl": "https://www.cloudassess.com/",
+      "canonicalHost": "cloudassess.com",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Wisenet",
+      "domain": "wisenet.co",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.wisenet.co/",
+      "finalUrl": "https://www.wisenet.co/",
+      "canonicalHost": "wisenet.co",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "RTOmanager (Meshed Group)",
+      "domain": "rtomanager.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.rtomanager.com.au/",
+      "finalUrl": "https://www.meshedgroup.com.au/",
+      "canonicalHost": "meshedgroup.com.au",
+      "privacyPolicyUrl": "https://www.meshedgroup.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1185,
+      "privacyWords": 1163,
+      "totalWords": 2348,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": "learn. Our main objective was to ensure that we had an AVETMISS-compliant database that is easy to use. I can comfortably say that the sys",
+        "privacy_act_or_app8": "rotecting personal information in accordance with: The Privacy Act 1988 (Cth) The Australian Privacy Principles (APPs) ISO/IEC 27001:2022 informat",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "ct 1988 (Cth) The Australian Privacy Principles (APPs) ISO/IEC 27001:2022 information security standards This Privacy Policy applies only to th",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": {
+          "source": "homepage",
+          "url": "https://www.meshedgroup.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.meshedgroup.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.meshedgroup.com.au/privacy-policy/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Sentral Education",
+      "domain": "sentral.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.sentral.com.au/",
+      "finalUrl": "https://www.sentral.com.au/",
+      "canonicalHost": "sentral.com.au",
+      "privacyPolicyUrl": "https://www.sentral.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 686,
+      "privacyWords": 1892,
+      "totalWords": 2578,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "ation that we receive from our Customers is subject to Privacy Act 1988 (Cth) (“ Privacy Act ”). Personal information that we receive from our Use",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "s school data secure with enterprise-grade protection, ISO 27001 certification, encrypted cloud storage, secure logins and compliance that",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.sentral.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "homepage",
+          "url": "https://www.sentral.com.au/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Compass Education",
+      "domain": "compass.education",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.compass.education/",
+      "finalUrl": "https://www.compass.education/",
+      "canonicalHost": "compass.education",
+      "privacyPolicyUrl": "https://policies.compass.education/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2173,
+      "privacyWords": 5083,
+      "totalWords": 7256,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "landscape: Teacher wellbeing, workforce demographics, AI policy, and economic impacts Belonging, policy, and economic conditions are shapi",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "the relevant regulator or authority. For AU complaints Office of the Australian Information Commissioner GPO Box 5218 Sydney, NSW 2001 https://www.oaic.gov.au/ 18. Changes We keep",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "lt-in general finance, billing and payment management. Australian hosting and security: Clear information on where data is held and which certificat",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.compass.education/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://policies.compass.education/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "homepage",
+          "url": "https://www.compass.education/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Education Horizons (SEQTA)",
+      "domain": "educationhorizons.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.educationhorizons.com/",
+      "finalUrl": "https://www.tes.com/for-schools/now-tes/education-horizons",
+      "canonicalHost": "tes.com",
+      "privacyPolicyUrl": "https://www.tes.com/en-au/policies/privacy-notice",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 247,
+      "privacyWords": 3788,
+      "totalWords": 4035,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "and Electronic Communications Regulations (PECR), the Australian Privacy Act 1988 (Cth) and the EU General Data Protection Regulation (EU GDPR), and an",
+        "adm_or_app17": "al data transfer Who do we share your information with Automated processing, including tracking and profiling. Record Retention, Data Security and Data Transfer Your Rights. Consent an",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.tes.com/en-au/policies/privacy-notice"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.tes.com/en-au/policies/privacy-notice"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Go1",
+      "domain": "go1.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.go1.com/en-au",
+      "finalUrl": "https://www.go1.com/",
+      "canonicalHost": "go1.com",
+      "privacyPolicyUrl": "https://www.go1.com/terms/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 915,
+      "privacyWords": 2189,
+      "totalWords": 3104,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "tions, or policy changes) for your registered account. Automated Decision-Making and Profiling We do not make decisions that produce legal or similarly sig",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.go1.com/terms/privacy-policy"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "SafetyCulture (EdApp)",
+      "domain": "safetyculture.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.safetyculture.com/",
+      "finalUrl": "https://mitti.com/",
+      "canonicalHost": "mitti.com",
+      "privacyPolicyUrl": "https://mitti.com/legal/privacy-portal",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 719,
+      "privacyWords": 462,
+      "totalWords": 1181,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ls through the cracks. See all features Run operations AI Assistant Create checklists, training and surface information in seconds I",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://mitti.com/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Studiosity",
+      "domain": "studiosity.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.studiosity.com/",
+      "finalUrl": "https://www.studiosity.com/",
+      "canonicalHost": "studiosity.com",
+      "privacyPolicyUrl": "https://studiosity.com/connect/policy_agreements/4/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 502,
+      "privacyWords": 4089,
+      "totalWords": 4591,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "riefing See how it works Policy sets. Assurance shows. AI can give your students the answers. Your AI policy sets what they may use.",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "fulfill this commitment, including to: comply with the Australian Privacy Principles (\"APPs\"); ensure that we manage personal information openly and transparen",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "anvas Moodle Blackboard Ultra Brightspace GDPR aligned SOC 2 practices WCAG 2.2 AA Trust Centre Partners Working with universities worl",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.studiosity.com/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://studiosity.com/connect/policy_agreements/4/privacy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "homepage",
+          "url": "https://www.studiosity.com/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Cadmus",
+      "domain": "cadmus.io",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.cadmus.io/",
+      "finalUrl": "https://cadmus.io/",
+      "canonicalHost": "cadmus.io",
+      "privacyPolicyUrl": "https://cadmus.io/information/privacy-policy-au/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 759,
+      "privacyWords": 1436,
+      "totalWords": 2195,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": "gress insights, Learning Assurance Analytics and clear AI usage guidance, Cadmus helps institutions foster learning, not just catch",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "information that we hold about you as permitted by the Privacy Act 1988 (Cth). However, if we refuse to provide you access to or correct your pers",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://cadmus.io/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://cadmus.io/information/privacy-policy-au/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Janison",
+      "domain": "janison.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.janison.com/",
+      "finalUrl": "https://www.janison.com/",
+      "canonicalHost": "janison.com",
+      "privacyPolicyUrl": "https://www.janison.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1021,
+      "privacyWords": 3090,
+      "totalWords": 4111,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": true
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ssessment questions faster with Jai, our award-winning AI authoring platform. Explore Jai x ONLINE ASSESSMENT SOLUTIONS Deliver larg",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "fiable Data Breaches (NDB) scheme contained within the Australian Privacy Act, and data breach notification provisions contained within the European Eco",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": "ching & learning Technology & innovation Blog post Why human-in-the-loop AI makes sense for assessment AI is transforming assessment, but human exp"
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.janison.com/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.janison.com/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": {
+          "source": "homepage",
+          "url": "https://www.janison.com/"
+        }
+      }
+    },
+    {
+      "name": "ELMO Learning",
+      "domain": "elmosoftware.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.elmosoftware.com.au/",
+      "finalUrl": "https://elmosoftware.com.au/",
+      "canonicalHost": "elmosoftware.com.au",
+      "privacyPolicyUrl": "https://elmosoftware.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1002,
+      "privacyWords": 3870,
+      "totalWords": 4872,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "The Complete AI Workforce Platform TM HR, payroll and workforce management, built for Aust",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "fiable Data Breaches (NDB) scheme contained within the Australian Privacy Act, notifiable privacy breach provisions within the New Zealand Privacy Act,",
+        "adm_or_app17": "s Data Privacy & Protection Policy as “Personal Data.” AUTOMATED DECISION-MAKING We use computer programs, including rule-based tools and artificial intell",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://elmosoftware.com.au/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://elmosoftware.com.au/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://elmosoftware.com.au/privacy"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Tribal Group AU",
+      "domain": "tribalgroup.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.tribalgroup.com/",
+      "finalUrl": "https://www.tribalgroup.com/",
+      "canonicalHost": "tribalgroup.com",
+      "privacyPolicyUrl": "https://www.tribalgroup.com/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 131,
+      "privacyWords": 2948,
+      "totalWords": 3079,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": true
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "he Information Commissioner’s Office; in Australia the Office of the Australian Information Commissioner; and in the Philippines the National Privacy Commission. How to contact us",
+        "adm_or_app17": "which may override your rights and freedoms. Object to automated decision-making: You can also object to the processing of your personal information where",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": "ion-making and can require that any such decisions are reviewed by a human. Lodge a formal data protection complaint: If you believe that your person"
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.tribalgroup.com/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.tribalgroup.com/privacy-policy"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": {
+          "source": "privacy_policy",
+          "url": "https://www.tribalgroup.com/privacy-policy"
+        }
+      }
+    },
+    {
+      "name": "Instructure / Canvas AU",
+      "domain": "instructure.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.instructure.com/en-au",
+      "finalUrl": "https://www.instructure.com/en-au",
+      "canonicalHost": "instructure.com",
+      "privacyPolicyUrl": "https://www.instructure.com/en-au/privacy-security",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1083,
+      "privacyWords": 332,
+      "totalWords": 1415,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": "2026 as they share how they’re making decisions about AI and what they want educators to understand. Watch now Skills-based learnin",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.instructure.com/en-au"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Moodle HQ",
+      "domain": "moodle.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.moodle.com/",
+      "finalUrl": "https://moodle.com/",
+      "canonicalHost": "moodle.com",
+      "privacyPolicyUrl": "https://moodle.com/privacy-notice/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 498,
+      "privacyWords": 2398,
+      "totalWords": 2896,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "strict processing; right to object; right to object to automated processing, including profiling; right to know; right to opt out of the sale of your personal information,",
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://moodle.com/privacy-notice/"
+        },
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Catapult eLearning",
+      "domain": "catapult-elearning.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.catapult-elearning.com/",
+      "finalUrl": "https://catapultlearning.com.au/",
+      "canonicalHost": "catapult-elearning.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "SkilTrak",
+      "domain": "skiltrak.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.skiltrak.com.au/",
+      "finalUrl": "https://www.skiltrak.com.au/",
+      "canonicalHost": "skiltrak.com.au",
+      "privacyPolicyUrl": "https://www.skiltrak.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1128,
+      "privacyWords": 5171,
+      "totalWords": 6299,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 5,
+      "snippets": {
+        "ai_governance_or_genai_policy": "AI-Powered Placement Management System Built by educators, for educators. Manage voca",
+        "teqsa_or_asqa_compliance": "alian vocational education and training (VET). We help registered training organisations ( RTOs ), students and host employers ( industry partners ) arrange, sched",
+        "privacy_act_or_app8": "ns how we manage personal information in line with the Privacy Act 1988 (Cth) ( Privacy Act ) and the Australian Privacy Principles ( APPs ). It i",
+        "adm_or_app17": "hether the interaction is recorded or transcribed. 12. Automated decisions 12.1 We use computer programs, including rules-based tools and AI, that us",
+        "student_data_sovereignty_guard": "ces and settings under which our customers' content is not used to train the provider's general AI models. 11.3 AI outputs support people. They do not replace them. Logbook summari",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.skiltrak.com.au/"
+        },
+        "teqsa_or_asqa_compliance": {
+          "source": "privacy_policy",
+          "url": "https://www.skiltrak.com.au/privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.skiltrak.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.skiltrak.com.au/privacy-policy"
+        },
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.skiltrak.com.au/privacy-policy"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Stile Education",
+      "domain": "stileeducation.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.stileeducation.com/",
+      "finalUrl": "https://www.stileeducation.com/au/index.html",
+      "canonicalHost": "stileeducation.com",
+      "privacyPolicyUrl": "https://www.curriculumassociates.com/privacy/stile",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1591,
+      "privacyWords": 5153,
+      "totalWords": 6744,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": "and is continually being improved with formidable new AI-powered features. It's secure, private and powerful. Learn more about our platform",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "te Student and children's privacy laws, as well as the Privacy Act 1988 (Cth) and the Australian Privacy Principles (APPs) in Australia. When the",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.stileeducation.com/au/index.html"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.curriculumassociates.com/privacy/stile"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "ClickView",
+      "domain": "clickview.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.clickview.com.au/",
+      "finalUrl": "https://www.clickvieweducation.com/en-au",
+      "canonicalHost": "clickvieweducation.com",
+      "privacyPolicyUrl": "https://www.clickvieweducation.com/en-au/legal/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 676,
+      "privacyWords": 4239,
+      "totalWords": 4915,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "egulation (UK GDPR), the Data Protection Act (UK), the Australian Privacy Act (including the Australian Privacy Principles), the New Zealand Privacy Act",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "b-processors with a proven track record. location icon Data residency ClickView stores all physical and analytics data in onshore data centres i",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.clickvieweducation.com/en-au/legal/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "homepage",
+          "url": "https://www.clickvieweducation.com/en-au"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Education Perfect",
+      "domain": "educationperfect.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.educationperfect.com/",
+      "finalUrl": "https://www.educationperfect.com/",
+      "canonicalHost": "educationperfect.com",
+      "privacyPolicyUrl": "https://www.educationperfect.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 569,
+      "privacyWords": 4371,
+      "totalWords": 4940,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "eachers agree that having one digital platform that is AI-enabled, has curriculum-aligned resources, and provides feedback would help reduce",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "Act 2018 in the United Kingdom as well as UK GDPR, the Australian Privacy Act (including the Australian Privacy Principles), the New Zealand Privacy Act",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "e laws. Use of personal information for AI Training We do not use your personal information to train our product AI models. Your personal data is used solely for the purposes outlined in this Priva",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.educationperfect.com/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.educationperfect.com/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.educationperfect.com/privacy-policy/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "3P Learning",
+      "domain": "3plearning.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.3plearning.com/",
+      "finalUrl": "https://www.3plearning.com/",
+      "canonicalHost": "3plearning.com",
+      "privacyPolicyUrl": "https://privacy.3plearning.com/policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 337,
+      "privacyWords": 5422,
+      "totalWords": 5759,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_governance_or_genai_policy": "provide the service (e.g. advertising, data brokerage, AI model training). Requires separate, opt-in parental consent. Verifiable pa",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "including the Final Rule published 22 April 2025), the Australian Privacy Act 1988 and the Australian Privacy Principles, the New Zealand Privacy Act 20",
+        "adm_or_app17": "he school as the Controller. 3P Learning does not make solely automated decisions from personal information in our programs producing legal effect",
+        "student_data_sovereignty_guard": "ect personal information throughout its lifecycle. Our SOC 2 Type II, WISP and ROPA reports available on request via privacy@3plearning",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "privacy_policy",
+          "url": "https://privacy.3plearning.com/policy"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://privacy.3plearning.com/policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://privacy.3plearning.com/policy"
+        },
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://privacy.3plearning.com/policy"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Mathspace",
+      "domain": "mathspace.co",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.mathspace.co/au",
+      "finalUrl": "https://mathspace.co/au",
+      "canonicalHost": "mathspace.co",
+      "privacyPolicyUrl": "https://mathspace.co/au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 486,
+      "privacyWords": 2373,
+      "totalWords": 2859,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "ffortlessly and continuously Diagnostic check-ins with AI-powered recommendations and adaptive paths give teachers and students the power to",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "provided below. Our Privacy Principles We abide by all Australian Privacy Principles outlined in the Privacy Act. We abide by all FERPA and GDPR requirements.",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "on is hosted and its data, including personal data, is stored in Australia. We abide by the Australian Privacy Act and the Privacy Principles governi",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://mathspace.co/au"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://mathspace.co/au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://mathspace.co/au/privacy-policy"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Practera",
+      "domain": "practera.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.practera.com/",
+      "finalUrl": "https://practera.com/",
+      "canonicalHost": "practera.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Keypath Education Australia",
+      "domain": "keypathedu.com.au",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.keypathedu.com.au/",
+      "finalUrl": "https://keypathedu.com/",
+      "canonicalHost": "keypathedu.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "D2L Brightspace APAC",
+      "domain": "d2l.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.d2l.com/en-apac/",
+      "finalUrl": "https://www.d2l.com/en-apac/",
+      "canonicalHost": "d2l.com",
+      "privacyPolicyUrl": "https://www.d2l.com/en-apac/privacy-center/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 717,
+      "privacyWords": 717,
+      "totalWords": 1434,
+      "metrics": {
+        "ai_governance_or_genai_policy": true,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": true,
+        "human_assessment_oversight": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_governance_or_genai_policy": "n top of learning and technology that’s built into it. Artificial Intelligence should never be applied to learning as an afterthought. It should be inten",
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": "Privacy Act (BC Bill 22) CCPA - California’s Consumer Privacy Act Australian Privacy Act of 1988 Singapore Personal Data Protection Act (PDP",
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": "rational practices-audited annually-such as: ISO27701, ISO27001, SOC 1, SOC 2, ISO27018 and ISO27017 Learn more Use Brightspace to train o",
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": {
+          "source": "homepage",
+          "url": "https://www.d2l.com/en-apac/"
+        },
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.d2l.com/en-apac/privacy-center/"
+        },
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.d2l.com/en-apac/privacy-center/"
+        },
+        "human_assessment_oversight": null
+      }
+    },
+    {
+      "name": "Kineo APAC",
+      "domain": "kineo.com",
+      "segment": "edtech_lms_platforms",
+      "segmentLabel": "AU EdTech, RTO SMS & LMS Platforms",
+      "url": "https://www.kineo.com/au",
+      "finalUrl": "https://www.kineo.com/au",
+      "canonicalHost": "kineo.com",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_governance_or_genai_policy": false,
+        "teqsa_or_asqa_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "student_data_sovereignty_guard": false,
+        "human_assessment_oversight": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      },
+      "snippetMeta": {
+        "ai_governance_or_genai_policy": null,
+        "teqsa_or_asqa_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "student_data_sovereignty_guard": null,
+        "human_assessment_oversight": null
+      }
+    }
+  ]
+}
