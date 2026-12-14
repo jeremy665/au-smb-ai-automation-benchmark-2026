@@ -1,4 +1,4 @@
-# December 2026 Australian Empirical Benchmarks (Datasets 06 to 14)
+# December 2026 Australian Empirical Benchmarks (Datasets 06 to 15)
 
 ## Dataset 06: Australian APP 1.7-1.9 ADM 44-Policy Study
 Three days after Privacy Act APP 1.7 to 1.9 commenced on 10 December 2026, 61% (27/44) of readable Australian privacy policies contained ADM wording, led by Finance & Banking (100%) vs Retail & Transport (38%), while only 2% (1/44) cited APP 1.7 to 1.9 by clause number.
@@ -31,3 +31,7 @@ Interactive tool: [AU Supply Chain & Mining AI ERP Benchmark](https://theaiconsu
 ## Dataset 14: Australian Wholesale, Foodservice & E-Commerce AI Order Entry Study (51 Sites)
 Across 51 readable Australian B2B trade/industrial wholesaler (25), foodservice/hospitality distributor (12), and retail/e-commerce/order-tech (14) public homepages (75 checked on 14 December 2026, 24 excluded), 12% (6/51) mentioned AI or automated ordering (0% across all 25 B2B trade wholesalers vs 25% of foodservice and 21% of retail/order-tech), 6% (3/51: FoodByUs, Aligent, Shippit) cited B2B EDI/ERP sync, 20% (10/51) cited live pricing, stock, or credit, 4% (2/51: Reward Hospitality, Campbells Wholesale) cited GST/ABN/tax-invoice or approval workflows, 31% (16/51) highlighted AU branch or warehouse fulfilment, and only 4% (2/51: Aligent, Shippit) published cybersecurity or Privacy Act posture.
 Interactive tool: [AU Wholesale & E-Commerce AI Order Entry Benchmark](https://theaiconsultancy.com.au/wholesale-ecommerce-ai-order-benchmark-australia/).
+
+## Dataset 15: Flagship Australian State-by-State AI Adoption & 7-Study Cross-Sector Benchmark (ABS 8165.0 + 376 Orgs)
+Combines live-parsed official ABS 8165.0 business counts, YoY growth, and 4-year survival across all 8 Australian states and territories (2,814,778 active businesses total, +3.1% YoY, 61.9% 4-year survival: NSW 942,658 [33.5%, +2.8%, 62.0%], VIC 773,986 [27.5%, +2.6%, 60.1%], QLD 543,277 [19.3%, +3.7%, 62.3%], WA 278,520 [9.9%, +4.6% fastest growth, 63.6%], SA 174,310 [6.2%, +3.3%, 64.6%], TAS 45,094 [1.6%, +1.9%, 65.0% highest survival], ACT 37,785 [1.3%, +2.1%, 59.7%], NT 17,440 [0.6%, +3.8%, 61.8%]) with all 8 state/territory public-sector AI governance frameworks and our 7-study empirical synthesis of 376 unique, readable Australian organisations (503 URLs checked: 160 readable privacy policies showing 52% ADM mentions vs 1% [1/160] explicit APP 1.7-1.9 citations; 164 readable operating-industry homepages showing 25% AI/auto vs 5% [9/164] AU privacy/cybersecurity posture).
+Interactive tool: [Australian State-by-State AI Adoption Benchmark (2026)](https://theaiconsultancy.com.au/australia-state-ai-adoption-benchmark-2026/).
