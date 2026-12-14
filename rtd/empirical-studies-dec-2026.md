@@ -1,4 +1,4 @@
-# December 2026 Australian Empirical Benchmarks (Datasets 06 to 11)
+# December 2026 Australian Empirical Benchmarks (Datasets 06 to 12)
 
 ## Dataset 06: Australian APP 1.7-1.9 ADM 44-Policy Study
 Three days after Privacy Act APP 1.7 to 1.9 commenced on 10 December 2026, 61% (27/44) of readable Australian privacy policies contained ADM wording, led by Finance & Banking (100%) vs Retail & Transport (38%), while only 2% (1/44) cited APP 1.7 to 1.9 by clause number.
@@ -19,3 +19,7 @@ Interactive tool: [NDIS & Healthcare AI Privacy Risk Checker](https://theaiconsu
 ## Dataset 11: Australian Law & Accounting Firm AI Confidentiality, APES 110 & Privilege Study (58 Policies)
 Across 58 readable Australian national law firm, mid-tier/NewLaw firm, accounting/tax/advisory firm, and legal/accounting practice software privacy policies (75 checked on 14 December 2026), 83% (48/58) cited the Privacy Act/APPs, 84% (49/58) cited APP 8 overseas disclosure (57% naming countries), and 66% (38/58) mentioned AI or ADM (47% ADM), yet 0% (0/58) cited APP 1.7 or 1.8 by clause number, only 22% (13/58) cited legal professional privilege, APES 110, or TPB confidentiality duties publicly, only 9% (5/58: HWL Ebsworth, LegalVision, BlueRock, Standard Ledger, Ignition) stated an explicit zero-AI-training commitment, and only 5% (3/58: HWL Ebsworth, LegalVision, Class) committed to Australian onshore hosting.
 Interactive tool: [AU Legal & Accounting AI Confidentiality Benchmark](https://theaiconsultancy.com.au/legal-accounting-ai-confidentiality-benchmark-australia/) | Companion MIT CLI: [au-legal-accounting-ai-audit](https://www.npmjs.com/package/au-legal-accounting-ai-audit).
+
+## Dataset 12: Australian Construction, Civil & Trades AI Tender, Quoting & Job-Management Study (59 Sites)
+Across 59 readable Australian trade job-management software, construction tech, commercial/civil contractor, and trade supply/hire public homepages (73 checked on 14 December 2026), 36% (21/59) overall and 71% (20/28) of trade/construction software platforms pitched AI or workflow automation, 25% (15/59; 69% of trade software) cited Xero/MYOB/ERP sync, and 32% (19/59; 68% of software) cited margin or variation control, yet only 10% (6/59; 21% of software: AroFlo, Ascora, NextMinute, Felix, Payapps, Varicon) stated human sign-off or approval gates publicly and only 7% (4/59; 14% of software: FieldInsight, Donesafe, Rapid Global, Varicon) published AU hosting, ISO 27001, or encryption posture.
+Interactive tool: [AU Construction & Trades AI Quoting Benchmark](https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/).
