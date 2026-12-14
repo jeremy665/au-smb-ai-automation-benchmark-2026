@@ -1,0 +1,10 @@
+site_name: AU SMB AI Automation Benchmark 2026
+site_url: https://au-smb-ai-automation-benchmark-2026.readthedocs.io/
+site_description: CC-BY-4.0 Australian SMB AI Automation Benchmark and Playbook (v1.3.0): 10 open datasets covering APP 1.7-1.9 ADM (44 policies), Xero/MYOB/Cin7 GST (24 cases + 39 ERP sites), AI agency TCO lock-in (52 sites), and NDIS/healthcare AI privacy (58 policies).
+repo_url: https://github.com/jeremy665/au-smb-ai-automation-benchmark-2026
+docs_dir: rtd
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - December 2026 Empirical Studies: empirical-studies-dec-2026.md
