@@ -1,4 +1,4 @@
-# December 2026 Australian Empirical Benchmarks (Datasets 06 to 10)
+# December 2026 Australian Empirical Benchmarks (Datasets 06 to 11)
 
 ## Dataset 06: Australian APP 1.7-1.9 ADM 44-Policy Study
 Three days after Privacy Act APP 1.7 to 1.9 commenced on 10 December 2026, 61% (27/44) of readable Australian privacy policies contained ADM wording, led by Finance & Banking (100%) vs Retail & Transport (38%), while only 2% (1/44) cited APP 1.7 to 1.9 by clause number.
@@ -15,3 +15,7 @@ Interactive tool: [AI Automation Agency 3-Year TCO Calculator](https://theaicons
 ## Dataset 10: Australian NDIS & Healthcare AI Privacy Study (58 Policies)
 Across 58 readable Australian healthcare, allied health, NDIS, telehealth, hospital, health fund, and practice software privacy policies (4 days after APP 1.7-1.9 commencement), 98% cited the Privacy Act/APPs and 72% mentioned AI or ADM, yet 0% cited APP 1.7 or 1.8 by clause number, only 12% (7/58, all software vendors) stated an explicit zero-model-training commitment, and only 22% (4/18) of NDIS & allied health providers had an ADM clause despite 61% naming AI tools.
 Interactive tool: [NDIS & Healthcare AI Privacy Risk Checker](https://theaiconsultancy.com.au/ndis-healthcare-ai-privacy-benchmark-australia/).
+
+## Dataset 11: Australian Law & Accounting Firm AI Confidentiality, APES 110 & Privilege Study (58 Policies)
+Across 58 readable Australian national law firm, mid-tier/NewLaw firm, accounting/tax/advisory firm, and legal/accounting practice software privacy policies (75 checked on 14 December 2026), 83% (48/58) cited the Privacy Act/APPs, 84% (49/58) cited APP 8 overseas disclosure (57% naming countries), and 66% (38/58) mentioned AI or ADM (47% ADM), yet 0% (0/58) cited APP 1.7 or 1.8 by clause number, only 22% (13/58) cited legal professional privilege, APES 110, or TPB confidentiality duties publicly, only 9% (5/58: HWL Ebsworth, LegalVision, BlueRock, Standard Ledger, Ignition) stated an explicit zero-AI-training commitment, and only 5% (3/58: HWL Ebsworth, LegalVision, Class) committed to Australian onshore hosting.
+Interactive tool: [AU Legal & Accounting AI Confidentiality Benchmark](https://theaiconsultancy.com.au/legal-accounting-ai-confidentiality-benchmark-australia/) | Companion MIT CLI: [au-legal-accounting-ai-audit](https://www.npmjs.com/package/au-legal-accounting-ai-audit).
