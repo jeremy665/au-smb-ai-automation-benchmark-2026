@@ -1,0 +1,4536 @@
+{
+  "studyTitle": "Australian Retail, Hospitality & Franchise AI Rostering, Award Payroll & Privacy Benchmark (2026)",
+  "slug": "au-retail-hospitality-payroll-study-2026",
+  "checkedDate": "2026-12-14",
+  "attribution": "https://theaiconsultancy.com.au/",
+  "methodology": "Reproducible zero-spend static-HTML body-only two-surface scan of public Australian hospitality/venue group, retail/franchise group, and workforce/award-payroll/POS platform homepages and linked HTML privacy policies. Strips <head>, <script>, <style>, <noscript>, <svg>, <header>, <nav>, <footer>, <aside>, and cookie/modal overlays prior to matching. Excludes WAF/bot blocks, login redirects, third-party widget privacy links, non-HTML/PDF policies, thin pages (<80 homepage body words or <250 privacy policy body words), client/competitor conflicts, negated AI/manual-review claims, generic Privacy Act biometric definitions, and duplicate canonical hosts or shared group privacy policies. Strictly observational public wording.",
+  "checkedCount": 90,
+  "readableCount": 69,
+  "excludedCount": 21,
+  "urlsChecked": 90,
+  "readableSites": 69,
+  "excludedSites": 21,
+  "totals": {
+    "ai_or_automated_rostering": 39,
+    "ai_or_automated_rostering_pct": 57,
+    "award_or_fairwork_compliance": 13,
+    "award_or_fairwork_compliance_pct": 19,
+    "privacy_act_or_app8": 59,
+    "privacy_act_or_app8_pct": 86,
+    "adm_or_app17": 30,
+    "adm_or_app17_pct": 43,
+    "biometric_or_data_guard": 8,
+    "biometric_or_data_guard_pct": 12,
+    "human_payroll_approval": 9,
+    "human_payroll_approval_pct": 13
+  },
+  "segments": [
+    {
+      "segment": "hospitality_venues",
+      "label": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "checked": 31,
+      "readable": 25,
+      "ai_or_automated_rostering": 11,
+      "ai_or_automated_rostering_pct": 44,
+      "award_or_fairwork_compliance": 0,
+      "award_or_fairwork_compliance_pct": 0,
+      "privacy_act_or_app8": 23,
+      "privacy_act_or_app8_pct": 92,
+      "adm_or_app17": 10,
+      "adm_or_app17_pct": 40,
+      "biometric_or_data_guard": 1,
+      "biometric_or_data_guard_pct": 4,
+      "human_payroll_approval": 3,
+      "human_payroll_approval_pct": 12
+    },
+    {
+      "segment": "retail_franchises",
+      "label": "AU Retail & Franchise Groups",
+      "checked": 31,
+      "readable": 23,
+      "ai_or_automated_rostering": 13,
+      "ai_or_automated_rostering_pct": 57,
+      "award_or_fairwork_compliance": 1,
+      "award_or_fairwork_compliance_pct": 4,
+      "privacy_act_or_app8": 21,
+      "privacy_act_or_app8_pct": 91,
+      "adm_or_app17": 10,
+      "adm_or_app17_pct": 43,
+      "biometric_or_data_guard": 1,
+      "biometric_or_data_guard_pct": 4,
+      "human_payroll_approval": 2,
+      "human_payroll_approval_pct": 9
+    },
+    {
+      "segment": "workforce_pos_platforms",
+      "label": "AU Rostering, Award Payroll & POS Platforms",
+      "checked": 28,
+      "readable": 21,
+      "ai_or_automated_rostering": 15,
+      "ai_or_automated_rostering_pct": 71,
+      "award_or_fairwork_compliance": 12,
+      "award_or_fairwork_compliance_pct": 57,
+      "privacy_act_or_app8": 15,
+      "privacy_act_or_app8_pct": 71,
+      "adm_or_app17": 10,
+      "adm_or_app17_pct": 48,
+      "biometric_or_data_guard": 6,
+      "biometric_or_data_guard_pct": 29,
+      "human_payroll_approval": 4,
+      "human_payroll_approval_pct": 19
+    }
+  ],
+  "leaders": [
+    {
+      "name": "Employment Hero",
+      "domain": "employmenthero.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 6,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "award_or_fairwork_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "biometric_or_data_guard",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://employmenthero.com/",
+      "privacyPolicyUrl": "https://employmenthero.com/legals/privacy-policy/"
+    },
+    {
+      "name": "Yellow Canary",
+      "domain": "yellowcanary.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 5,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "award_or_fairwork_compliance",
+        "privacy_act_or_app8",
+        "biometric_or_data_guard",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://www.yellowcanary.com.au/",
+      "privacyPolicyUrl": "https://www.yellowcanary.com.au/legal/privacy-policy"
+    },
+    {
+      "name": "Crust Gourmet Pizza",
+      "domain": "crust.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://www.crust.com.au/",
+      "privacyPolicyUrl": "https://www.crust.com.au/privacypolicy"
+    },
+    {
+      "name": "Temple & Webster",
+      "domain": "templeandwebster.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "biometric_or_data_guard"
+      ],
+      "finalUrl": "https://www.templeandwebster.com.au/",
+      "privacyPolicyUrl": "https://www.templeandwebster.com.au/customerservice/general_info/privacy-policy.php"
+    },
+    {
+      "name": "Dayforce AU",
+      "domain": "dayforce.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "award_or_fairwork_compliance",
+        "adm_or_app17",
+        "biometric_or_data_guard"
+      ],
+      "finalUrl": "https://www.dayforce.com/au",
+      "privacyPolicyUrl": "https://www.dayforce.com/au/privacy"
+    },
+    {
+      "name": "David Jones",
+      "domain": "davidjones.com",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://www.davidjones.com/",
+      "privacyPolicyUrl": "https://www.davidjones.com/information/privacy-and-security"
+    },
+    {
+      "name": "Nando's Australia",
+      "domain": "nandos.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://www.nandos.com.au/",
+      "privacyPolicyUrl": "https://www.nandos.com.au/privacy-policy"
+    },
+    {
+      "name": "ELMO Software",
+      "domain": "elmosoftware.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "award_or_fairwork_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17"
+      ],
+      "finalUrl": "https://elmosoftware.com.au/",
+      "privacyPolicyUrl": "https://elmosoftware.com.au/privacy"
+    },
+    {
+      "name": "Xero Australia",
+      "domain": "xero.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "adm_or_app17",
+        "biometric_or_data_guard",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://www.xero.com/au/",
+      "privacyPolicyUrl": "https://www.xero.com/au/legal/privacy/"
+    },
+    {
+      "name": "MYOB",
+      "domain": "myob.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "award_or_fairwork_compliance",
+        "privacy_act_or_app8",
+        "adm_or_app17"
+      ],
+      "finalUrl": "https://www.myob.com/au",
+      "privacyPolicyUrl": "https://www.myob.com/au/legal/privacy-policy"
+    },
+    {
+      "name": "Guzman y Gomez",
+      "domain": "guzmanygomez.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "privacy_act_or_app8",
+        "adm_or_app17",
+        "human_payroll_approval"
+      ],
+      "finalUrl": "https://www.guzmanygomez.com.au/",
+      "privacyPolicyUrl": "https://www.guzmanygomez.com.au/privacy-policy/"
+    },
+    {
+      "name": "Wiise",
+      "domain": "wiise.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "score": 4,
+      "maxScore": 6,
+      "matchedSignals": [
+        "ai_or_automated_rostering",
+        "award_or_fairwork_compliance",
+        "privacy_act_or_app8",
+        "biometric_or_data_guard"
+      ],
+      "finalUrl": "https://www.wiise.com/",
+      "privacyPolicyUrl": "https://www.wiise.com/privacy"
+    }
+  ],
+  "records": [
+    {
+      "name": "Australian Venue Co",
+      "domain": "ausvenueco.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.ausvenueco.com.au/",
+      "finalUrl": "https://www.ausvenueco.com.au/",
+      "canonicalHost": "ausvenueco.com.au",
+      "privacyPolicyUrl": "https://www.ausvenueco.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 535,
+      "privacyWords": 3139,
+      "totalWords": 3674,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "close your personal information in accordance with the Privacy Act 1988 (Cth) ( Privacy Act ). Personal information includes information or an opi",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.ausvenueco.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Solotel",
+      "domain": "solotel.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.solotel.com.au/",
+      "finalUrl": "https://solotel.com.au/",
+      "canonicalHost": "solotel.com.au",
+      "privacyPolicyUrl": "https://solotel.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 226,
+      "privacyWords": 3604,
+      "totalWords": 3830,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ing a copy. 2. Definitions In this privacy policy: (a) Privacy Act means the Privacy Act 1988 (Cth); (b) Solotel means (i) Solotel Management",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://solotel.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Howard Smith Wharves",
+      "domain": "howardsmithwharves.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.howardsmithwharves.com/",
+      "finalUrl": "https://howardsmithwharves.com/",
+      "canonicalHost": "howardsmithwharves.com",
+      "privacyPolicyUrl": "https://howardsmithwharves.com/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 320,
+      "privacyWords": 3210,
+      "totalWords": 3530,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "n in accordance with the following privacy law(s): the Australian Privacy Principles contained in the Privacy Act, 1988 which regulates the handling of persona",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://howardsmithwharves.com/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Grill'd",
+      "domain": "grilld.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.grilld.com.au/",
+      "finalUrl": "https://grilld.com.au/",
+      "canonicalHost": "grilld.com.au",
+      "privacyPolicyUrl": "https://grilld.com.au/legal-information/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 241,
+      "privacyWords": 2727,
+      "totalWords": 2968,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "personal information to entities outside of Australia, overseas recipient’s may not comply with Australian privacy laws and Grill’d will not be liab",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://grilld.com.au/legal-information/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Guzman y Gomez",
+      "domain": "guzmanygomez.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.guzmanygomez.com.au/",
+      "finalUrl": "https://www.guzmanygomez.com.au/",
+      "canonicalHost": "guzmanygomez.com.au",
+      "privacyPolicyUrl": "https://www.guzmanygomez.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 227,
+      "privacyWords": 3161,
+      "totalWords": 3388,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "as your employer, in accordance with applicable laws. AUTOMATED DECISIONS We use computer programs that use your Personal Information to make, or to",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "www.guzmanygomez.com.au We adopt and are bound by the Australian Privacy Principles (“APPs”) contained in Privacy Act 1988 (Cth) (“the Act”). We understand an",
+        "adm_or_app17": "as your employer, in accordance with applicable laws. AUTOMATED DECISIONS We use computer programs that use your Personal Information to make, or to",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": "not meet minimum requirements (if this happens without human review). Decisions that these programs substantially and directly contribute to i"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.guzmanygomez.com.au/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.guzmanygomez.com.au/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.guzmanygomez.com.au/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://www.guzmanygomez.com.au/privacy-policy/"
+        }
+      }
+    },
+    {
+      "name": "Zambrero",
+      "domain": "zambrero.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.zambrero.com.au/",
+      "finalUrl": "https://www.zambrero.com.au/",
+      "canonicalHost": "zambrero.com.au",
+      "privacyPolicyUrl": "https://www.zambrero.com.au/legal-information",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 466,
+      "privacyWords": 308,
+      "totalWords": 774,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Betty's Burgers",
+      "domain": "bettysburgers.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.bettysburgers.com.au/",
+      "finalUrl": "https://www.bettysburgers.com.au/",
+      "canonicalHost": "bettysburgers.com.au",
+      "privacyPolicyUrl": "https://www.bettysburgers.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 256,
+      "privacyWords": 8130,
+      "totalWords": 8386,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "uding for marketing purposes based on profiling and/or automated decision making. You have the right to lodge a complaint with the Information Commissioner",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "commissioner in AU or NZ at: • Australia: https://www.oaic.gov.au/privacy/privacy-complaints • New Zealand: https://www.privacy.org.n",
+        "adm_or_app17": "uding for marketing purposes based on profiling and/or automated decision making. You have the right to lodge a complaint with the Information Commissioner",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.bettysburgers.com.au/privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.bettysburgers.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.bettysburgers.com.au/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "TFE Hotels",
+      "domain": "tfehotels.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.tfehotels.com/en/",
+      "finalUrl": "https://www.tfehotels.com/en/",
+      "canonicalHost": "tfehotels.com",
+      "privacyPolicyUrl": "https://www.tfehotels.com/en/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 362,
+      "privacyWords": 11357,
+      "totalWords": 11719,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "direct business justification for the processing. 4.16 AI Chat Assistant Primary controller: TFE, as controller for our websites, in",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "responsible for guests’ personal information under the Australian Privacy Act 1988 (Cth) and the New Zealand Privacy Act 2020. Data protection contact:",
+        "adm_or_app17": ", given the use of pseudonymisation and the absence of automated decisions with legal effects. Consent: where consent is required for certain trackin",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.tfehotels.com/en/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.tfehotels.com/en/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.tfehotels.com/en/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "EVT Hospitality & Entertainment",
+      "domain": "evt.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.evt.com/",
+      "finalUrl": "https://www.evt.com/",
+      "canonicalHost": "evt.com",
+      "privacyPolicyUrl": "https://www.evt.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 581,
+      "privacyWords": 5122,
+      "totalWords": 5703,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "take commercially reasonable steps to ensure that any overseas recipient of Personal Information has appropriate safeguards in place to ensure a le",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.evt.com/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Lucas Restaurants",
+      "domain": "lucas.online",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.lucas.online/",
+      "finalUrl": "https://lucascollective.com/",
+      "canonicalHost": "lucascollective.com",
+      "privacyPolicyUrl": "https://lucascollective.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 91,
+      "privacyWords": 493,
+      "totalWords": 584,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "s in your browser and ads in each platform's settings. Automated decisions. Our payment provider automatically screens online payments for fraud and",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "licy covers all our venues and websites. We follow the Privacy Act 1988 (Cth), and for health information the Health Records Act 2001 (Vic) and th",
+        "adm_or_app17": "s in your browser and ads in each platform's settings. Automated decisions. Our payment provider automatically screens online payments for fraud and",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://lucascollective.com/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://lucascollective.com/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://lucascollective.com/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Nando's Australia",
+      "domain": "nandos.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.nandos.com.au/",
+      "finalUrl": "https://www.nandos.com.au/",
+      "canonicalHost": "nandos.com.au",
+      "privacyPolicyUrl": "https://www.nandos.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 144,
+      "privacyWords": 5546,
+      "totalWords": 5690,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "onymous data stored in the Cookies and/or Web Beacons. Automated Decision-Making Nando's uses automated processes in connection with the following activiti",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "vacy laws. We respect your rights to privacy under the Australian Privacy Act 1988 (Cth) (as amended, including by the Privacy and Other Legislation Ame",
+        "adm_or_app17": "n Privacy Act 1988 (Cth) (as amended, including by the Privacy and Other Legislation Amendment Act 2024) ( Australian Act ), the Australian Privacy Principles ( APPs ), the New Z",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": "legal or similarly significant effects on you without human oversight. If you have questions about how automated processes may affect you, or wi"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.nandos.com.au/privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.nandos.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.nandos.com.au/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://www.nandos.com.au/privacy-policy"
+        }
+      }
+    },
+    {
+      "name": "Schnitz",
+      "domain": "schnitz.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.schnitz.com.au/",
+      "finalUrl": "https://schnitz.com.au/",
+      "canonicalHost": "schnitz.com.au",
+      "privacyPolicyUrl": "https://schnitz.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 460,
+      "privacyWords": 3460,
+      "totalWords": 3920,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "th this Schnitz Privacy Policy ( Privacy Policy ), the Privacy Act 1988 (Cth) ( Privacy Act ) and the Australian Privacy Principles set out in the",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": "i) Review Trackers - US (ii) Azure - US (Data based in Australian Region) (iii) AWS - US (Data based in Australian Region) (iv) SmartSheet - US (v)",
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://schnitz.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://schnitz.com.au/privacy-policy/"
+        },
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Mad Mex",
+      "domain": "madmex.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.madmex.com.au/",
+      "finalUrl": "https://www.madmex.com.au/",
+      "canonicalHost": "madmex.com.au",
+      "privacyPolicyUrl": "https://www.madmex.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 350,
+      "privacyWords": 3418,
+      "totalWords": 3768,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "ent bodies) where required or permitted by law. Use of artificial intelligence and automated decision-making We use computer programs, including artifici",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "place in us. We have committed to compliance with the Privacy Act 1988 (Cth) (Privacy Act), including the Australian Privacy Principles (APPs), w",
+        "adm_or_app17": "r permitted by law. Use of artificial intelligence and automated decision-making We use computer programs, including artificial intelligence (AI), to help",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.madmex.com.au/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.madmex.com.au/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.madmex.com.au/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Red Rooster",
+      "domain": "redrooster.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.redrooster.com.au/",
+      "finalUrl": "https://www.redrooster.com.au/",
+      "canonicalHost": "redrooster.com.au",
+      "privacyPolicyUrl": "https://www.redrooster.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 176,
+      "privacyWords": 2598,
+      "totalWords": 2774,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "and upholds your right to privacy protection under the Privacy Act 1988 as amended by the Privacy Amendment (Enhancing Privacy Protection) Act 201",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.redrooster.com.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Quest Apartment Hotels",
+      "domain": "questapartments.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.questapartments.com.au/",
+      "finalUrl": "https://www.questapartments.com.au/",
+      "canonicalHost": "questapartments.com.au",
+      "privacyPolicyUrl": "https://www.questapartments.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 290,
+      "privacyWords": 3510,
+      "totalWords": 3800,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "rompts in the relevant direct marketing communication. Automated decision making We may use limited Personal Information about you to help us make decision",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "'Personal Information' has the meaning set out in the Privacy Act 1988 (Cth) (\" Privacy Act \"). In general terms, Personal Information is informa",
+        "adm_or_app17": "rompts in the relevant direct marketing communication. Automated decision making We may use limited Personal Information about you to help us make decision",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.questapartments.com.au/privacy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.questapartments.com.au/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.questapartments.com.au/privacy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Endeavour Group (ALH)",
+      "domain": "endeavourgroup.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.endeavourgroup.com.au/",
+      "finalUrl": "https://www.endeavourgroup.com.au/",
+      "canonicalHost": "endeavourgroup.com.au",
+      "privacyPolicyUrl": "https://www.endeavourgroup.com.au/privacy-at-endeavour-group/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 155,
+      "privacyWords": 4750,
+      "totalWords": 4905,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "10 Email: [email protected] Telephone: 1300 780 674 6. Automated Decision Making and Artificial Intelligence We may use automated decision-making ( ADM ) t",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ersonal information, we’re required to comply with the Privacy Act 1988 (Cth) and the Australian Privacy Principles. Personal information is defin",
+        "adm_or_app17": "10 Email: [email protected] Telephone: 1300 780 674 6. Automated Decision Making and Artificial Intelligence We may use automated decision-making ( ADM ) t",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.endeavourgroup.com.au/privacy-at-endeavour-group/privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.endeavourgroup.com.au/privacy-at-endeavour-group/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.endeavourgroup.com.au/privacy-at-endeavour-group/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Applejack Hospitality",
+      "domain": "applejackhospitality.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.applejackhospitality.com.au/",
+      "finalUrl": "https://applejackhospitality.com.au/",
+      "canonicalHost": "applejackhospitality.com.au",
+      "privacyPolicyUrl": "https://applejackhospitality.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 208,
+      "privacyWords": 1355,
+      "totalWords": 1563,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "use computer programs, including automated systems and artificial intelligence, to help us assess your application. These include our online recruitment",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "er it. We handle personal information in line with the Privacy Act 1988 (Cth) and the Australian Privacy Principles. Who we are In this statement,",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://applejackhospitality.com.au/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://applejackhospitality.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Swillhouse",
+      "domain": "swillhouse.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.swillhouse.com/",
+      "finalUrl": "https://swillhouse.com/",
+      "canonicalHost": "swillhouse.com",
+      "privacyPolicyUrl": "https://swillhouse.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 3740,
+      "privacyWords": 1282,
+      "totalWords": 5022,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "ns of surveillance and safety systems in operation. 6. Automated Decision-Making Swillhouse uses some computer systems that make, or substantially assist o",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "ns of surveillance and safety systems in operation. 6. Automated Decision-Making Swillhouse uses some computer systems that make, or substantially assist o",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://swillhouse.com/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://swillhouse.com/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Speakeasy Group",
+      "domain": "speakeasygroup.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.speakeasygroup.com.au/",
+      "finalUrl": "https://www.speakeasygroup.com.au/",
+      "canonicalHost": "speakeasygroup.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Sand Hill Road",
+      "domain": "sandhillroad.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.sandhillroad.com.au/",
+      "finalUrl": "https://www.sandhillroad.com.au/",
+      "canonicalHost": "sandhillroad.com.au",
+      "privacyPolicyUrl": "https://www.sandhillroad.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 191,
+      "privacyWords": 2521,
+      "totalWords": 2712,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "‘personal information’ has the meaning set out in the Privacy Act 1988 (Cth) (Privacy Act) . In general terms, personal information is informatio",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.sandhillroad.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Public Hospitality Group",
+      "domain": "publichospitality.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.publichospitality.com.au/",
+      "finalUrl": "https://www.publichospitality.com.au/",
+      "canonicalHost": "publichospitality.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "fetch failed",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Crust Gourmet Pizza",
+      "domain": "crust.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.crust.com.au/",
+      "finalUrl": "https://www.crust.com.au/",
+      "canonicalHost": "crust.com.au",
+      "privacyPolicyUrl": "https://www.crust.com.au/privacypolicy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 22337,
+      "privacyWords": 4300,
+      "totalWords": 26637,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "competition or promotion run by a third party for us). Automated decision-making We use computer programs and other automated tools in certain circumstance",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "vacy and are committed to ensuring compliance with the Australian Privacy Principles, the Privacy Act 1988 (Cth) (“Privacy Act”) and to the extent that it appl",
+        "adm_or_app17": "competition or promotion run by a third party for us). Automated decision-making We use computer programs and other automated tools in certain circumstance",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": "ut recruitment decisions remain subject to independent human review and assessment. Marketing and Customer Profiling We use computer programs"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.crust.com.au/privacypolicy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.crust.com.au/privacypolicy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.crust.com.au/privacypolicy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://www.crust.com.au/privacypolicy"
+        }
+      }
+    },
+    {
+      "name": "Hog's Breath Cafe",
+      "domain": "hogsbreath.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.hogsbreath.com.au/",
+      "finalUrl": "https://www.hogsbreath.com.au/",
+      "canonicalHost": "hogsbreath.com.au",
+      "privacyPolicyUrl": "https://www.hogsbreath.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 197,
+      "privacyWords": 1786,
+      "totalWords": 1983,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "formation has the meaning given under the Privacy Act. Privacy Act means the Privacy Act 1988 (Cth). Related Entities has the same meaning as",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.hogsbreath.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "San Churro",
+      "domain": "sanchurro.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.sanchurro.com/",
+      "finalUrl": "https://www.sanchurro.com/",
+      "canonicalHost": "sanchurro.com",
+      "privacyPolicyUrl": "https://www.sanchurro.com/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 196,
+      "privacyWords": 1344,
+      "totalWords": 1540,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "mers and franchisees is managed in accordance with the Privacy Act 1988 (Cth) (Act), including the Australian Privacy Principles. “Personal inform",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.sanchurro.com/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Chatime Australia",
+      "domain": "chatime.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.chatime.com.au/",
+      "finalUrl": "https://chatime.com.au/",
+      "canonicalHost": "chatime.com.au",
+      "privacyPolicyUrl": "https://chatime.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 235,
+      "privacyWords": 3489,
+      "totalWords": 3724,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ation. 1.3 We respect your rights to privacy under the Privacy Act 1988 (Cth) (Act) and we comply with all of the Act’s requirements in respect of",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://chatime.com.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Bakers Delight",
+      "domain": "bakersdelight.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.bakersdelight.com.au/",
+      "finalUrl": "https://www.bakersdelight.com.au/",
+      "canonicalHost": "bakersdelight.com.au",
+      "privacyPolicyUrl": "https://www.bakersdelight.com.au/pages/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 680,
+      "privacyWords": 5212,
+      "totalWords": 5892,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ww.bakersdelight.com.au. We adopt and are bound by the Australian Privacy Principles (“APPs”) contained in Privacy Act 1988 (Cth) (“the Act”). 1.2 We understan",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.bakersdelight.com.au/pages/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Muffin Break",
+      "domain": "muffinbreak.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.muffinbreak.com.au/",
+      "finalUrl": "https://www.muffinbreak.com.au/",
+      "canonicalHost": "muffinbreak.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Jamaica Blue",
+      "domain": "jamaicablue.com.au",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.jamaicablue.com.au/",
+      "finalUrl": "https://www.jamaicablue.com.au/",
+      "canonicalHost": "jamaicablue.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Mantra Hotels",
+      "domain": "mantrahotels.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.mantrahotels.com/",
+      "finalUrl": "https://www.mantrahotels.com/",
+      "canonicalHost": "mantrahotels.com",
+      "privacyPolicyUrl": "https://www.mantrahotels.com/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 390,
+      "privacyWords": 549,
+      "totalWords": 939,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "vacy Act applies, you may direct your complaint to the Office of the Australian Information Commissioner (OAIC) in Australia, or if the NZ Privacy Act applies, in New Zealand to t",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.mantrahotels.com/privacy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Crystalbrook Collection",
+      "domain": "crystalbrookcollection.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.crystalbrookcollection.com/",
+      "finalUrl": "https://www.crystalbrookcollection.com/",
+      "canonicalHost": "crystalbrookcollection.com",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Merivale",
+      "domain": "merivale.com",
+      "segment": "hospitality_venues",
+      "segmentLabel": "AU Hospitality, QSR, Hotel & Venue Groups",
+      "url": "https://www.merivale.com/",
+      "finalUrl": "https://merivale.com/",
+      "canonicalHost": "merivale.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "home_thin_shell(0)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Bunnings",
+      "domain": "bunnings.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.bunnings.com.au/",
+      "finalUrl": "https://www.bunnings.com.au/",
+      "canonicalHost": "bunnings.com.au",
+      "privacyPolicyUrl": "https://www.bunnings.com.au/policies/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 473,
+      "privacyWords": 261,
+      "totalWords": 734,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Officeworks",
+      "domain": "officeworks.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.officeworks.com.au/",
+      "finalUrl": "https://www.officeworks.com.au/",
+      "canonicalHost": "officeworks.com.au",
+      "privacyPolicyUrl": "https://www.officeworks.com.au/information/policies/privacy-policy?cm_sp=all:footer::::privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 260,
+      "privacyWords": 5755,
+      "totalWords": 6015,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "computer programs We use computer programs (including artificial intelligence (AI), rules-based software, personalisation and recommendation models, sco",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "h all applicable Australian privacy laws including the Australian Privacy Principles. In addition to the provisions of this Privacy Policy, there may also be s",
+        "adm_or_app17": "other personal characteristics, to assess fraud risk. Automated decisions: We use computer programs to make the following kinds of decisions: hold,",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.officeworks.com.au/information/policies/privacy-policy?cm_sp=all:footer::::privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.officeworks.com.au/information/policies/privacy-policy?cm_sp=all:footer::::privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.officeworks.com.au/information/policies/privacy-policy?cm_sp=all:footer::::privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Kmart Australia",
+      "domain": "kmart.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.kmart.com.au/",
+      "finalUrl": "https://www.kmart.com.au/",
+      "canonicalHost": "kmart.com.au",
+      "privacyPolicyUrl": "https://www.kmart.com.au/privacy-policy-kmart/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 8324,
+      "privacyWords": 12795,
+      "totalWords": 21119,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "computer programs We use computer programs (including artificial intelligence (AI), rules-based software, personalisation and recommendation models, sco",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "describes how we comply with our obligations under the Australian Privacy Act 1988 (Cth). “We”, “us”, “our” and “Kmart” means Kmart Australia Limited AB",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.kmart.com.au/privacy-policy-kmart/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.kmart.com.au/privacy-policy-kmart/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "David Jones",
+      "domain": "davidjones.com",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.davidjones.com/",
+      "finalUrl": "https://www.davidjones.com/",
+      "canonicalHost": "davidjones.com",
+      "privacyPolicyUrl": "https://www.davidjones.com/information/privacy-and-security",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 982,
+      "privacyWords": 4951,
+      "totalWords": 5933,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "ences in the settings of the relevant platform. Use of AI and automated decision-making We, or third-parties on our behalf, may use",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "set out in the Australian Privacy 1988 Act (Cth), the Australian Privacy Principles, the New Zealand and the New Zealand Information Privacy Principles (the",
+        "adm_or_app17": "n the settings of the relevant platform. Use of AI and automated decision-making We, or third-parties on our behalf, may use computer programs or automated",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": "ficer using the details below. A fraud decision may be reviewed by a person, who can override the original decision; process payments using your name"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.davidjones.com/information/privacy-and-security"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.davidjones.com/information/privacy-and-security"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.davidjones.com/information/privacy-and-security"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://www.davidjones.com/information/privacy-and-security"
+        }
+      }
+    },
+    {
+      "name": "Cotton On Group",
+      "domain": "cottonon.com",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.cottonon.com/AU/",
+      "finalUrl": "https://cottonon.com/AU/",
+      "canonicalHost": "cottonon.com",
+      "privacyPolicyUrl": "https://cottonon.com/AU/privacy-policy.html",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 362,
+      "privacyWords": 2454,
+      "totalWords": 2816,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": true
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "t information that you make publicly available. USE OF ARTIFICIAL INTELLIGENCE (AI) TECHNOLOGIES We use artificial intelligence and machine learning tech",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "e a complaint if you have concerns. We comply with the Australian Privacy Principles (APPs) under the Privacy Act 1988 (Cth) and all other applicable privacy l",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": "th your personal information we commit to: maintaining human oversight and review of significant AI generated decisions; using appropriate techni"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://cottonon.com/AU/privacy-policy.html"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://cottonon.com/AU/privacy-policy.html"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://cottonon.com/AU/privacy-policy.html"
+        }
+      }
+    },
+    {
+      "name": "MECCA",
+      "domain": "mecca.com",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.mecca.com/en-au/",
+      "finalUrl": "https://www.mecca.com/en-au/",
+      "canonicalHost": "mecca.com",
+      "privacyPolicyUrl": "https://www.mecca.com/en-au/policies/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 286,
+      "privacyWords": 3372,
+      "totalWords": 3658,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "interact with our customer service tools, chatbots or AI-assisted services; information about any testimonials, reviews, feedback, complaint",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ibes how MECCA complies with its obligations under the Australian Privacy Act 1988 (Cth), the Australian Privacy Principles, the New Zealand and the N",
+        "adm_or_app17": "llection or otherwise permitted or required by law. 6. Automated Decision Making MECCA uses automated tools, including artificial intelligence, to assess c",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.mecca.com/en-au/policies/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.mecca.com/en-au/policies/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.mecca.com/en-au/policies/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Temple & Webster",
+      "domain": "templeandwebster.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.templeandwebster.com.au/",
+      "finalUrl": "https://www.templeandwebster.com.au/",
+      "canonicalHost": "templeandwebster.com.au",
+      "privacyPolicyUrl": "https://www.templeandwebster.com.au/customerservice/general_info/privacy-policy.php",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 3559,
+      "privacyWords": 6128,
+      "totalWords": 9687,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "nformation Who we share your personal information with Automated Decision Making Accessing, correcting and controlling your information How to contact us o",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "personal information provided by you and adhere to the Privacy Act 1988 (Cth) (Privacy Act) and Australian Privacy Principles (APPs) (in Australia",
+        "adm_or_app17": "nformation Who we share your personal information with Automated Decision Making Accessing, correcting and controlling your information How to contact us o",
+        "biometric_or_data_guard": "ils on the OPC's website . Security Information We are ISO 27001 certified. We take reasonable steps to protect the personal information we",
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.templeandwebster.com.au/customerservice/general_info/privacy-policy.php"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.templeandwebster.com.au/customerservice/general_info/privacy-policy.php"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.templeandwebster.com.au/customerservice/general_info/privacy-policy.php"
+        },
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.templeandwebster.com.au/customerservice/general_info/privacy-policy.php"
+        },
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Beacon Lighting",
+      "domain": "beaconlighting.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.beaconlighting.com.au/",
+      "finalUrl": "https://www.beaconlighting.com.au/",
+      "canonicalHost": "beaconlighting.com.au",
+      "privacyPolicyUrl": "https://www.beaconlighting.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 427,
+      "privacyWords": 2519,
+      "totalWords": 2946,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "best possible customer experience. We are bound by the Privacy Act 1988 (Cth) and the Australian Privacy Principles (as amended) (Privacy Laws). W",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.beaconlighting.com.au/privacy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Super Retail Group",
+      "domain": "superretailgroup.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.superretailgroup.com.au/",
+      "finalUrl": "https://superretailgroup.com.au/",
+      "canonicalHost": "superretailgroup.com.au",
+      "privacyPolicyUrl": "https://superretailgroup.com.au/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 495,
+      "privacyWords": 2212,
+      "totalWords": 2707,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "ervice interactions, call recordings, chats (including chatbot or AI chatbot conversations), survey responses, reviews, complaints, and i",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "e not satisfied with our response, you may contact the Office of the Australian Information Commissioner, or, where applicable, the New Zealand Privacy Commissioner. Office of the",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://superretailgroup.com.au/privacy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://superretailgroup.com.au/privacy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Petbarn",
+      "domain": "petbarn.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.petbarn.com.au/",
+      "finalUrl": "https://www.petbarn.com.au/",
+      "canonicalHost": "petbarn.com.au",
+      "privacyPolicyUrl": "https://www.petbarn.com.au/privacy-policy?link=pb_link_footer",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 625,
+      "privacyWords": 7189,
+      "totalWords": 7814,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "ionalities (some of which may be powered by generative artificial intelligence (AI Tools)), or our social media channels), such as when you contact us to",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "o managing personal information in accordance with the Australian Privacy Principles under the Privacy Act 1988 (Cth) ( Privacy Act ) and in accordance with ot",
+        "adm_or_app17": "on we collect online and through our digital services. AUTOMATED DECISION MAKING We use automated computer programs, including pre-programmed rule-based pr",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.petbarn.com.au/privacy-policy?link=pb_link_footer"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.petbarn.com.au/privacy-policy?link=pb_link_footer"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.petbarn.com.au/privacy-policy?link=pb_link_footer"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Chemist Warehouse",
+      "domain": "chemistwarehouse.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.chemistwarehouse.com.au/",
+      "finalUrl": "https://www.chemistwarehouse.com.au/",
+      "canonicalHost": "chemistwarehouse.com.au",
+      "privacyPolicyUrl": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/privacy-statement",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 430,
+      "privacyWords": 3938,
+      "totalWords": 4368,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "on about our handling of your personal information 14. Automated decision-making We may use computer programs to assist with our business processes. Some u",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "cy Statement have the meanings given to them under the Privacy Act 1988 (Cth) (‘ Privacy Act ’). 1. About this Privacy Statement This Privacy Stat",
+        "adm_or_app17": "on about our handling of your personal information 14. Automated decision-making We may use computer programs to assist with our business processes. Some u",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/privacy-statement"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/privacy-statement"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.chemistwarehouse.com.au/help-centre/terms-and-policies/privacy-statement"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Priceline",
+      "domain": "priceline.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.priceline.com.au/",
+      "finalUrl": "https://www.priceline.com.au/",
+      "canonicalHost": "priceline.com.au",
+      "privacyPolicyUrl": "https://www.priceline.com.au/priceline-policies/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2152,
+      "privacyWords": 3087,
+      "totalWords": 5239,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "information about you (as that term is defined in the Privacy Act 1988 (Cth) (the ‘Privacy Act’)). The types of personal information we collect w",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.priceline.com.au/priceline-policies/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Country Road",
+      "domain": "countryroad.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.countryroad.com.au/",
+      "finalUrl": "https://www.countryroad.com.au/",
+      "canonicalHost": "countryroad.com.au",
+      "privacyPolicyUrl": "https://www.countryroad.com.au/policies/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 153,
+      "privacyWords": 2711,
+      "totalWords": 2864,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "orporations Act 2001 (Cth)). Use of computer programs, artificial intelligence (AI) and automated processing We are committed to the responsible use of A",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "South Africa. We take reasonable steps to ensure that overseas recipients of your personal information do not breach the privacy obligations relatin",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.countryroad.com.au/policies/privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.countryroad.com.au/policies/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Kathmandu",
+      "domain": "kathmandu.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.kathmandu.com.au/",
+      "finalUrl": "https://www.kathmandu.com.au/",
+      "canonicalHost": "kathmandu.com.au",
+      "privacyPolicyUrl": "https://www.kathmandu.com.au/pages/privacy-statement",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 255,
+      "privacyWords": 3308,
+      "totalWords": 3563,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "nt adverts for our products to be provided to you With AI platforms where you have placed an order Where you have left a message of",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "or through our website “ Contact Us ” form. Do we use automated decision making or profiling? We may use your information: To personalise your shopping ex",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.kathmandu.com.au/pages/privacy-statement"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.kathmandu.com.au/pages/privacy-statement"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Accent Group",
+      "domain": "accentgr.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.accentgr.com.au/",
+      "finalUrl": "https://www.accentgr.com.au/",
+      "canonicalHost": "accentgr.com.au",
+      "privacyPolicyUrl": "https://www.accentgr.com.au/misc/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 189,
+      "privacyWords": 1871,
+      "totalWords": 2060,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ivacy Policy has been developed in accordance with the Australian Privacy Act 1988 (Cth) (including the Australian Privacy Principles) and the New Zeala",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.accentgr.com.au/misc/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "THE ICONIC",
+      "domain": "theiconic.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.theiconic.com.au/",
+      "finalUrl": "https://www.theiconic.com.au/",
+      "canonicalHost": "theiconic.com.au",
+      "privacyPolicyUrl": "https://www.theiconic.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 553,
+      "privacyWords": 5691,
+      "totalWords": 6244,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": ", WhatsApp, SMS, phone, in app and push notifications, chatbot and mail) where you have not opted out of receiving such electronic market",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "accordance with the privacy principles set out in the Privacy Act 1988 (Cth) and the and the general law intended to protect your privacy, as a",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.theiconic.com.au/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.theiconic.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "The Good Guys",
+      "domain": "thegoodguys.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.thegoodguys.com.au/",
+      "finalUrl": "https://www.thegoodguys.com.au/",
+      "canonicalHost": "thegoodguys.com.au",
+      "privacyPolicyUrl": "https://www.thegoodguys.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2329,
+      "privacyWords": 5760,
+      "totalWords": 8089,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "h would be reasonably expected by you. We may also use artificial intelligence for the purposes set out in this section, such as: customer service and su",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "er companies operating in Australia, is subject to the Privacy Act 1988 (Cth) (“ Privacy Act ”) and must comply with the Australian Privacy Princi",
+        "adm_or_app17": "OAIC’s website ( www.oaic.gov.au ). Information about “automated decision making” The Good Guys may use computer programs for “automated decision making” i",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.thegoodguys.com.au/privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.thegoodguys.com.au/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.thegoodguys.com.au/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Woolworths Group",
+      "domain": "woolworthsgroup.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.woolworthsgroup.com.au/",
+      "finalUrl": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+      "canonicalHost": "woolworthsgroup.com.au",
+      "privacyPolicyUrl": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1671,
+      "privacyWords": 1671,
+      "totalWords": 3342,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ignals Directorate, National Office of Cyber Security, Office of the Australian Information Commissioner, government agencies and external cyber experts as we rapidly investigate",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Spotlight",
+      "domain": "spotlightstores.com",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.spotlightstores.com/",
+      "finalUrl": "https://www.spotlightstores.com/",
+      "canonicalHost": "spotlightstores.com",
+      "privacyPolicyUrl": null,
+      "status": 202,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "home_thin_shell(0)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Baby Bunting",
+      "domain": "babybunting.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.babybunting.com.au/",
+      "finalUrl": "https://www.babybunting.com.au/",
+      "canonicalHost": "babybunting.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Lovisa",
+      "domain": "lovisa.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.lovisa.com.au/",
+      "finalUrl": "https://www.lovisa.com.au/",
+      "canonicalHost": "lovisa.com.au",
+      "privacyPolicyUrl": "https://www.lovisa.com.au/pages/security-privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 164,
+      "privacyWords": 7312,
+      "totalWords": 7476,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "”, or “ Data Controller ”). Lovisa complies with: the Australian Privacy Principles in the Privacy Act 1988 (Cth) ( Privacy Act ) in relation to Personal Data",
+        "adm_or_app17": "UAL DECISION-MAKING; INCLUDING PROFILING We do not use automated processing for decision-making or profiling. OVERSEAS DISCLOSURE AND TRANSFERS In instances where Personal Data is col",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.lovisa.com.au/pages/security-privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.lovisa.com.au/pages/security-privacy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Barbeques Galore",
+      "domain": "barbequesgalore.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.barbequesgalore.com.au/",
+      "finalUrl": "https://www.barbequesgalore.com.au/",
+      "canonicalHost": "barbequesgalore.com.au",
+      "privacyPolicyUrl": "https://www.barbequesgalore.com.au/pages/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 265,
+      "privacyWords": 3665,
+      "totalWords": 3930,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "actions or other customer enquiries where appropriate. Overseas recipients Some service providers that support our website, online orders, technology",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.barbequesgalore.com.au/pages/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Anaconda",
+      "domain": "anaconda.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.anaconda.com.au/",
+      "finalUrl": "https://www.anaconda.com.au/",
+      "canonicalHost": "anaconda.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "timeout",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Freedom Furniture",
+      "domain": "freedom.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.freedom.com.au/",
+      "finalUrl": "https://www.freedom.com.au/",
+      "canonicalHost": "freedom.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "home_thin_shell(18)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Amart Furniture",
+      "domain": "amartfurniture.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.amartfurniture.com.au/",
+      "finalUrl": "https://www.amartfurniture.com.au/",
+      "canonicalHost": "amartfurniture.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Shaver Shop",
+      "domain": "shavershop.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.shavershop.com.au/",
+      "finalUrl": "https://www.shavershop.com.au/",
+      "canonicalHost": "shavershop.com.au",
+      "privacyPolicyUrl": "https://www.shavershop.com.au/privacy-policy.html",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 373,
+      "privacyWords": 1055,
+      "totalWords": 1428,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "is committed to complying with the requirements of the Privacy Act 1988 as amended from time to time ('Act'). The core requirements of the Act are",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.shavershop.com.au/privacy-policy.html"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "dusk",
+      "domain": "dusk.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.dusk.com.au/",
+      "finalUrl": "https://www.dusk.com.au/",
+      "canonicalHost": "dusk.com.au",
+      "privacyPolicyUrl": "https://duskhelp.freshdesk.com/support/solutions/articles/51000420651-dusk-group-privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 477,
+      "privacyWords": 1954,
+      "totalWords": 2431,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": "collect is collected under applicable laws such as the Fair Work Act, Superannuation Guarantee (Administration) Act, the Income Tax Assessm",
+        "privacy_act_or_app8": "personal information is handled in accordance with the Privacy Act 1988 (Cth). This Privacy Policy sets out how we will collect, use, protect and",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": {
+          "source": "privacy_policy",
+          "url": "https://duskhelp.freshdesk.com/support/solutions/articles/51000420651-dusk-group-privacy-policy"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://duskhelp.freshdesk.com/support/solutions/articles/51000420651-dusk-group-privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Universal Store",
+      "domain": "universalstore.com",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.universalstore.com/",
+      "finalUrl": "https://www.universalstore.com/",
+      "canonicalHost": "universalstore.com",
+      "privacyPolicyUrl": "https://www.universalstore.com/pages/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 515,
+      "privacyWords": 3067,
+      "totalWords": 3582,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "pervisory authority. A complaint may be lodged via the Office of the Australian Information Commissioner's website here To object to automated decision making and profiling unless",
+        "adm_or_app17": "n Information Commissioner's website here To object to automated decision making and profiling unless such profiling is necessary for entering into, or the",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.universalstore.com/pages/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.universalstore.com/pages/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Total Tools",
+      "domain": "totaltools.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.totaltools.com.au/",
+      "finalUrl": "https://www.totaltools.com.au/",
+      "canonicalHost": "totaltools.com.au",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_403",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "JB Hi-Fi",
+      "domain": "jbhifi.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.jbhifi.com.au/",
+      "finalUrl": "https://www.jbhifi.com.au/",
+      "canonicalHost": "jbhifi.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "home_thin_shell(10)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Myer",
+      "domain": "myer.com.au",
+      "segment": "retail_franchises",
+      "segmentLabel": "AU Retail & Franchise Groups",
+      "url": "https://www.myer.com.au/",
+      "finalUrl": "https://www.myer.com.au/",
+      "canonicalHost": "myer.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Deputy",
+      "domain": "deputy.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.deputy.com/au",
+      "finalUrl": "https://www.deputy.com/au",
+      "canonicalHost": "deputy.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(not_privacy_policy)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Tanda",
+      "domain": "tanda.co",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.tanda.co/",
+      "finalUrl": "https://www.tanda.com/",
+      "canonicalHost": "tanda.com",
+      "privacyPolicyUrl": "https://www.tanda.com/legal/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 316,
+      "privacyWords": 3947,
+      "totalWords": 4263,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "AI Agents Mobile App Performance Reviews Hire Award Interpretation Payroll Ro",
+        "award_or_fairwork_compliance": "AI Agents Mobile App Performance Reviews Hire Award Interpretation Payroll Rosters Pay Conditions Employee Onboarding Tanda's AI agents build",
+        "privacy_act_or_app8": "ithin a reasonable timeframe. You can also contact the Office of the Australian Information Commissioner ( www.oaic.gov.au ), or your local data protection authority, who will be",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.tanda.com/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.tanda.com/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.tanda.com/legal/privacy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Employment Hero",
+      "domain": "employmenthero.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.employmenthero.com/",
+      "finalUrl": "https://employmenthero.com/",
+      "canonicalHost": "employmenthero.com",
+      "privacyPolicyUrl": "https://employmenthero.com/legals/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2058,
+      "privacyWords": 8985,
+      "totalWords": 11043,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": true
+      },
+      "score": 6,
+      "snippets": {
+        "ai_or_automated_rostering": "mployment Hero Video HR & People Employment Hero | The AI-Powered HR and Payroll Platform Case Study HR & Compliance Ali Adnan “The AI recru",
+        "award_or_fairwork_compliance": "Services Automated Payroll Software Payslips Software Single Touch Payroll (STP) Pay Conditions Engine Award Interpretation Software Employee Managem",
+        "privacy_act_or_app8": "s that we arrange for our own purposes, as required by Australian Privacy Principles 1.7 to 1.9. Where an organisation uses a feature described in Part B to ma",
+        "adm_or_app17": "to our processing as a data controller, except for the automated decision-making disclosures in Annex 3, which apply regardless of whether we act as a cont",
+        "biometric_or_data_guard": "nal data to improve and develop products and models We do not use your Personal Data to train any AI models or for machine learning. We may analyse data relating to your activity and",
+        "human_payroll_approval": "ic and likely consequences, make representations, seek human intervention or review, contest the outcome, request correction of inaccurate Personal"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://employmenthero.com/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://employmenthero.com/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://employmenthero.com/legals/privacy-policy/"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://employmenthero.com/legals/privacy-policy/"
+        },
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://employmenthero.com/legals/privacy-policy/"
+        },
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://employmenthero.com/legals/privacy-policy/"
+        }
+      }
+    },
+    {
+      "name": "RosterElf",
+      "domain": "rosterelf.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.rosterelf.com/",
+      "finalUrl": "https://www.rosterelf.com/",
+      "canonicalHost": "rosterelf.com",
+      "privacyPolicyUrl": "https://www.iubenda.com/privacy-policy/66190186",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2777,
+      "privacyWords": 5826,
+      "totalWords": 8603,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": true
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "our team is available. Help at 1am? We’ve got you. Elf AI is available 24/7 to help with rosters, timesheets, awards and payroll. Ur",
+        "award_or_fairwork_compliance": "r comparison evaluates rostering, time and attendance, award interpretation, ease of use, pricing, payroll integration and support for Australian shif",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": "for Australian businesses that run on shifts: roster, approve timesheets and send payroll-ready hours to Xero or MYOB, with award rates applied on"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.rosterelf.com/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.rosterelf.com/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": {
+          "source": "homepage",
+          "url": "https://www.rosterelf.com/"
+        }
+      }
+    },
+    {
+      "name": "foundU",
+      "domain": "foundu.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.foundu.com.au/",
+      "finalUrl": "https://www.foundu.com.au/",
+      "canonicalHost": "foundu.com.au",
+      "privacyPolicyUrl": "https://www.foundu.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1073,
+      "privacyWords": 2018,
+      "totalWords": 3091,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": "businesses with flexible teams. Get pay right with our award interpretation and pay-rule engine. Your entire workforce, in sync Our onboarding, roster",
+        "privacy_act_or_app8": "nages your Personal Information in compliance with the Privacy Act 1988 (Cth). This Privacy Policy outlines how We do that. 2. Definitions, terms,",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": "Information Security Management System is certified to ISO27001:2022. 10. Accessing personal information A person may request access to Pe",
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.foundu.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.foundu.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.foundu.com.au/privacy-policy"
+        },
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Humanforce",
+      "domain": "humanforce.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.humanforce.com/",
+      "finalUrl": "https://www.humanforce.com/",
+      "canonicalHost": "humanforce.com",
+      "privacyPolicyUrl": "https://www.humanforce.com/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 103,
+      "privacyWords": 2773,
+      "totalWords": 2876,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "ged 10+ Industries served 90+ Countries Command Centre AI Talent HR Workforce Payroll Command Centre AI-powered insights Ask AI AI I",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ion's General Data Protection Regulation (\"GDPR\"), the Australian Privacy Act 1988 (Cth), the New Zealand Privacy Act 2020 and any other applicable loca",
+        "adm_or_app17": "y in relation to profiling. Right not to be subject to automated decisions. You have the right not to be subject to a decision based solely on automa",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.humanforce.com/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.humanforce.com/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.humanforce.com/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Dayforce AU",
+      "domain": "dayforce.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.dayforce.com/au",
+      "finalUrl": "https://www.dayforce.com/au",
+      "canonicalHost": "dayforce.com",
+      "privacyPolicyUrl": "https://www.dayforce.com/au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1147,
+      "privacyWords": 6624,
+      "totalWords": 7771,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "pay, time, talent, planning, and analytics in a single AI-powered people platform. * Aggregated HR FTE coverage ratio across customers and b",
+        "award_or_fairwork_compliance": "with a compliance leader Keep up with complex awards, enterprise agreements, and changing regulations in Australia and New Zealand with help from a re",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "be interested in our services. (Dayforce does not use automated decision-making that produces legal effects on individuals, but we do analyse data to bett",
+        "biometric_or_data_guard": "mation processed through these AI-assisted services is not used to train the underlying third-party foundation models. Where information is used to improve third-party AI-enabled services, it",
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.dayforce.com/au"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.dayforce.com/au"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.dayforce.com/au/privacy"
+        },
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.dayforce.com/au/privacy"
+        },
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Lightspeed Australia",
+      "domain": "lightspeedhq.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.lightspeedhq.com.au/",
+      "finalUrl": "https://www.lightspeedhq.com/au/",
+      "canonicalHost": "lightspeedhq.com",
+      "privacyPolicyUrl": "https://www.lightspeedhq.com/au/legal/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 227,
+      "privacyWords": 5792,
+      "totalWords": 6019,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "ed to re-identify individual Visitors or Customers. E. Machine learning and profiling We use techniques like “machine learning” (some laws, includ",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "cluding certain EEA and UK laws, may refer to this as “automated decision-making”) to help us improve our Services. When employing machine learning, we eit",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.lightspeedhq.com/au/legal/privacy-policy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.lightspeedhq.com/au/legal/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Square Australia",
+      "domain": "squareup.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.squareup.com/au/en",
+      "finalUrl": "https://squareup.com/au/en",
+      "canonicalHost": "squareup.com",
+      "privacyPolicyUrl": "https://squareup.com/au/en/legal/general/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 2682,
+      "privacyWords": 6120,
+      "totalWords": 8802,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "S OVERSEAS DISCLOSURES CHILDREN'S PERSONAL INFORMATION AUTOMATED DECISIONS CHANGES TO THIS PRIVACY NOTICE HOW TO CONTACT US INFORMATION WE COLLECT AB",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ivacy or data security regulator in your jurisdiction. Office of the Australian Information Commissioner (OAIC) Phone : 1300 363 992 Email : enquiries@oaic.gov.au Address : GPO Bo",
+        "adm_or_app17": "S OVERSEAS DISCLOSURES CHILDREN'S PERSONAL INFORMATION AUTOMATED DECISIONS CHANGES TO THIS PRIVACY NOTICE HOW TO CONTACT US INFORMATION WE COLLECT AB",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://squareup.com/au/en/legal/general/privacy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://squareup.com/au/en/legal/general/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://squareup.com/au/en/legal/general/privacy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "OrderMate",
+      "domain": "ordermate.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.ordermate.com.au/",
+      "finalUrl": "https://www.ordermate.com.au/",
+      "canonicalHost": "ordermate.com.au",
+      "privacyPolicyUrl": "https://www.oolio.com/legal/oolio/privacy-policy-au-nz",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 499,
+      "privacyWords": 4910,
+      "totalWords": 5409,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "protected and complying with its obligations under the Australian Privacy Act 1988 (Cth), the New Zealand Privacy Act 2020, and other privacy laws that",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.oolio.com/legal/oolio/privacy-policy-au-nz"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Impos",
+      "domain": "impos.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://impos.com.au/",
+      "finalUrl": "https://impos.com.au/",
+      "canonicalHost": "impos.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Redcat",
+      "domain": "redcat.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.redcat.com.au/",
+      "finalUrl": "https://www.redcatht.com/en-au/",
+      "canonicalHost": "redcatht.com",
+      "privacyPolicyUrl": "https://www.redcatht.com/en-au/about-us/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 558,
+      "privacyWords": 5145,
+      "totalWords": 5703,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 3,
+      "snippets": {
+        "ai_or_automated_rostering": "outside of Australia by contacting us using the below. Automated Decision making “Automated decision making” means decisions made about a person without an",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "s Redcat operates on an international basis and we may disclose your personal information to overseas recipients, such as to our affiliated company and third party service providers locat",
+        "adm_or_app17": "outside of Australia by contacting us using the below. Automated Decision making “Automated decision making” means decisions made about a person without an",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.redcatht.com/en-au/about-us/privacy-policy"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.redcatht.com/en-au/about-us/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.redcatht.com/en-au/about-us/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Wiise",
+      "domain": "wiise.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.wiise.com/",
+      "finalUrl": "https://www.wiise.com/",
+      "canonicalHost": "wiise.com",
+      "privacyPolicyUrl": "https://www.wiise.com/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 908,
+      "privacyWords": 394,
+      "totalWords": 1302,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "gives your business a competitive advantage. Microsoft AI Accelerate productivity, creativity, and decision-making with secure, ente",
+        "award_or_fairwork_compliance": "ompliant with Australian standards Stay compliant with Single Touch Payroll, pre-built Fair Work-compliant modern payroll awards, ATO-compliant custom",
+        "privacy_act_or_app8": "iise will treat the information in accordance with the Australian Privacy Principles established by the Privacy Act 1988 (Cth). Collection, purpose, use and di",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": "ed Against international security standards ISO27017 & ISO27001. Learn more",
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.wiise.com/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.wiise.com/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.wiise.com/privacy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": {
+          "source": "homepage",
+          "url": "https://www.wiise.com/"
+        },
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Cin7",
+      "domain": "cin7.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.cin7.com/",
+      "finalUrl": "https://www.cin7.com/",
+      "canonicalHost": "cin7.com",
+      "privacyPolicyUrl": "https://www.cin7.com/legal/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 943,
+      "privacyWords": 6620,
+      "totalWords": 7563,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "prioritize features like real-time inventory tracking, demand forecasting, multi-location stock visibility, automated replenishment, barcode scannin",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "sensitive personal information through our Service. No automated decision-making and profiling. As part of the Service, we do not engage in automated decis",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.cin7.com/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.cin7.com/legal/privacy-policy/"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Retail Express",
+      "domain": "retailexpress.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.retailexpress.com.au/",
+      "finalUrl": "https://retailexpress.com.au/",
+      "canonicalHost": "retailexpress.com.au",
+      "privacyPolicyUrl": "https://retailexpress.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 906,
+      "privacyWords": 1439,
+      "totalWords": 2345,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "ave taken the necessary precautions to comply with the Privacy Act 1988A (Cth). Collecting personal information We collect personal informati",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://retailexpress.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Roubler",
+      "domain": "roubler.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.roubler.com/",
+      "finalUrl": "https://roubler.com/au/",
+      "canonicalHost": "roubler.com",
+      "privacyPolicyUrl": "https://roubler.com/au/legals/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 904,
+      "privacyWords": 824,
+      "totalWords": 1728,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": "tegrations Drive lasting change with the latest AI and machine learning. Roubler workforce management and payroll software. Roubler’s cloud-based",
+        "award_or_fairwork_compliance": "d go paperless. READ MORE Payroll software Help ensure award compliance with integrated payroll. READ MORE E-learning Create your own training pro",
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://roubler.com/au/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://roubler.com/au/"
+        },
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "ELMO Software",
+      "domain": "elmosoftware.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.elmosoftware.com.au/",
+      "finalUrl": "https://elmosoftware.com.au/",
+      "canonicalHost": "elmosoftware.com.au",
+      "privacyPolicyUrl": "https://elmosoftware.com.au/privacy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1002,
+      "privacyWords": 3870,
+      "totalWords": 4872,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "The Complete AI Workforce Platform TM HR, payroll and workforce management, built for Aust",
+        "award_or_fairwork_compliance": "uilt for Australian complexity, not retrofitted for it Modern Awards, EBAs, STP - designed for Australia by local experts for 20+ years. This i",
+        "privacy_act_or_app8": "fiable Data Breaches (NDB) scheme contained within the Australian Privacy Act, notifiable privacy breach provisions within the New Zealand Privacy Act,",
+        "adm_or_app17": "s Data Privacy & Protection Policy as “Personal Data.” AUTOMATED DECISION-MAKING We use computer programs, including rule-based tools and artificial intell",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://elmosoftware.com.au/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://elmosoftware.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://elmosoftware.com.au/privacy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://elmosoftware.com.au/privacy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "MYOB",
+      "domain": "myob.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.myob.com/au",
+      "finalUrl": "https://www.myob.com/au",
+      "canonicalHost": "myob.com",
+      "privacyPolicyUrl": "https://www.myob.com/au/legal/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 833,
+      "privacyWords": 3247,
+      "totalWords": 4080,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "conduct of our business. Use of computer programs and automated decision-making We use computer programs, including automated systems, and tools that use",
+        "award_or_fairwork_compliance": "uming manual entry and report directly to the ATO with Single Touch Payroll Automatically calculate super, PAYG, and leave amounts for employees Let e",
+        "privacy_act_or_app8": "we handle your personal information is governed by the Privacy Act 1988 (Cth) (Privacy Act) and the Australian Privacy Principles under that Act.",
+        "adm_or_app17": "conduct of our business. Use of computer programs and automated decision-making We use computer programs, including automated systems, and tools that use",
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.myob.com/au/legal/privacy-policy"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.myob.com/au"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.myob.com/au/legal/privacy-policy"
+        },
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.myob.com/au/legal/privacy-policy"
+        },
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Xero Australia",
+      "domain": "xero.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.xero.com/au/",
+      "finalUrl": "https://www.xero.com/au/",
+      "canonicalHost": "xero.com",
+      "privacyPolicyUrl": "https://www.xero.com/au/legal/privacy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 839,
+      "privacyWords": 3843,
+      "totalWords": 4682,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": true,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": true
+      },
+      "score": 4,
+      "snippets": {
+        "ai_or_automated_rostering": "ollect and how we get it How we use your personal data Automated decision-making Cookies and similar tracking technologies How we share your personal data",
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": "ollect and how we get it How we use your personal data Automated decision-making Cookies and similar tracking technologies How we share your personal data",
+        "biometric_or_data_guard": "mation, we’ve produced a Service Organisation Control (SOC 2) report, which is available on request. The SOC 2 report was produced afte",
+        "human_payroll_approval": "upon you, and to challenge the decision and request a human review. You can exercise these rights at any time by making a request using the d"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "privacy_policy",
+          "url": "https://www.xero.com/au/legal/privacy/"
+        },
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": {
+          "source": "privacy_policy",
+          "url": "https://www.xero.com/au/legal/privacy/"
+        },
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.xero.com/au/legal/privacy/"
+        },
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://www.xero.com/au/legal/privacy/"
+        }
+      }
+    },
+    {
+      "name": "Wageloch",
+      "domain": "wageloch.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.wageloch.com.au/",
+      "finalUrl": "https://wageloch.com.au/",
+      "canonicalHost": "wageloch.com.au",
+      "privacyPolicyUrl": "https://wageloch.com.au/privacy-policy/",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 1391,
+      "privacyWords": 754,
+      "totalWords": 2145,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": "m will set up Wageloch to match your industry award or enterprise agreement, sites and team structure. 2 Your team adopts it instantly Intuitive for m",
+        "privacy_act_or_app8": "manage your Personal Information. We have adopted the Australian Privacy Principles (APPs) contained in the Privacy Act 1988 (Cth) (the Privacy Act). The NPPs",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://wageloch.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://wageloch.com.au/privacy-policy/"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Microkeeper",
+      "domain": "microkeeper.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.microkeeper.com.au/",
+      "finalUrl": "https://info.microkeeper.com.au/",
+      "canonicalHost": "microkeeper.com.au",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Ento",
+      "domain": "ento.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.ento.com/",
+      "finalUrl": "https://www.ento.com/",
+      "canonicalHost": "ento.com",
+      "privacyPolicyUrl": null,
+      "status": 0,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "HTTP_401",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Bepoz",
+      "domain": "bepoz.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.bepoz.com.au/",
+      "finalUrl": "https://bepoz.com.au/",
+      "canonicalHost": "bepoz.com.au",
+      "privacyPolicyUrl": "https://www.oolio.com/legal/oolio/privacy-policy-au-nz",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": false,
+      "excludedReason": "duplicate_shared_privacy_policy:oolio.com/legal/oolio/privacy-policy-au-nz",
+      "homepageWords": 259,
+      "privacyWords": 4910,
+      "totalWords": 5169,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "SwiftPOS",
+      "domain": "swiftpos.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.swiftpos.com.au/",
+      "finalUrl": "https://www.swiftpos.com.au/",
+      "canonicalHost": "swiftpos.com.au",
+      "privacyPolicyUrl": "https://www.oolio.com/legal/oolio/privacy-policy-au-nz",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": false,
+      "excludedReason": "duplicate_shared_privacy_policy:oolio.com/legal/oolio/privacy-policy-au-nz",
+      "homepageWords": 542,
+      "privacyWords": 4910,
+      "totalWords": 5452,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Pay Cat",
+      "domain": "paycat.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.paycat.com.au/",
+      "finalUrl": "https://www.paycat.com.au/",
+      "canonicalHost": "paycat.com.au",
+      "privacyPolicyUrl": "https://www.paycat.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 824,
+      "privacyWords": 1754,
+      "totalWords": 2578,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 2,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": "SCHADS Payroll Specialists 35,000+ employees paid. 600+ businesses trust us. One",
+        "privacy_act_or_app8": "y of the information provided by you and adhere to the Australian Privacy Principles. Please read our privacy policy below carefully. INFORMATION WE COLLECT FR",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.paycat.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.paycat.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Yellow Canary",
+      "domain": "yellowcanary.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.yellowcanary.com.au/",
+      "finalUrl": "https://www.yellowcanary.com.au/",
+      "canonicalHost": "yellowcanary.com.au",
+      "privacyPolicyUrl": "https://www.yellowcanary.com.au/legal/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 954,
+      "privacyWords": 2475,
+      "totalWords": 3429,
+      "metrics": {
+        "ai_or_automated_rostering": true,
+        "award_or_fairwork_compliance": true,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": true,
+        "human_payroll_approval": true
+      },
+      "score": 5,
+      "snippets": {
+        "ai_or_automated_rostering": "payroll compliance. Eliminate guesswork. Automated and AI-powered audits that quantify and detect root causes of payroll errors across Moder",
+        "award_or_fairwork_compliance": "antify and detect root causes of payroll errors across Modern Awards, Enterprise Agreements, Long Service Leave and Superannuation. Speak to an",
+        "privacy_act_or_app8": "rsonal information’ has the meaning given to it in the Privacy Act 1988 (Cth) ( Privacy Act ) but generally means any information about a person w",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": "contractual arrangements before approving the use. We do not use personal information to train, fine-tune or improve an AI model unless that use has been specifically assessed and approved under our AI g",
+        "human_payroll_approval": "y be inaccurate, incomplete or inappropriate. We apply human oversight proportionate to the nature and potential impact of the relevant use. Wher"
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": {
+          "source": "homepage",
+          "url": "https://www.yellowcanary.com.au/"
+        },
+        "award_or_fairwork_compliance": {
+          "source": "homepage",
+          "url": "https://www.yellowcanary.com.au/"
+        },
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://www.yellowcanary.com.au/legal/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": {
+          "source": "privacy_policy",
+          "url": "https://www.yellowcanary.com.au/legal/privacy-policy"
+        },
+        "human_payroll_approval": {
+          "source": "privacy_policy",
+          "url": "https://www.yellowcanary.com.au/legal/privacy-policy"
+        }
+      }
+    },
+    {
+      "name": "Loaded",
+      "domain": "loadedhub.com",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.loadedhub.com/",
+      "finalUrl": "https://www.loadedhub.com/",
+      "canonicalHost": "loadedhub.com",
+      "privacyPolicyUrl": null,
+      "status": 200,
+      "privacyStatus": 0,
+      "readable": false,
+      "excludedReason": "no_readable_privacy_policy(HTTP_404)",
+      "homepageWords": 0,
+      "privacyWords": 0,
+      "totalWords": 0,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": false,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 0,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": null,
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    },
+    {
+      "name": "Tambla",
+      "domain": "tambla.com.au",
+      "segment": "workforce_pos_platforms",
+      "segmentLabel": "AU Rostering, Award Payroll & POS Platforms",
+      "url": "https://www.tambla.com.au/",
+      "finalUrl": "https://libertas.com.au/tambla-business-services",
+      "canonicalHost": "libertas.com.au",
+      "privacyPolicyUrl": "https://libertas.com.au/privacy-policy",
+      "status": 200,
+      "privacyStatus": 200,
+      "readable": true,
+      "excludedReason": null,
+      "homepageWords": 201,
+      "privacyWords": 1803,
+      "totalWords": 2004,
+      "metrics": {
+        "ai_or_automated_rostering": false,
+        "award_or_fairwork_compliance": false,
+        "privacy_act_or_app8": true,
+        "adm_or_app17": false,
+        "biometric_or_data_guard": false,
+        "human_payroll_approval": false
+      },
+      "score": 1,
+      "snippets": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": "to protecting the personal information collected. The Privacy Act 1988 (Cth) (Privacy Act) and the Australian Privacy Principles (APPs) contained",
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      },
+      "snippetMeta": {
+        "ai_or_automated_rostering": null,
+        "award_or_fairwork_compliance": null,
+        "privacy_act_or_app8": {
+          "source": "privacy_policy",
+          "url": "https://libertas.com.au/privacy-policy"
+        },
+        "adm_or_app17": null,
+        "biometric_or_data_guard": null,
+        "human_payroll_approval": null
+      }
+    }
+  ]
+}
