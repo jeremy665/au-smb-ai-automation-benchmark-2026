@@ -1,4 +1,4 @@
-# December 2026 Australian Empirical Benchmarks (Datasets 06 to 12)
+# December 2026 Australian Empirical Benchmarks (Datasets 06 to 13)
 
 ## Dataset 06: Australian APP 1.7-1.9 ADM 44-Policy Study
 Three days after Privacy Act APP 1.7 to 1.9 commenced on 10 December 2026, 61% (27/44) of readable Australian privacy policies contained ADM wording, led by Finance & Banking (100%) vs Retail & Transport (38%), while only 2% (1/44) cited APP 1.7 to 1.9 by clause number.
@@ -23,3 +23,7 @@ Interactive tool: [AU Legal & Accounting AI Confidentiality Benchmark](https://t
 ## Dataset 12: Australian Construction, Civil & Trades AI Tender, Quoting & Job-Management Study (59 Sites)
 Across 59 readable Australian trade job-management software, construction tech, commercial/civil contractor, and trade supply/hire public homepages (73 checked on 14 December 2026), 36% (21/59) overall and 71% (20/28) of trade/construction software platforms pitched AI or workflow automation, 25% (15/59; 69% of trade software) cited Xero/MYOB/ERP sync, and 32% (19/59; 68% of software) cited margin or variation control, yet only 10% (6/59; 21% of software: AroFlo, Ascora, NextMinute, Felix, Payapps, Varicon) stated human sign-off or approval gates publicly and only 7% (4/59; 14% of software: FieldInsight, Donesafe, Rapid Global, Varicon) published AU hosting, ISO 27001, or encryption posture.
 Interactive tool: [AU Construction & Trades AI Quoting Benchmark](https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/) | Companion MIT CLI: [au-construction-ai-estimator](https://www.npmjs.com/package/au-construction-ai-estimator).
+
+## Dataset 13: Australian Supply Chain, Freight & Mining AI ERP, Docket & CoR Study (54 Sites)
+Across 54 readable Australian freight/3PL/transport (17), mining & METS contractor (19), and ERP/WMS/mine-tech software (18) public homepages (73 checked on 14 December 2026, 19 excluded), 26% (14/54) overall and 72% (13/18) of software platforms marketed AI or automation vs only 3% (1/36: Toll Group) of readable freight and mining operators (0/19 mining/METS), 15% (8/54; 44% of software vs 0/36 operators) cited EDI/API/ERP integration, 15% (8/54) cited Chain of Responsibility, traceability, or safety exception controls, 31% (17/54) highlighted remote operations, tracking, or POD, and only 6% (3/54: CartonCloud, WiseTech Global, CargoWise) published cybersecurity or ISO 27001 / SOC 2 posture.
+Interactive tool: [AU Supply Chain & Mining AI ERP Benchmark](https://theaiconsultancy.com.au/supply-chain-mining-ai-erp-benchmark-australia/).

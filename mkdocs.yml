@@ -1,6 +1,6 @@
 site_name: "AU SMB AI Automation Benchmark 2026"
 site_url: https://au-smb-ai-automation-benchmark-2026.readthedocs.io/
-site_description: "CC-BY-4.0 Australian SMB AI Automation Benchmark and Playbook (v1.5.0) with 12 open datasets covering APP 1.7-1.9 ADM, Xero/MYOB/Cin7 GST, AI agency TCO lock-in, NDIS/healthcare AI privacy, legal/accounting APES 110 & privilege, and construction/trades AI quoting."
+site_description: "CC-BY-4.0 Australian SMB AI Automation Benchmark and Playbook (v1.6.0) with 13 open datasets covering APP 1.7-1.9 ADM, Xero/MYOB/Cin7 GST, AI agency TCO lock-in, NDIS/healthcare AI privacy, legal/accounting APES 110 & privilege, construction/trades AI quoting, and supply chain/mining AI ERP & CoR guardrails."
 repo_url: https://github.com/jeremy665/au-smb-ai-automation-benchmark-2026
 docs_dir: rtd
 theme:

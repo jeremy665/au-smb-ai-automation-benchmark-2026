@@ -1,6 +1,6 @@
-# Australian SMB AI Automation Benchmark and Playbook (2026, v1.5.0)
+# Australian SMB AI Automation Benchmark and Playbook (2026, v1.6.0)
 
-Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 12), and operational playbook for Australian small and medium businesses (5 to 199 staff).
+Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 13), and operational playbook for Australian small and medium businesses (5 to 199 staff).
 
 - Interactive Australian AI ROI Calculator & Hub: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/)
 - Asset #1 (APP 1.7-1.9 ADM Checker & 44-Policy AU Study): [theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/](https://theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/)
@@ -9,6 +9,7 @@ Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies 
 - Asset #4 (58-Policy AU NDIS & Healthcare AI Privacy Benchmark): [theaiconsultancy.com.au/ndis-healthcare-ai-privacy-benchmark-australia/](https://theaiconsultancy.com.au/ndis-healthcare-ai-privacy-benchmark-australia/)
 - Asset #5 (58-Policy AU Legal & Accounting AI Confidentiality, APES 110 & Privilege Benchmark): [theaiconsultancy.com.au/legal-accounting-ai-confidentiality-benchmark-australia/](https://theaiconsultancy.com.au/legal-accounting-ai-confidentiality-benchmark-australia/)
 - Asset #6 (59-Site AU Construction, Civil & Trades AI Quoting & Margin-Control Benchmark): [theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/](https://theaiconsultancy.com.au/construction-trades-ai-quoting-benchmark-australia/)
+- Asset #7 (54-Site AU Supply Chain, Freight & Mining AI ERP, Docket & CoR Benchmark): [theaiconsultancy.com.au/supply-chain-mining-ai-erp-benchmark-australia/](https://theaiconsultancy.com.au/supply-chain-mining-ai-erp-benchmark-australia/)
 
 ## Companion Open-Source MIT CLI Packages (npm)
 
