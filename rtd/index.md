@@ -1,10 +1,15 @@
-# Australian SMB AI Automation Benchmark and Playbook (2026, v2.3.0)
+# Australian SMB AI Automation Benchmark and Playbook (2026, v2.4.0)
 
-> **National Research Hub & Journalist Press Kit (December 2026):** Access all **12 live Australian AI benchmarks**, **611 readable Australian organisation audits** (824 checked URLs), **24 ATO GST/ABN fixtures**, and **official ABS 8165.0 counts across 2,814,778 active Australian businesses** at **[theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)**. Permanent CERN Zenodo Concept DOI: [10.5281/zenodo.25075440](https://doi.org/10.5281/zenodo.25075440) (v2.3.0: [zenodo.org/records/25176250](https://zenodo.org/records/25176250)).
+> **National Research Hub & Open Data Catalog (16 December 2026):** Access all **14 live Australian AI benchmarks**, **740 readable Australian organisation audits** (1,034 checked URLs), **24 ATO GST/ABN fixtures**, **official ABS 8165.0 counts across 2,814,778 active Australian businesses**, and **6 static CSV/JSON open datasets with SHA-256 checksums** at **[theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)** and **[theaiconsultancy.com.au/datasets/](https://theaiconsultancy.com.au/datasets/)**. Permanent CERN Zenodo Concept DOI: [10.5281/zenodo.25075440](https://doi.org/10.5281/zenodo.25075440) (v2.3.0: [zenodo.org/records/25176250](https://zenodo.org/records/25176250)).
 
-Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 18), and operational playbook for Australian small and medium businesses (5 to 199 staff).
+Open **CC-BY-4.0 / MIT** benchmark tables, empirical December 2026 Australian studies (Datasets 01 to 18 plus 16 Dec static CSV/JSON DataDownload files), and operational playbook for Australian small and medium businesses (5 to 199 staff).
 
-- **Australian National AI Research Hub (12 Live Benchmarks, 611 AU Orgs, ABS 8165.0):** [theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)
+- **Static Open Data Catalog (6 CSV/JSON Datasets + SHA-256 Manifest):** [theaiconsultancy.com.au/datasets/](https://theaiconsultancy.com.au/datasets/)
+- **Australian National AI Research Hub (14 Live Benchmarks, 740 AU Orgs, ABS 8165.0):** [theaiconsultancy.com.au/research/](https://theaiconsultancy.com.au/research/)
+- **Claude Pricing Australia (AUD, 10% GST & APP 8 Calculator):** [theaiconsultancy.com.au/claude-pricing-australia/](https://theaiconsultancy.com.au/claude-pricing-australia/)
+- **ChatGPT Pricing Australia (AUD Business/Enterprise & APP 8 Calculator):** [theaiconsultancy.com.au/chatgpt-pricing-australia/](https://theaiconsultancy.com.au/chatgpt-pricing-australia/)
+- **AI Agents Australia (Delegated Authority & Governance Planner):** [theaiconsultancy.com.au/ai-agents-australia/](https://theaiconsultancy.com.au/ai-agents-australia/)
+- **AI Consulting Sydney & NSW (APRA CPS 230, Xero/ERP & Governance):** [theaiconsultancy.com.au/ai-consulting-sydney/](https://theaiconsultancy.com.au/ai-consulting-sydney/)
 - Interactive Australian AI ROI Calculator & Hub: [theaiconsultancy.com.au](https://theaiconsultancy.com.au/)
 - Asset #1 (APP 1.7-1.9 ADM Checker & 44-Policy AU Study): [theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/](https://theaiconsultancy.com.au/app-1-7-adm-compliance-checker-australia/)
 - Asset #2 (Xero/MYOB/Cin7 24-Case GST Benchmark & 39-Site ERP Scan): [theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/)
@@ -18,6 +23,8 @@ Open **CC-BY-4.0** benchmark tables, empirical December 2026 Australian studies 
 - Asset #10 (66-Site AU Real Estate, Strata & Property Management AI Privacy & Trust-Accounting Benchmark): [theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/](https://theaiconsultancy.com.au/real-estate-strata-ai-privacy-benchmark-australia/)
 - Asset #11 (69-Site AU Retail, Hospitality & Franchise AI Rostering, Award Payroll & Privacy Benchmark): [theaiconsultancy.com.au/retail-hospitality-payroll-ai-benchmark-australia/](https://theaiconsultancy.com.au/retail-hospitality-payroll-ai-benchmark-australia/)
 - Asset #12 (61-Site AU Universities, TAFE, RTO & EdTech AI Governance, TEQSA/ASQA & Student Privacy Benchmark): [theaiconsultancy.com.au/education-tafe-rto-ai-governance-benchmark-australia/](https://theaiconsultancy.com.au/education-tafe-rto-ai-governance-benchmark-australia/)
+- Asset #13 (63-Org AU Financial Services, Mortgage & Insurance AI Governance & APRA CPS 230 Benchmark): [theaiconsultancy.com.au/financial-services-apra-cps230-ai-benchmark-australia/](https://theaiconsultancy.com.au/financial-services-apra-cps230-ai-benchmark-australia/)
+- Asset #14 (66-Org AU Manufacturing, Agribusiness & Food Processing AI Automation Benchmark): [theaiconsultancy.com.au/manufacturing-agribusiness-ai-benchmark-australia/](https://theaiconsultancy.com.au/manufacturing-agribusiness-ai-benchmark-australia/)
 
 ## Companion Open-Source MIT CLI & MCP Packages (11 Live Packages on npm)
 
