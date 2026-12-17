@@ -1,0 +1,38 @@
+Organisation,Sector,Checked URL,Visible Words,Policy Date,ADM or Computer-Program Wording,Explicit APP 1.7-1.9 Clause Cited,Solely-Automated Wording Mentioned,Computer-Assisted Wording Mentioned,Human Review or Explain Mentioned,AI Mentioned,Observational Note
+Commonwealth Bank,Finance & Banking,https://www.commbank.com.au/support/privacy.html,8424,10 December 2026,Yes,No,No,No,Yes,Yes,ADM or computer-program decision wording observed in static HTML
+ANZ,Finance & Banking,https://www.anz.com.au/privacy/centre/policy/,6263,Not stated in header,Yes,No,Yes,Yes,Yes,Yes,ADM or computer-program decision wording observed in static HTML
+Westpac,Finance & Banking,https://www.westpac.com.au/privacy/privacy-statement/,12850,Not stated in header,Yes,No,No,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+Macquarie,Finance & Banking,https://www.macquarie.com/au/en/disclosures/privacy-and-cookies.html,3591,Not stated in header,Yes,No,No,No,No,Yes,ADM or computer-program decision wording observed in static HTML
+ING Australia,Finance & Banking,https://www.ing.com.au/privacy.html,9810,Not stated in header,Yes,No,No,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+AMP,Finance & Banking,https://www.amp.com.au/privacy,5547,8 December 2026,Yes,No,No,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+Zip Co,Finance & Banking,https://zip.co/au/page/privacy,5180,8 December 2026,Yes,No,Yes,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+Finder Australia,Finance & Banking,https://www.finder.com.au/finder-group-privacy-cookies-policy,6077,10 December 2026,Yes,Yes,No,No,No,No,Explicitly cites Australian Privacy Principle 1.7 (footer Date: 10 December 2026)
+REST Super,Finance & Banking,https://rest.com.au/why-rest/about-rest/fund-details/privacy-policy,6741,10 December 2026,Yes,No,Yes,Yes,No,Yes,"Header states Last updated 10 December 2026 (verified live; initial regex captured June 30, 2026 from body text); explicit Automated Decision-Making (ADM) section observed"
+Hostplus,Finance & Banking,https://hostplus.com.au/about-us/legals/privacy,7483,December 2026,Yes,No,No,No,Yes,No,ADM or computer-program decision wording observed in static HTML
+Medibank,Health & Insurance,https://www.medibank.com.au/privacy/,9347,8 Dec 2026,Yes,No,No,No,No,Yes,ADM or computer-program decision wording observed in static HTML
+nib Health Funds,Health & Insurance,https://www.nib.com.au/legal/privacy-policy,6449,Not stated in header,Yes,No,Yes,Yes,No,No,ADM or computer-program decision wording observed in static HTML
+HBF,Health & Insurance,https://www.hbf.com.au/about-hbf/legal/privacy-policy,5574,15 November 2026,Yes,No,Yes,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+Sonic Healthcare,Health & Insurance,https://www.sonichealthcare.com/privacy-and-security/privacy-policy/,4092,September 2025,Yes,No,No,No,No,Yes,ADM or computer-program decision wording observed in static HTML
+Telstra,Telco & Utilities,https://www.telstra.com.au/privacy,11041,Not stated in header,Yes,No,No,No,No,No,ADM or computer-program decision wording observed in static HTML
+Aussie Broadband,Telco & Utilities,https://www.aussiebroadband.com.au/legal/privacy-policy/,5820,January 2025,No,No,No,No,No,No,No ADM wording detected in checked static HTML (absence does not establish non-compliance)
+TPG Telecom,Telco & Utilities,https://www.tpgtelecom.com.au/about-us/privacy,4853,Not stated in header,Yes,No,No,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+AGL,Telco & Utilities,https://www.agl.com.au/privacy-policy,7500,10 December 2026,Yes,No,Yes,No,Yes,Yes,ADM or computer-program decision wording observed in static HTML
+EnergyAustralia,Telco & Utilities,https://www.energyaustralia.com.au/privacy,4836,2 December 2026,Yes,No,No,No,Yes,No,ADM or computer-program decision wording observed in static HTML
+Transurban,Telco & Utilities,https://www.transurban.com/privacy,5429,4 December 2026,Yes,No,No,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+Coles Group,Retail & Transport,https://www.coles.com.au/important-information/privacy-policy,4022,December 2026,Yes,No,No,No,Yes,Yes,ADM or computer-program decision wording observed in static HTML
+Bunnings,Retail & Transport,https://www.bunnings.com.au/policies/privacy-policy,1063,December 2026,Yes,No,No,No,No,No,"Accordion HTML (1,063 visible words); heading ""Decisions made using computer programs"" observed"
+Officeworks,Retail & Transport,https://www.officeworks.com.au/information/policies/privacy-policy,9932,02 December 2026,Yes,No,No,No,Yes,Yes,ADM or computer-program decision wording observed in static HTML
+Kmart Australia,Retail & Transport,https://www.kmart.com.au/privacy-policy-kmart/,13777,December 2026,Yes,No,No,No,No,Yes,"Section 5 ""Decisions made using computer programs"" observed (recovered via plural statutory matcher)"
+Qantas,Retail & Transport,https://www.qantas.com/en-au/help/policies/privacy-and-security,6256,10 December 2026,Yes,No,No,No,No,No,ADM or computer-program decision wording observed in static HTML
+Australia Post,Retail & Transport,https://auspost.com.au/privacy,7253,20 October 2026,No,No,No,No,No,No,No ADM wording detected in checked static HTML (absence does not establish non-compliance)
+Carsales,"Tech, HR & Marketplaces",https://www.carsales.com.au/info/privacy-policy/,4306,Not stated in header,Yes,No,Yes,Yes,No,Yes,ADM or computer-program decision wording observed in static HTML
+Atlassian,"Tech, HR & Marketplaces",https://www.atlassian.com/legal/privacy-policy,10351,Not stated in header,No,No,No,No,No,Yes,No ADM wording detected in checked static HTML (absence does not establish non-compliance)
+Canva,"Tech, HR & Marketplaces",https://www.canva.com/policies/privacy-policy/,10046,"December 11, 2026",Yes,No,No,Yes,No,Yes,"Updated 11 Dec 2026; plural ""computer programs ... assist with decision making"" observed"
+Xero,"Tech, HR & Marketplaces",https://www.xero.com/au/legal/privacy/,4419,26 October 2026,Yes,No,No,Yes,Yes,No,ADM or computer-program decision wording observed in static HTML
+Employment Hero,"Tech, HR & Marketplaces",https://employmenthero.com/legals/privacy-policy/,10459,30 November 2026,Yes,No,Yes,Yes,Yes,Yes,ADM or computer-program decision wording observed in static HTML
+SafetyCulture,"Tech, HR & Marketplaces",https://mitti.com/legal/privacy-policy,5253,Not stated in header,Yes,No,Yes,No,Yes,No,ADM or computer-program decision wording observed in static HTML
+ServiceM8,"Tech, HR & Marketplaces",https://www.servicem8.com/au/privacy-policy,3104,Not stated in header,Yes,No,No,No,No,No,ADM or computer-program decision wording observed in static HTML
+Culture Amp,"Tech, HR & Marketplaces",https://www.cultureamp.com/company/legal/privacy-policy,7463,"2 July, 2025",No,No,No,No,No,Yes,No ADM wording detected in checked static HTML (absence does not establish non-compliance)
+PEXA,"Tech, HR & Marketplaces",https://www.pexa.com.au/privacy-policy/,2822,Not stated in header,Yes,No,No,No,No,No,ADM or computer-program decision wording observed in static HTML
+NEXTDC,"Tech, HR & Marketplaces",https://www.nextdc.com/privacy-policy,3152,July 2026,No,No,No,No,No,No,No ADM wording detected in checked static HTML (absence does not establish non-compliance)
+Linktree,"Tech, HR & Marketplaces",https://linktr.ee/s/privacy,9916,5th July 2026,No,No,No,No,No,No,No ADM wording detected in checked static HTML (absence does not establish non-compliance)
